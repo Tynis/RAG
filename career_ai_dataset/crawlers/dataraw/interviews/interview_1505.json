@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn Java Thường Gặp Bạn Nên Tham Khảo",
+  "question": "JDK, JRE và JVM là gì?",
+  "answer": "JDK là viết tắt của Java Development Kit – Bộ công cụ phát triển Java. JDK là một bộ công cụ phát triển phần mềm được dùng để phát triển ứng dụng trong Java.\nJRE là viết tắt của Java Runtime Environment – Môi trường thực thi Java. JRE bao gồm JVM, thư viện và các thành phần bổ sung để chạy các ứng dụng viết bằng ngôn ngữ Java.\nJVM là viết tắt của Java Virtual Machine – Máy ảo Java. JVM là máy ảo được sử dụng để chạy các chương trình Java. Cách hoạt động của JVM: Khi chương trình Java được chạy, trình biên dịch sẽ dịch Java code thành bytecode và sau đó JVM sẽ thực hiện nhiệm vụ của mình: thông dịch bytecode thành mã máy cho máy tính thực hiện lệnh.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java/",
+  "source": "Glints Blog"
+}

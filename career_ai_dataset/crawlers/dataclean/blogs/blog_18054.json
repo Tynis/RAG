@@ -1,0 +1,6 @@
+{
+  "title": "Iframe not load file pdf > 2MB",
+  "content": "Chuyển đổi base64 to BlobUrl là xong\nexport\nfunction\nbase64ToBlobUrl\n(\n{\nbase64String\n,\ncontentType\n,\n}\n:\n{\nbase64String\n:\nstring\n;\ncontentType\n:\nstring\n;\n}\n)\n{\nif\n(\nincludes\n(\nbase64String\n,\n\"base64\"\n)\n)\n{\nconst\nparts\n=\nbase64String\n?.\nsplit\n(\n\";base64,\"\n)\n;\nconst\ntype\n=\nparts\n[\n0\n]\n?.\nsplit\n(\n\":\"\n)\n[\n1\n]\n;\nconst\nb64Data\n=\nparts\n[\n1\n]\n;\n// Convert the base64 string to a Uint8Array\nconst\nbyteCharacters\n=\natob\n(\nb64Data\n)\n;\nconst\nbyteNumbers\n=\nnew\nArray\n(\nbyteCharacters\n.\nlength\n)\n;\nfor\n(\nlet\ni\n=\n0\n;\ni\n<\nbyteCharacters\n.\nlength\n;\ni\n++\n)\n{\nbyteNumbers\n[\ni\n]\n=\nbyteCharacters\n.\ncharCodeAt\n(\ni\n)\n;\n}\nconst\nbyteArray\n=\nnew\nUint8Array\n(\nbyteNumbers\n)\n;\n// Create a Blob object from the binary data\nconst\nblob\n=\nnew\nBlob\n(\n[\nbyteArray\n]\n,\n{\ntype\n:\ncontentType\n||\ntype\n}\n)\n;\n// Create a URL for the Blob object\nconst\nblobUrl\n=\nURL\n.\ncreateObjectURL\n(\nblob\n)\n;\nreturn\nblobUrl\n;\n}\n}",
+  "url": "https://viblo.asia/p/iframe-not-load-file-pdf-2mb-AZoJjnbeJY7",
+  "source": "Viblo"
+}

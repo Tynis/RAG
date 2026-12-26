@@ -1,0 +1,6 @@
+{
+  "title": "Cài đặt pyrocms v3.6 / Laravel framework",
+  "content": "Giới thiệu\nTiền thân của\nPyrocms\nđược phát triển dựa trên codeigniter framework với version 2. Sau này\nPyrocms\nversion 3  được phát triển bởi\nryanthompson\ndựa trên nền tảng laravel framework, được liên tục cập nhật khi laravel update phiên bản mới. Phiên bản hiện tại là 3.6.\nSau đây mình xin giới thiệu sơ qua về cách cài đặt, chúng ta dùng vagrant hoặc docker để setup. Mình thì dùng vagrant để cài đặt.\nPyroCMS has a few system requirements:\nPHP >= 7.0 (5.6.4 for v3.3)\nPDO PHP Extension\ncURL PHP Extension\nSQLite PHP Extension\nOpenSSL PHP Extension\nMbstring PHP Extension\nFileinfo PHP Extension\nTokenizer PHP Extension\nGD Library (>=2.0) OR Imagick PHP extension (>=6.5.7)\n1. Cài đặt\nDùng composer:\ncomposer create-project pyrocms/pyrocms\nhoặc vào\ngithub\nđể tải source code về. Dùng virtualhost trỏ domain dev vào thư mục\n/public/\nvà chạy domain dev trên trình duyệt, config những tham số database để tiến hành cài đặt. Phía dưới là hình ảnh installing và complete.\nXem youtube\n2.",
+  "url": "https://viblo.asia/p/cai-dat-pyrocms-v36-laravel-framework-XL6lAkdAKek",
+  "source": "Viblo"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Longest Substring Without Repeating Characters - Algorithm JavaScript - Medium",
+  "content": "1.Description\nGiven a string s, find the length of the longest substring without repeating characters.\nExample 1:\nInput: s = \"abcabcbb\"\nOutput: 3\nExplanation: The answer is \"abc\", with the length of 3.\nExample 2:\nInput: s = \"bbbbb\"\nOutput: 1\nExplanation: The answer is \"b\", with the length of 1.\nExample 3:\nInput: s = \"pwwkew\"\nOutput: 3\nExplanation: The answer is \"wke\", with the length of 3.\n2.Solution\nMy algorithm\nChưa nghĩ ra\nOptimal Solution\nvar lengthOfLongestSubstring = function (s) {\n  var k = 0;\n  var maxLength = 0;\n  for (i = 0; i < s.length; i++) {\n    for (j = k; j < i; j++) {\n      if (s[i] === s[j]) {\n        k = j + 1;\n        break;\n      }\n    }\n    if (i - k + 1 > maxLength) {\n      maxLength = i - k + 1;\n    }\n  }\n  return maxLength;\n};",
+  "url": "https://viblo.asia/p/longest-substring-without-repeating-characters-algorithm-javascript-medium-bWrZnQXmKxw",
+  "source": "Viblo"
+}

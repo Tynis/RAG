@@ -1,0 +1,6 @@
+{
+  "title": "AI nhìn hình tạo công thức món ăn.",
+  "content": "Hôm nay lướt diễn đàn Qlita, mình phát hiện ra một ứng dụng sử dụng AI khá hay: \"Inverse cooking : Recipe Generation from Image\".\nỨng dụng này vẫn còn trong giai đoạn beta. Khả năng của nó là từ một tấm ảnh thức ăn, ứng dụng sẽ suy ra công thức nấu ăn cho các bạn.\nCách sử dụng:\nStep 1: Download một ảnh thức ăn mà bạn muốn tìm công thức.\nTrong lần test này mình google từ \"steak\" (bít tết) và down 1 ảnh bất kì:\nStep 2: vào trang\n\nCác bạn sẽ thấy giao diện như sau\nNhấn vào nút upload và up ảnh món ăn của bạn\nStep 3: Ứng dụng sẽ chạy phân tích\n\nSteap 4: Giờ thì bạn đã có recipe rồi.\nVà không chỉ là 1 món mà AI suy đoán ra nhiều món khác nhau: bittet đùi cừu, sườn v.v.\nAnh em nào có hứng thú thì có thể xem qua source code và backend của app tại 2 link sau nhé.\nAppli\n\nBackend",
+  "url": "https://viblo.asia/p/ai-nhin-hinh-tao-cong-thuc-mon-an-63vKjwBVZ2R",
+  "source": "Viblo"
+}

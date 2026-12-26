@@ -1,0 +1,6 @@
+{
+  "title": "Vọc vạch Angular - Tips sửa lỗi display flex khi tạo component",
+  "content": "Vấn đề gặp phải?\nTrong lúc làm việc với Angular, mình gặp 1 lỗi nho nhỏ, mình tạo 1\nlist component\ntrong đó gồm nhiều\ncard component\n, với\nlist component\nmình để\ndisplay:flex\ncho dễ dàn layout.\nTuy nhiên\n, mình đối mặt với vấn đề là khi cho các card component vào list và gọi lên thì card component lại\ndisplay: block\nmới ghê.\nCách sửa\nHaiz! Không sao, nhờ vào khả năng search thần thánh thì mới phát hiện keyword:\nhost\ntrong angular (link tham khảo\nđây\nnè).\nTheo như nó nói, chúng ta có thể dùng từ khoá này để\nstyle lại cho cái selector component\n.\nVậy là ổn rồi, giờ thì bật\nDeveloper tool\nlên\n(F12 trên Chorme đó)\n. Thử inspect cái card component xem thế nào, như hình thì chính nó đang gặp vấn đề với cái css display.\nOk, giờ thử chỉnh display trong element{}, thử cái display: contents thì nó ok rồi.\nRồi bây giờ chỉ cần vào cái card component, sửa lại cái css như sau:\n:host\n{\ndisplay\n:\ncontents\n;\n}\nNice!",
+  "url": "https://viblo.asia/p/voc-vach-angular-tips-sua-loi-display-flex-khi-tao-component-V3m5Wv4glO7",
+  "source": "Viblo"
+}

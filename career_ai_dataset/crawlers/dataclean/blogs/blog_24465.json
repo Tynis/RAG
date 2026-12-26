@@ -1,0 +1,6 @@
+{
+  "title": "Java SE 8 Oracle Certified Associate 1Z0-808 - #6",
+  "content": "1. Câu hỏi\n2. Phân tích\nĐây cũng là 1 câu hỏi khó, cần hiểu rõ về cách quản lý bộ nhớ, HEAP, STACK và cả hàm clone() của object\nGiải thích theo hình bên trên.\nArrayList<Counter> original = new ArrayList<>();\n=> Tạo 1 ArrayList object [Giả thiết ở địa chỉ\n15EE00\n] và biến 'original' trở đến địa chỉ này.\noriginal.add(new Counter(10));\n=> Tạo 1 Counter object [Giả thiết ở địa chỉ\n25AF06\n]. Set phần tử index 0 chỉ vào\n25AF06\n.\nArrayList<Counter> cloned = (ArrayList<Counter>) original.clone();\n=> Xem chi tiết hàm\nclone\ncủa ArrayList\nReturns a shallow copy of this ArrayList instance. (The elements themselves are not copied.)\noriginal.clone() Tạo ra 1 Object mới, [Giả thiết ở địa chỉ 45BA12] và copy nội dung của ArrayList tại [\n15EE00\n].\nKhi đó original != cloned nhưng original.get(0) == cloned.get(0).\n4. cloned.get(0).count = 5;\n=> cloned.get(0) tham chiếu đến 25AF06, khi đó cloned.get(0).count = 5;  sẽ sửa giá trị tại vùng nhớ đó.\nSystem.out.println(original);\nVì\noriginal\nvẫn dùng vùng nhớ {25AF06} nên sử dụng giá trị được update.\nĐáp án:\n3. Kết luận\nBạn có thể gõ code vào IDE để chạy lại và kiểm tra\nSource\ncho câu hỏi",
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-6-y37LdDjyLov",
+  "source": "Viblo"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/tich-hop-jenkins-voi-github-3RlL53Z24bB",
+  "title": "Tích hợp Jenkins với Github",
+  "content": "1. Tạo repository trên github\n2. Tại phần repo vừa tạo, vào mục setting > webhook:\n3. Tiếp theo ta sẽ add webhook và điền link public của jenkins + /github-webhook/.\nví du:\nhttps://7b5a-2402-800-61c5-f548-3d4a-bc98-5c72-a02e.ngrok-free.app/github-webhook/\nTrong đó:\nhttps://7b5a-2402-800-61c5-f548-3d4a-bc98-5c72-a02e.ngrok-free.app\nlà link public của jenkins.\n4. Tạo project trên jenkins.\nmục Source code management, chọn Git và điền repo git của mình vào,\nBranch build: chọn branch sử dụng để deploy\nBuild triger chọn GitHub hook trigger for GITScm polling\ncuối cùng save lại.\n5. Kiểm tra\nTa thử push code lên branch đã điển ranch build trong jenkins.\nSau khi push lên kiểm tra phần history của jenkins nếu thây như sau là kết nối thành công.\n.\nNhư trong ảnh trên ta sẽ thấy code sẽ đc pull về /var/jenkins_home/workspace/jenkins-study của container jenkins.\ngiờ ta thử chạy lệnh sau rồi truy cập vào để kiểm tra:\ndocker exec -it 98258ad1e51f /bin/bash\n(98258ad1e51f là Container ID của jenkins)\ncd /var/jenkins_home/workspace/jenkins-study\ntruy cập vào thư mục code đã pull về.\nKết quả là đã kết nối được jenkins với github.\nChúc các bạn thành công!",
+  "source": "Viblo"
+}

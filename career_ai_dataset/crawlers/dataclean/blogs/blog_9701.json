@@ -1,0 +1,6 @@
+{
+  "title": "[AWS Practioner] [2.総合サービス] 3. RDSとElastic Beanstalk",
+  "content": "1.RDS\n1.利点\nリレーショナルデータベースを自分で実行する場合に課題を解決する為、AWSでは、継続的な管理が不要で、リレーショナルデータベースの設定、運用、スケールを行う\nRDS (Relational Database Service)\nを用意しています。\nAmazon RDSでは現在、\nMySQL、Amazon Auzora、Microsoft SQL Server、PostgreSQL、MariaDB、Oracle\nの６種類のデータベースをサポートしています。\n2.特徴\nMulti-AZ機能\nRR（リードレプリカ機能）\nリードレプリカ機能は、読み取り専用のレプリケーションを作成できる機能です。\nこの機能を使うことで、親機に読み取りにかかる負荷を軽減できます。\nこれにより、親機のパフォーマンスが向上します。\n自動バックアップとリストア\nRDSの最大の特徴の自動バックアップ機能は、最大5分前までのリカバリが出来る機能です。\n障害時や誤作動が起きた際に、5分前の状態に戻すことが出来ます。\nこのバックアップも、簡単な設定を行うだけで、後はAWS側で勝手にバックアップを撮り続けてくれます。\nさらに、このバックアップデータは最長で35日間まで保存することが出来ます。\n3.ユーザーケース\n仮想プライベートクラウド内\n複数のAZにRDSがある\n2.Elastic Beanstalk\n1.概念\nAWS Elastic Beanstalk は PaaS (Platform as a Service) です。プラットフォーム全体をお客様のニーズに合わせて提供するサービスです。お客様は準備されたシステム上にコードを追加するだけで、アプリケーションがデプロイ出来る状態になります。\n2.コンポーネント\n3.作成手順\n1. 名前を定義\n2. 環境のtier選択\n3. 環境情報を選択\nプラットフォーム : Python, Apache, v.v..\nアプリケーションコード : ローカルで開発したソースコードをアップロードする（Zipファイル）\n5分ぐらいかかります。後でアプリケーションに対して作成されたURLにより誰でもどこからでもこのURLにアクセスできる。",
+  "url": "https://viblo.asia/p/aws-practioner-2総合サービス-3-rdsとelastic-beanstalk-ByEZkMaY5Q0",
+  "source": "Viblo"
+}

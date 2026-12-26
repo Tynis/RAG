@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "8. Làm thế nào để đưa CSS vào trong một trang web",
+  "answer": "CSS có thể được đưa vào tài liệu HTML theo ba cách:\nCSS nội tuyến: Các quy tắc CSS được áp dụng trực tiếp cho các phần tử HTML riêng lẻ bằng cách sử dụng thuộc tính style.\nCSS nội bộ: Các quy tắc CSS được đặt trong các thẻ <style> trong phần <head> của tài liệu HTML.\nCSS ngoài: Các quy tắc CSS được viết trong một tệp CSS riêng biệt và được liên kết với tài liệu HTML bằng cách sử dụng thẻ <link> trong phần <head>.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

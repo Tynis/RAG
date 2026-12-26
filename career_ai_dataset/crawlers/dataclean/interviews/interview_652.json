@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "7. Phân biệt finally, final và finalize",
+  "answer": "Final là một công cụ sửa đổi truy cập, finally là một block và finalize là một phương thức của một lớp đối tượng. Finally được thực thi khi được gọi. Final được thực thi sau khi khối try-catch được thực thi. Việc thực hiện nó không phụ thuộc vào ngoại lệ. Cuối cùng, finalize được thực thi trước khi đối tượng có thể bị hủy.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

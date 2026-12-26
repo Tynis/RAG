@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "5. Hãy giải thích cấu trúc của Flutter",
+  "answer": "Flutter tuân theo một kiến trúc có cấu trúc được gọi là Flutter Widget. Cây widget bao gồm các widget lồng vào nhau, tạo thành một hệ thống phân cấp. Các widget đại diện cho các thành phần giao diện người dùng của một ứng dụng và cấu trúc cây xác định cách chúng được sắp xếp và hiển thị. Flutter sử dụng cách tiếp cận khai báo, trong đó giao diện người dùng được xây dựng lại dựa trên những thay đổi đối với cây tiện ích con.\nĐọc thêm: So Sánh Điểm Giống Và Khác Nhau Giữa Flutter Và React Native",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

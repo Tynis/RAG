@@ -1,0 +1,6 @@
+{
+  "title": "Javascript  - How to copy text to clipboard",
+  "content": "Introduction\nClipboard.js is a Javascript library to copy text content to clipboard\nSetup\nVia CDN providers\n\nVia npm package\nnpm install clipboard --save\nUsage\nUsing HTML5 data atrribute  ''data-clipboard-target''  and  ''data-clipboard-action''\n''Copy text''  - The code below will copy text from textarea to clipboard when event click of button Copy to clipboard is trigger\n<textarea id=\"bar\">Text to be copied...</textarea>\n<!-- Trigger -->\n<button class=\"btn\" data-clipboard-action=\"copy\" data-clipboard-target=\"#bar\">\n    Copy to clipboard\n</button>\n''Cut text''  - The code below will cut text from textarea to clipboard when event click of button Copy to clipboard is trigger\n<textarea id=\"bar\">Text to be cut...</textarea>\n<!-- Trigger -->\n<button class=\"btn\" data-clipboard-action=\"cut\" data-clipboard-target=\"#bar\">\n    Cut to clipboard\n</button>\nDemo\n\nReference\n\n\n😎😎😎😎😎",
+  "url": "https://viblo.asia/p/javascript-how-to-copy-text-to-clipboard-gDVK2RWjKLj",
+  "source": "Viblo"
+}

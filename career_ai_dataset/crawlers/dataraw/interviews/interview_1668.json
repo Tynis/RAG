@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "React Router là gì?",
+  "answer": "React Router là một hệ thống thư viện định tuyến tiêu chuẩn được xây dựng trên React. Nó được sử dụng để tạo Định tuyến trong ứng dụng React bằng Bộ định tuyến React. Nó giúp bạn xác định nhiều tuyến đường trong ứng dụng. Nó cung cấp URL đồng bộ trên trình duyệt với dữ liệu sẽ được hiển thị trên trang web. Ngoài ra, React Router còn giúp duy trì cấu trúc và hành vi tiêu chuẩn của ứng dụng và chủ yếu được sử dụng để phát triển các ứng dụng web trang đơn.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

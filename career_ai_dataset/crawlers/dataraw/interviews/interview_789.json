@@ -1,0 +1,7 @@
+{
+  "category": "System Design Interview Là Gì? 7 Bước Xử Lý Phỏng Vấn Thiết Kế Hệ Thống Cho Dân IT",
+  "question": "System design interview là gì?",
+  "answer": "System design interview có nghĩa là phỏng vấn đánh giá khả năng thiết kế hệ thống, phát hiện lỗi và chỉnh sửa các thiết kế phần mềm quy mô lớn. Những cái tên lớn như Facebook, Google hay Amazon đều sử dụng hình thức phỏng vấn này để đánh giá khả năng xử lý vấn đề liên quan đến khả năng mở rộng (scalability), bộ nhớ đệm (caching), cân bằng tải (load balancing), bảo mật, v.v.\nChi tiết hơn, sau khi nhận câu hỏi từ nhà tuyển dụng, các ứng viên sẽ phải áp dụng kiến thức về thiết kế hệ thống để phân tích, xác định lỗi và giải quyết các vấn đề. Từ đó, nhà tuyển dụng sẽ chấm điểm xem liệu ứng viên có thể thật sự xây dựng được phần mềm chất lượng, không lỗ hổng hay không.",
+  "url": "https://glints.com/vn/blog/system-design-interview-la-gi/",
+  "source": "Glints Blog"
+}

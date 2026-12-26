@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "9. Các loại threads khác nhau trong Java là gì?",
+  "answer": "Thread là một luồng thực thi trong một chương trình. Các thread cho phép các ứng dụng Java phản hồi nhanh hơn và thuận tiện hơn bằng cách thực hiện nhiều tác vụ cùng một lúc.\nCó hai loại thread: thread người dùng và thread daemon. Thread daemon có mức độ ưu tiên thấp và chỉ cung cấp dịch vụ cho các thread người dùng. Mặt khác, thread người dùng là thread có mức độ ưu tiên cao.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

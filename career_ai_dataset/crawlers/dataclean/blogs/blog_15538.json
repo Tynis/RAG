@@ -1,0 +1,6 @@
+{
+  "title": "Resolved React refresh webpack plugin throws $RefreshSig$ is not defined",
+  "content": "While using Babel transform and the webpack hot reload middleware approach, and after build the project in PROD mode, an uncaught ReferenceError:\nR\ne\nf\nr\ne\ns\nh\nS\ni\ng\nRefreshSig\nR\ne\nf\nres\nh\nS\ni\ng\nis not defined error thrown in console.\nPer\nreact-refresh-webpack-plugin\ndocs\n:\nEnsure both the Babel transform (react-refresh/babel) and this plugin are enabled only in development mode!\nand the packages:\n\"@pmmmwh/react-refresh-webpack-plugin\": \"^0.5.4\"\n,\n\"react-refresh\": \"^0.11.0\"\n,\n\"webpack\": \"5.66.0\"\n,\nThis is my solution:\nconst mode = process.env.WEBPACK_SERVE ? 'development' : 'production';\nmodule.exports = {\n  module: {\n    rules: [\n      {\n        test: /\\.(ts|js)x?$/,\n        exclude: /node_modules/,\n        use: {\n          loader: 'babel-loader',\n          options: {\n            presets: ['@babel/preset-react', '@babel/preset-env', '@babel/preset-typescript'],\n            plugins: ['@babel/plugin-transform-runtime', mode!='production' && require.resolve('react-refresh/babel')].filter(Boolean),\n          },\n        },\n      },\n...\nNam Le -\n\n,",
+  "url": "https://viblo.asia/p/resolved-react-refresh-webpack-plugin-throws-refreshsig-is-not-defined-MG24BwRzJz3",
+  "source": "Viblo"
+}

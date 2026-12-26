@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn Java Thường Gặp Bạn Nên Tham Khảo",
+  "question": "Constructors trong Java là gì?",
+  "answer": "Constructors (Hàm ảo) trong Java là một phương thức được sử dụng để khởi tạo, trả về các đối tượng của lớp. Thông thường, một Constructors sẽ trùng tên với lớp mà nó được định nghĩa.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java/",
+  "source": "Glints Blog"
+}

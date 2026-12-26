@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Sự khác nhau giữa Session và Cookie là gì?",
+  "answer": "Sự khác biệt chính giữa Session (Phiên) và Cookie là cookie được lưu trữ trên máy tính của người dùng ở định dạng tệp văn bản, trong khi Session được lưu trữ ở phía máy chủ.\nCookie không thể chứa nhiều biến, mặt khác, Session có thể chứa nhiều biến.\nBạn có thể đặt thời hạn cho cookie theo cách thủ công, trong khi chỉ Session vẫn hoạt động miễn là trình duyệt được mở.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}

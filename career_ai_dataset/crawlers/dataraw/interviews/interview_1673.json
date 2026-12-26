@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Liên kết dữ liệu là gì và Angular triển khai loại liên kết dữ liệu nào?",
+  "answer": "Một câu hỏi phỏng vấn Angular nữa liên quan đến các hiểu biết cơ bản về loại framework này. Liên kết dữ liệu là một hiện tượng cho phép người dùng internet thao tác các phần tử của trang Web bằng trình duyệt. Nó sử dụng HTML động và không yêu cầu kịch bản hoặc lập trình phức tạp. Nhiều dev sử dụng liên kết dữ liệu trong các trang web có chứa các thành phần tương tác như biểu mẫu, máy tính, hướng dẫn và trò chơi. Hiển thị tăng dần của trang web giúp liên kết dữ liệu thuận tiện khi các trang có lượng dữ liệu khổng lồ.\nAngular sử dụng liên kết hai chiều. Bất kỳ thay đổi nào được thực hiện đối với giao diện người dùng đều được phản ánh trong trạng thái mô hình tương ứng. Ngược lại, bất kỳ thay đổi nào trong trạng thái mô hình đều được phản ánh trong trạng thái giao diện người dùng. Điều này cho phép framework kết nối DOM với dữ liệu Mô-đun thông qua bộ điều khiển. Tuy nhiên, cách tiếp cận này ảnh hưởng đến hiệu suất vì mọi thay đổi trong DOM đều phải được theo dõi.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

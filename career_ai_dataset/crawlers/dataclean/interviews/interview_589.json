@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "17. Làm thế nào để hiển thị một bảng trong HTML?",
+  "answer": "Để hiển thị một bảng trong HTML, bạn có thể sử dụng phần tử <table> cùng với các thẻ liên quan của nó:\n<table>: Định nghĩa chính bảng đó.\n<tr>: Đại diện cho một hàng của bảng.\n<th>: Định nghĩa một ô tiêu đề của bảng.\n<td>: Đại diện cho một ô dữ liệu bảng (thông thường).\n<caption>: Cung cấp chú thích cho bảng.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Làm quen với ReactJS (Phần 1)",
+  "content": "1. Tổng quan\nReactJS là thư viện JavaScript được sử dụng để xây dựng các thành phần UI có thể tái sử dụng được.\nNhiều người sử dụng ReactJS giống như phần V trong MVC, cung cấp một mô hình lập trình đơn giản và hiệu suất tốt hơn. React cũng có thể render trên server bằng Node và nó có thể cung cấp năng lượng cho các ứng dụng gốc bằng React Native. React thực hiện luồng dữ liệu một chiều, tối giản hơn so với data binding truyền thống.\nCác tính năng\nJSX\n- là phần mở rộng cú pháp JavaScript. Không cần thiết phải sửa dụng JSX trong React, nhưng nó được khuyến khích.\nComponents\n- React là tất cả về components. Bạn cần nghxi mọi thứ như là một component. Điều đó sẽ giúp bạn maintain code khi làm việc ở các dự án quy mô lớn.\nUnidirectional data flow and Flux\n- React thực hiện luồng dữ liệu một chiều giúp dễ dàng suy luận về ứng dụng của bạn. Flux là một partern giúp giữ cho dữ liệu của bạn một chiều.",
+  "url": "https://viblo.asia/p/lam-quen-voi-reactjs-phan-1-WAyK84LmKxX",
+  "source": "Viblo"
+}

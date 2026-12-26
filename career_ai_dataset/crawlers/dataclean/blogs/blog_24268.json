@@ -1,0 +1,6 @@
+{
+  "title": "🏷️ Contrastive Learning",
+  "content": "🔍 Trong ngữ cảnh bạn đang làm (ghép text ↔ image), nó cụ thể là:\n📛 Cross-Modal Contrastive Learning\nhoặc\n📛 Multimodal Contrastive Learning\n💥 Ví dụ nổi bật:\nMô hình\tÝ tưởng chính\nCLIP (OpenAI)\tHọc không gian chung cho text & image embeddings. Dùng contrastive loss để ghép caption đúng với ảnh.\nALIGN (Google)\tGiống CLIP nhưng scale lên hàng tỷ dữ liệu.\nSimCLR\tContrastive learning cho ảnh (image-only).\nMoCo\tMomentum contrast – image-only nhưng cũng dùng similarity matrix.\n🧠 Các kỹ thuật chính dùng trong đó:\nTên kỹ thuật\tMô tả\nContrastive Loss\tPhân biệt cặp dương (positive) và cặp âm (negative)\nInfoNCE\tPhiên bản chuẩn hoá của contrastive loss, dùng softmax + CE\nCosine Similarity\tĐo độ gần giữa vector embedding\nSoftmax over similarities\tXem mỗi dòng (text) như bài toán phân loại ảnh đúng trong batch\n📌 Tóm lại:\nTechnique này là một dạng Contrastive Learning, cụ thể là Cross-Modal Contrastive Learning nếu bạn áp dụng trên ảnh và văn bản.\nBạn cũng có thể nói:\n→ “CLIP-style contrastive loss”\n→ “InfoNCE loss over similarity matrix”\nMuốn mình gửi tài liệu đọc nhanh hoặc hình minh họa CLIP không?",
+  "url": "https://viblo.asia/p/contrastive-learning-bXP4WrbdV7G",
+  "source": "Viblo"
+}

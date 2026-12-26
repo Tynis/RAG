@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/nap-code-stm32-bang-st-link-v2-y3RL1yOkLao",
+  "title": "Nạp code stm32 bằng ST - LINK V2",
+  "content": "Trong bài hướng dẫn này, mình sẽ hướng dẫn các bạn sử dụng mạch nạp st-link v2 để nạp code cho\nstm32f103c8T6\n, dùng\nSTM32CubeIDE\n.\nBước 1:\nTrong STM32CubeIDE, click chuột phải vào Project hiện tại mở phần Properties -> C/C++ Build -> Settings -> MCU/MPU Post build outputs.\nBước 2:\nChọn ☑️\n☑️ Convert to binary file.\n☑️ Convert to Intel Hex file.\n=> Điều này sẽ giúp tạo ra 2 file:\n.bin\nvà\n.hex\nkhi ta build chương trình. Dùng 2 file này để nạp code\nSau đó nhấn,\nApply and Close\nBước 3: Mở phần mềm STM32 ST-LINK Utility\nNhấn vào\nConnect to the target\n: để kết nối với vi điều khiển.\nChọn\nTarget\ntrên thanh công cụ, tiếp chọn\nProgram\n. Một cửa sổ khác hiện ra, lúc này bạn vào thư mục Debug của dự án bạn đang thực hiện, sau khi build sẽ có 2 file\n.bin\nvà\n.hex\nchọn 1 file để nạp.\nChọn đường dẫn sau đó nhấn\nStart\nlà hoàn thành việc nạp code cho stm32.",
+  "source": "Viblo"
+}

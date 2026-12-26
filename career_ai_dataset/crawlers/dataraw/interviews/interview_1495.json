@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn C# Được Hỏi Nhiều Nhất",
+  "question": "Constructor là gì?",
+  "answer": "Constructor là một loại thành viên đặc biệt trong class C#. Nhiệm vụ của constructor là khởi tạo object của class. Khi gọi lệnh khởi tạo là bạn đang gọi đến thành viên đặc biệt này.",
+  "url": "https://glints.com/vn/blog/bo-cau-hoi-phong-van-c/",
+  "source": "Glints Blog"
+}

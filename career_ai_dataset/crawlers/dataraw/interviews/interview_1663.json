@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "Props trong React là gì?",
+  "answer": "Props trong React là đầu vào cho một thành phần của React. Chúng có thể có giá trị đơn hoặc các đối tượng có một tập giá trị sẽ được chuyển đến các thành phần của React trong quá trình tạo lập bằng cách sử dụng quy ước đặt tên gần giống với thuộc tính thẻ HTML.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "How to Build Command-Line Apps Part 4",
+  "content": "Chào mừng các bạn đã quay trở lại với series How to Build Command-Line Apps Part 4\nỞ các phần trước thì mình đã giới thiệu đến các bạn về cách sử dụng cơ bản của package : symfony/console\nHôm nay chúng ta sẽ tiếp tục với các ứng dụng mà package : symfony/console có thể làm tạo ra được.\nTrong chúng ta nếu các bạn thường hay làm việc với mysql trên server thì chắc hẳn chúng ta cũng rất quen thuộc với việc sử dụng mysql bằng command-line và khi truy xuất dữ liệu thì kết quả trả về sẽ ở dạng bảng quen thuộc. Hôm nay chúng ta cùng thử bắt đầu tạo ra các kết quả dạng bảng bằng package : symfony/console nhé.\nĐầu tiên chúng ta sẽ lại khởi tạo file main như sau :\nOkie, tiếp đến là khởi tạo file RenderCommand.php để thực thi :\nTiếp đến chúng ta sẽ khởi tạo Headers và Rows cho bảng :\nCuối cùng chúng ta sẽ chạy file main và xem kết quả :\nVô cùng đơn giản phải không\n. Phần table này thì không có thêm thay đổi về mặt hiển thị gì cả. Nên vào bài tiếp theo chúng ta sẽ thực hiện việc kết hợp xuất dữ liệu ra bảng với 1 số truy vấn trong database.\nHẹn gặp lại mọi người vào bài tiếp theo trong series nhé !!!~",
+  "url": "https://viblo.asia/p/how-to-build-command-line-apps-part-4-gAm5yaM85db",
+  "source": "Viblo"
+}

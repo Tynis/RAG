@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/customstringconvertible-trong-swift-1Je5E9AY5nL",
+  "title": "CustomStringConvertible trong Swift",
+  "content": "Trong bài viết này, mình sẽ giới thiệu về\nCustomStringConvertible\nprotocol trong Swift. Chúng ta sẽ cùng tìm hiểu qua ví dụ trong playground của Xcode.\nBắt đầu\nChúng ta sẽ tạo ra 2 class là Person và Book\nBây giờ sẽ khởi tạo 1 đối tượng Book và in thử nó ra xem\nChúng ta sẽ nghĩ nó sẽ in ra 1 đối tượng book với rất nhiều thông tin cụ thể như ta vừa khởi tạo, nhưng đây là kết quả\nVậy nếu chúng ta cần in ra các thông tin chi tiết về đối tượng book vừa khởi tạo để có thể đọc được, chúng ta cần phải sử dụng tới protocol CustomStringConvertible\nCustomStringConvertible\nGắn protocol CustomStringConvertible cho class Person\nThuộc tính description là bắt buộc và phần return sẽ là phần được in ra trong console khi sử dụng print()\nLúc này chúng ta có thể thấy được các thuộc tính của đối tượng authors như mong muốn.\nLàm tương tự với class Book\nCuối cùng khi in ra đối tượng book ta sẽ được kết quả\nVới việc sử dụng CustomStringConvertible sẽ giúp ích rất nhiều cho chúng ta trong việc code và debug, đây là một thuộc tính khá hay của Swift\nCuối cùng bạn có thể tìm hiểu kỹ hơn trên tài liệu chính thức của apple tại\nđây\nTài liệu tham khảo tại\nđây",
+  "source": "Viblo"
+}

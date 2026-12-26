@@ -1,0 +1,6 @@
+{
+  "title": "Cách sửa các gói bị hỏng(Broken Packages) trên Ubuntu 16.04 và Debian 9",
+  "content": "Cách 1: Sử dụng apt-get\nThông thường, một Broken Packages sau khi được cài đặt có thể tương đối dễ sửa, nhờ vào một công cụ tích hợp bên trong apt-get. Thực hiện các lệnh sau đây:\nsudo apt-get update --fix-missing\nsudo apt-get install -f\nHãy đợi khoảng 1-2 trước khi sử dụng\nsudo apt-get install -f\nđể server có thể xử lí hoàn toàn lỗi. Nếu cách trên không được, hãy thử cách 2\nSử dụng dpkg và apt-get\nChạy các lệnh dưới\nsudo dpkg --configure -a\n\nsudo apt-get clean\n\nsudo apt-get update\nHãy kiểm tra các Broken Packages đã sử dụng được chưa, nếu chưa hãy thử xóa các file Lock bằng cách:\nsudo rm /var/lib/apt/lists/lock\nSau đó hãy thử lại 3 lệnh trên một lần nữa",
+  "url": "https://viblo.asia/p/cach-sua-cac-goi-bi-hongbroken-packages-tren-ubuntu-1604-va-debian-9-oOVlYbAo58W",
+  "source": "Viblo"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "[AWS-02] Tạo user/group và phân quyền file và folder trên AWS EC2 Linux",
+  "content": "1/ Create user\n1.1 Authen by root\nsudo su -\n1.2 Add user\nuseradd hoa\n1.3 Set password for user\npasswd <password>\n1.4 Delete user\nuserdel <name of user>\n1.5 Search by vim\npress\nEsc\npress\n/\nSau khi tạo user rồi thì thử truy cập vào bằng account mới tạo xem đc k\n1.6 Cho phép user truy cập vào hệ thống bằng password\nvào file này\nvi /etc/ssh/ssh_config\ntìm từ\npassword\nnhấn\nEsc\n+\n/\n+ type \"\npassword\n\"\nsữa thì nhấn\nInsert\ntrên bàn phím\nlưu\nEsc + wq\n1.7 Restart service\nservice sshd restart\n2 Tạo nhóm user\nTạo nhóm\ngroupadd ketoan\nThêm user\nusermod -a -G <groupname> username\nvd: usermod -a -G ketoan hoa\nKiểm tra user đã nằm trong group hay chưa\nid hoa\nCấp toàn quyền truy cập cho một thư mục\nchmod -Rf 770 <ten thu muc>\nCấp quyền cho một user truy cập vào một thư mục\nchown -Rf :ketoan tienluong/\ntrong đó\nketoan\n: tên user\ntienluong/\n: tên thư mục\nREFERENCES\nYOUTUBE\nTIN HOC THAT LA DON GIAN",
+  "url": "https://viblo.asia/p/aws-02-tao-usergroup-va-phan-quyen-file-va-folder-tren-aws-ec2-linux-Az45byYwlxY",
+  "source": "Viblo"
+}

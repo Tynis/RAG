@@ -1,0 +1,6 @@
+{
+  "title": "[Homelab] #17 Cài đặt Backup cho Proxmox - Viblo",
+  "content": "Một trong ba người đã truyền cảm hứng cho tôi đã từng nói như thế này\nThế thì bài toán tiếp theo chúng ta cần làm sẽ là Backup và Restore.\nThiết lập lại cái ổ cứng\nLúc làm YT dlp tôi đã từng làm cho cái ổ cứng thành chỗ chứa lvm (Ổ cứng cho VM) thế nên là phải format lại mọi thứ trong cái ổ cứng này.\nTắt và detach ổ cứng ra khỏi LXC yt dlp\nvgdisplay #Xem tên VG (Volume Group)\nlvdisplay #Xem tên LV (Logical Volume)\n\nlvremove /dev/vg-hdd500/vm-112-disk-0 #Xoá LV\nvgremove vg-hdd500  #Xoá VG\n### Format lại\nmkfs.ext4 /dev/sdd\nmkdir /mnt/backup-hdd\nmount /dev/sdd /mnt/backup-hdd\n### Thêm vào fstab để auto-mount\necho \"/dev/sdd /mnt/backup-hdd ext4 defaults 0 0\" >> /etc/fstab\nCấu hình backup trong Proxmox\nQuay lại Proxmox UI, vào data center -> Storange\nẤn add và điền như hình\nXuống mục backup và add\nThông số muốn như nào thì tuỳ bạn.\nNhững bản Backup đầu tiên",
+  "url": "https://viblo.asia/p/homelab-17-cai-dat-backup-cho-proxmox-oW4oeeDzLml",
+  "source": "Viblo"
+}

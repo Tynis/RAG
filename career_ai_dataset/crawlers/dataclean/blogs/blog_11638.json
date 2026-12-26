@@ -1,0 +1,6 @@
+{
+  "title": "Update 2020 Hacks Css các trình duyệt IE11 / Edge / Chrome / Safari / Firefox",
+  "content": "Chủ đề muôn thủa hack css. =)) .\nLàm thế nào tôi chỉ muốn css này hiển thị ở trình duyệt này, những trình duyệt khác không nhận nó?\nVậy các bạn tham khảo dưới này nhé, mình có viết 1 bài hack css rồi nhưng nó quá rắc rối tới hơi khó hiểu, bài này là update cách mới nhất nhé, chỉ cần 1 dòng là các bạn có thể thoả mái hack rồi\nDưới đây là hack từng trình duyệt:\n1.  IE11\n/* IE11 */\n_:-ms-lang(x)::-ms-backdrop, .selector {}\n2. Edge(EdgeHTML)\n/* Edge(EdgeHTML) */\n_:-ms-lang(x)::backdrop, .selector {}\n3. Edge(Chromium)\n/* Edge(Chromium) */\n_:lang(x)::-ms-, .selector {}\n4. Chrome\n/* Chrome */\n_:lang(x)::-internal-media-controls-overlay-cast-button, .selector {}\n5. Safari\n/* Safari */\n_:lang(x)+_:-webkit-full-screen-document, .selector {}\n6. Firefox\n/* Firefox */\n_:lang(x)::-moz-placeholder, .selector {}\nHacks gộp trình duyệt\nEdge(EdgeHTML) & IE11 & IE10\n/* Edge(EdgeHTML) & IE11 & IE10 */\n_:-ms-lang(x), .selector {}\nEdge(Chromium) & Chrome & Safari & Firefox\n/* Edge(Chromium) & Chrome & Safari & Firefox */\n_:lang(x)::-webkit-, .selector {}",
+  "url": "https://viblo.asia/p/update-2020-hacks-css-cac-trinh-duyet-ie11-edge-chrome-safari-firefox-gAm5y1OX5db",
+  "source": "Viblo"
+}

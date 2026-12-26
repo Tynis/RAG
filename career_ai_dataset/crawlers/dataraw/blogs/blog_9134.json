@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/su-dungyield-trong-ruby-Qbq5QAGR5D8",
+  "title": "Sử dụngYield trong ruby?",
+  "content": "1. Định nghĩa Yield\nThe yield là một phương thức cho phép truy cập vào khối code. Phương thức cho phép chúng ta điều khiển Yield bằng 1 cách khác.\n2. Cách sử dụng\nVí dụ: Truyền vào một phương thức cho Yield\ndef block_test\nputs \"Chúng ta đang ở đây\"\nputs \"Chúng ta đang code\"\nyield\nputs \"Đây là A\"\nend\nblock_test { puts \"Còn đây là B.\" } # Truy cập vào block_test và sử dụng yield\nOutput:\n\"Chúng ta đang ở đây\"\n\"Chúng ta đang code\"\n\"Còn đây là B\"\n\"Đây là A\"\nKết quả: Code sẽ chạy phần block_test và sử dụng lại yield puts ” Còn đây là B.”\nBạn cũng có thể truyền tham số cho lệnh yield.\nVí dụ: Truyền vào tham số cho Yield.\ndef yield_name(name)\nputs \"Chúng ta đang ở đây.\"\nyield(\"Anh\")\nputs \"Ở giữa 2 yield.\"\nyield(name) # truyền tham số vào cho Yield\nputs \"Kết thúc.\"\nend\nyield_name(\"Phong\") { |n| puts \"Đây là #{n}.\" }\nOutput:\n\"Chúng ta đang ở đây.\"\n\"Đây là Anh.\"\n\"Ở giữa 2 yield.\"\n\"Đây là Phong\"\n\"Kết thúc.\"\nKết quả: Khi chạy đến yield(“Anh”) thì n bây giờ sẽ là Anh và sẽ in ra đây là Anh. Khi chạy đến yield(name) thì bây giờ n sẽ là Phong và in ra kết quả.",
+  "source": "Viblo"
+}

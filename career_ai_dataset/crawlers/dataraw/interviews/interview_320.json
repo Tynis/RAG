@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "2. Ngôn ngữ Dynamically Typed Language là gì?",
+  "answer": "Trước khi tìm hiểu Dynamically Typed Language, bạn cần hiểu Typed là gì. Typed đề cập đến type-checking hay dịch nôm na là “kiểm tra kiểu” trong ngôn ngữ lập trình. Trong một ngôn ngữ strongly-typed như Python, “1” + 2 sẽ dẫn đến lỗi loại vì các ngôn ngữ này không cho phép “type-coercion” (chuyển đổi ngầm định các loại dữ liệu). Mặt khác, một ngôn ngữ weakly-typed, chẳng hạn như Javascript, sẽ chỉ xuất ra kết quả là “12”.\nType-checking có thể được thực hiện ở hai giai đoạn –\nTĩnh – Kiểu dữ liệu được kiểm tra trước khi thực hiện.\nĐộng – Các kiểu dữ liệu được kiểm tra trong quá trình thực thi.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

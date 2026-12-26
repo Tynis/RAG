@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Điều gì sẽ xảy ra nếu bạn xác định một biến mà không có từ khóa?",
+  "answer": "Về mặt kỹ thuật, nếu xác định một biến mà không có từ khoá sẽ gây rò rỉ bộ nhớ.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

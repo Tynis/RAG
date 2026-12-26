@@ -1,0 +1,6 @@
+{
+  "title": "Upload image in Laravel using base64 encode",
+  "content": "Trong bài viết này, tôi sẽ chia sẻ một cách chuyển đổi hình ảnh định dạng\nBase64\nthành hình ảnh. Tất cả dữ liệu đều được trích xuất từ chuỗi mã hóa\nBase64\n, chúng ta có thể encode đoạn mã đó và lưu lại dưới dạng file hình ảnh.\nBase64 là gì?\nBase64\nlà một chương trình mã hóa chuỗi ký tự bằng cách dùng thay thế các ký tự trong bảng mã ASCII 8 bit thông dụng thành bảng mã 6 bit. Nó thường được sử dụng để mã hóa các tập tin đa phương tiện (hình ảnh, âm thanh, video,…). Ký tự 64 trong Base64 là đại diện cho 64 ký tự trong bãng mã ASCII. Base64 thường được sử dụng trong việc truyền tải email. Tuy nhiên, ngày nay người ta đã sử dụng nó vào việc truyền tải hình ảnh trên website.",
+  "url": "https://viblo.asia/p/upload-image-in-laravel-using-base64-encode-RnB5pB0rZPG",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "12. Phương thức finalize() là gì?",
+  "answer": "Đây là một phương thức trong lập trình hướng đối tượng, nó sẽ tự động được gọi khi đối tượng bị hủy.\nĐây được coi là một phương tự động dọn dẹp các tài nguyên có liên quan đến đối tượng nhưng không còn được sử dụng nữa.\nĐây là tác vụ được gọi một cách tự động và không do người dùng kiểm soát.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

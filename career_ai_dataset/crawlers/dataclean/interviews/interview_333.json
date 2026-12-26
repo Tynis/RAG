@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "14. Tính kế thừa hoạt động như thế nào trong Python? Hãy giải thích bằng một ví dụ",
+  "answer": "Kế thừa là một khái niệm quan trọng trong lập trình hướng đối tượng, cho phép một lớp kế thừa các thuộc tính và phương thức từ một lớp khác. Trong Python, bạn có thể tạo một lớp con bằng cách chỉ định lớp cơ sở trong dấu ngoặc đơn sau tên lớp.\nDưới đây là một ví dụ:",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "[RASA 3] - Bài 2: Nhúng Chatbot Rasa vào website UI",
+  "content": "Bài trước mình đã thực hành\nlàm quen với Rasa 3 và dạy chatbot chào hỏi cơ bản\n.\nTuy nhiên chatbot mà dùng giao diện command line thì nhìn cũng hơi chán nên mình sẽ nhúng Chatbot rasa vào giao diện website.\nVì mục đích bài này chỉ là có một giao diện chat thay thế command line cho đẹp thôi nên mình sẽ làm theo cách đơn giản và nhanh nhất có thể, không đi sâu vào các config, nếu muốn hiểu sâu hơn bạn có thể xem thêm ở\ntrang tài liệu của Rasa\nnhé.\nBuild Websocket Rasa\nBước 1\n: Trong file credentials.yml thêm đoạn code sau:\nsocketio:\n  user_message_evt: user_uttered\n  bot_message_evt: bot_uttered\n  session_persistence: true\nRasa có hỗ trợ Authentication cho quá trình truyền nội dung chat nữa nhưng ở bài này mình chưa muốn đi sâu, bạn có thể xem thêm ở trang chính của Rasa mình để link đưới phần \"",
+  "url": "https://viblo.asia/p/rasa-3-bai-2-nhung-chatbot-rasa-vao-website-ui-EbNVQZnW4vR",
+  "source": "Viblo"
+}

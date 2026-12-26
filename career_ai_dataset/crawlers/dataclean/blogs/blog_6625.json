@@ -1,0 +1,6 @@
+{
+  "title": "Tips code Javascript",
+  "content": "Bài viết chỉ mang tính chất LƯU HỌC HỎI\n. Mọi ý kiến đóng góp của mọi người mình xin cảm ơn nhé!\n1. Shorthand Evaluate\nKhi gán giá trị của biến cho biến khác, chúng ta thường muốn đảm bảo rằng giá trị biến đó không null, không undefinded hoặc rỗng, vì vậy mà cần phải viết một loạt điều kiện để kiểm tra:\nlet variable2;\nif (variable1 !== null || variable1 !== undefined || variable1 !== '') {\n     variable2 = variable1;\n} else {\n    variable2 = \"\";\n}\nCó thể rút ngắn gọn thành:\nconst variable2 = variable1  || \"\";\n2. Convert array of objects into array of properties\nvar someJsonArray = [\n  {id: 0, name: \"name\", property: \"value\", therproperties: \"othervalues\"},\n  {id: 1, name: \"name1\", property: \"value1\", otherproperties: \"othervalues1\"},\n  {id: 2, name: \"name2\", property: \"value2\", otherproperties: \"othervalues2\"}\n];\nvar finalArray = someJsonArray.map(function (obj) {\n  return obj.id;\n});\nconsole.log(finalArray); ==> Kết Quả:[0, 1, 2]",
+  "url": "https://viblo.asia/p/tips-code-javascript-gDVK2zz2KLj",
+  "source": "Viblo"
+}

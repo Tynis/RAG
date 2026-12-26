@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "19. Các loại mảng (arrays) khác nhau trong PHP là gì?",
+  "answer": "Có ba loại mảng (arrays) có sẵn trong PHP:\nMảng được lập chỉ mục – Một mảng có chỉ số bằng số được gọi là mảng được lập chỉ mục. Các giá trị được lưu trữ theo thứ tự tuyến tính và có thể được truy cập bằng các phương tiện tuyến tính.\nMảng kết hợp – Một mảng bao gồm các chuỗi làm chỉ mục còn được gọi là mảng kết hợp. Điều này lưu trữ các giá trị phần tử liên kết với các giá trị chính, thay vì theo thứ tự chỉ mục tuyến tính nghiêm ngặt.\nMảng đa chiều – Một mảng nhiều chiều chứa một hoặc nhiều mảng. Ở đây, nhiều chỉ số được sử dụng để truy cập các giá trị.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

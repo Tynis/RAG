@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/tat-enrollment-tokens-trong-elasticsearch-va-kibana-EvbLbB3QLnk",
+  "title": "Tắt enrollment tokens trong Elasticsearch và Kibana",
+  "content": "Để tắt enrollment tokens trong Elasticsearch và Kibana, bạn có thể làm theo các bước sau:\nBước 1: Cấu Hình Elasticsearch\nMở file cấu hình elasticsearch.yml:\nThêm hoặc chỉnh sửa các dòng sau:\nxpack.security.enabled: true\nxpack.security.authc.enrollment.enabled: false\nBước 2: Cấu Hình Kibana\nMở file cấu hình kibana.yml:\nelasticsearch.username: \"<your_username>\"\nelasticsearch.password: \"<your_password>\"\nxpack.security.enabled: true\nxpack.security.authc.enrollment.enabled: false\nBước 3: Khởi Động Lại Dịch Vụ\nSau khi thực hiện các thay đổi trong cấu hình, bạn cần khởi động lại cả Elasticsearch và Kibana để các thay đổi có hiệu lực.\nĐối với Elasticsearch:\nbash\nCopy code\nkubectl rollout restart deployment/elasticsearch-deployment -n elks\nĐối với Kibana:\nbash\nCopy code\nkubectl rollout restart deployment/kibana-deployment -n elks\nKết Luận\nSau khi thực hiện các bước trên, bạn sẽ tắt được enrollment tokens trên cả Elasticsearch và Kibana. Nếu bạn cần thêm thông tin hoặc có câu hỏi khác, hãy cho tôi biết nhé!",
+  "source": "Viblo"
+}

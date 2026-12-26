@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Pipes trong Angular là gì?",
+  "answer": "Pipes là các chức năng đơn giản được thiết kế để chấp nhận một giá trị đầu vào, xử lý và trả về dưới dạng đầu ra, một giá trị được chuyển đổi theo cách hiểu kỹ thuật hơn. Angular hỗ trợ một số pipes tích hợp. Tuy nhiên, bạn cũng có thể tạo các pipes tùy chỉnh phục vụ cho nhu cầu của mình.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

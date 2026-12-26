@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Golang Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Các kiểu dữ liệu trong Golang?",
+  "answer": "Trong Golang bao gồm 3 kiểu dữ liệu cơ bản:\nKiểu bool (true or false)\nKiểu dữ liệu số: int, byte, float, complex, v.v.\nKiểu chuỗi",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-golang-thuong-gap/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "11. RDBMs là gì?",
+  "answer": "Hệ thống quản lý cơ sở dữ liệu quan hệ (RDBMS) là một chương trình được sử dụng để quản lý cơ sở dữ liệu quan hệ. Nó đóng vai trò là nền tảng của các hệ thống cơ sở dữ liệu hiện đại như MySQL, Microsoft Access, Microsoft SQL Server và Oracle. RDBMS sử dụng SQL để lấy dữ liệu từ cơ sở dữ liệu.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

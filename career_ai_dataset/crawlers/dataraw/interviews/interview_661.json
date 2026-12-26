@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "17. PHP và HTML tương tác với nhau như thế nào?",
+  "answer": "Bạn có thể tạo HTML bằng cách sử dụng tập lệnh PHP. Ngoài ra, bạn có thể chuyển thông tin từ HTML sang PHP. PHP thực thi trên máy chủ và trả về kết quả của nó ở dạng chuỗi, mảng và đối tượng. Sau đó, chúng sẽ hiển thị các giá trị đã đề cập trong HTML.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

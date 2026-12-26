@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/r8-the-new-code-shrinker-from-google-gDVK22xeKLj",
+  "title": "R8, the new code shrinker from Google",
+  "content": "R8\nKích thước APK là một yếu tố quan trọng đối với các developer cũng như user. Thu gọn code giúp giảm kích thước APK của bạn bằng cách loại bỏ code và resource không sử dụng.\nGoogle chuẩn bị release R8 ở phiên bản AS 3.4, vậy R8 là gì ?\nR8 does all of shrinking, desugaring and dexing in one step. When comparing to the current code shrinking solution, Proguard, R8 shrinks the code faster while improving the output size.\nNôm na thì R8 là thế hệ tiếp theo của\nProguard\n, R8 thực hiện tất cả các thao tác thu nhỏ, desugaring và dexing trong một bước. Khi so sánh với giải pháp thu hẹp mã hiện tại, Proguard, R8 thu nhỏ mã nhanh hơn trong khi cải thiện kích thước đầu ra.\nBiểu đồ so sánh giữa\nProguard\nvà\nR8\nHow to try it\nBản beta R8 có trên Android Studio 3.3, để sử dụng bạn hãy vào  project's gradle.properties file và thêm dòng sau :\nandroid.enableR8=true\nHoặc có thể sử dụng đầy đủ các tính năng của\nR8\nbằng cách sử dụng lệnh này :\nandroid.enableR8.fullMode=true\nTừ AS 3.4 thì\nR8\nsẽ mặc định được thêm vào, hãy đón chờ nhé\nCám ơn các bạn đã đọc bài của mình.\nNguồn tại\nđây",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Promise có thể có ở trạng thái nào?",
+  "answer": "Promise có thể ở một trong ba trạng thái sau:\nPending (đang chờ xử lý): trạng thái ban đầu của promise\nFulfilled (hoàn thành): được cập nhật khi promise đã được thực hiện thành công.\nRejected (bị từ chối): khi promise đã bị từ chối, có lỗi.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn Java Thường Gặp Bạn Nên Tham Khảo",
+  "question": "Collection trong Java là gì, liệt kê các interface và class của nó",
+  "answer": "Collection trong Java là khuôn khổ cung cấp kiến trúc lưu trữ và thao tác tới nhóm đối tượng. Bạn có thể thực hiện tất cả các hoạt động như tìm kiếm, chèn, phân loại, v.v, trên một dữ liệu nhờ Java Collection.\nCác interface của Java Collection: Set, List, Queue, Deque, v.v.\nCác class của Java Collection: ArrayList, Vector, LinkedList, HashSet, PriorityQueue, v.v.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java/",
+  "source": "Glints Blog"
+}

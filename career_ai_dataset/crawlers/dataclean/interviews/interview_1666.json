@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "React Hook có hoạt động với tính năng nhập tĩnh không?",
+  "answer": "Nhập tĩnh đề cập đến quá trình kiểm tra mã trong thời gian biên dịch để đảm bảo tất cả các biến sẽ được nhập tĩnh. React Hooks là các hàm được thiết kế để đảm bảo tất cả các thuộc tính phải được nhập tĩnh. Để thực thi nhập tĩnh chặt chẽ hơn trong mã bạn có thể sử dụng API React với các Hook tùy chỉnh.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

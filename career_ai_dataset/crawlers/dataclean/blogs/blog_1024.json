@@ -1,0 +1,6 @@
+{
+  "title": "Call spring boot's api from controller zend framework",
+  "content": "Làm thế nào để gọi api từ spring boot ở zf2?\n* Các thư viện *\nuse Zend\\Http\\Request;\nuse Zend\\Http\\Client;\nuse Zend\\Stdlib\\Parameters;\n* Step 1 : Khởi tạo request\n$request = new Request();\n* Step 2 : Tạo header cho request vừa tạo\n$request->getHeaders()->addHeaders(array(\n    'Content-Type' => 'application/x-www-form-urlencoded; charset=UTF-8'\n));\n* Step 3 : Tạo uri cho request vừa tạo\n$uri = \" \"\n$request->setUri($uri);\n* Step 4 : Tạo method ứng với api muốn gọi (vd : POST)\n$request->setMethod('POST');\n* Step 5 : Tạo các tham số cần chuyền (Với method POST)\n$request->setPost(new Parameters(array('someparam' => $somevalue)));\n* Step 6 : Tạo client để dispatch request đó\n$client = new Client();\n$response = $client->dispatch($request);\n* Step 7 : Giải mã response data\n$data = json_decode($response->getBody(), true);",
+  "url": "https://viblo.asia/p/call-spring-boots-api-from-controller-zend-framework-3Q75w8k7KWb",
+  "source": "Viblo"
+}

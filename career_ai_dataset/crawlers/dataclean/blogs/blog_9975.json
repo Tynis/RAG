@@ -1,0 +1,6 @@
+{
+  "title": "Implement paged paging architecture component + rxjava",
+  "content": "1, Lời mở đầu\nXin chào mọi người hôm nay mình sẽ hướng dẫn mọi người cách làm việc với paging trong architecture component kết hợp với RxJava, LiveData, ViewModel.\nGiải thích từng dòng code thì khá là khó hiểu và không trực quan nên mình sẽ đưa ra code mình làm.\nChú ý: Trong ví dụ mình sử dụng Kotlin và mô hình MVVM.\n2. Coding\nBước 1: Import paging dependency vào trong project của bạn:\nChú ý: Do mình đang sử dụng kotlin và androidX, hãy tham khảo link sau để add dependency cho phù hợp: (\n#paging\nBước 2: Tạo class dataSource extend PageKeyedDataSource:\nBước 3: Tạo Factory Class extend DataSource.Factory:\nBước 4: Tạo Repository Class:\nBước 5: Implement repository class trong ViewModel:\nBước 6: Xem kết quả nào:\n3. Kết luận\nAndroid đang thay đổi khá nhiều về công nghệ nên mọi người chú ý update thường xuyên.\nCảm ơn mọi người đã theo dõi bài viết của mình.\nBài viết tới mình sẽ cố gắng đưa ra 1 công nghệ mới cho mọi người. Happy coding !",
+  "url": "https://viblo.asia/p/implement-paged-paging-architecture-component-rxjava-Qpmle27k5rd",
+  "source": "Viblo"
+}

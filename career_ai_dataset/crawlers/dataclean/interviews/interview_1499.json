@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn C# Được Hỏi Nhiều Nhất",
+  "question": "Thời gian chạy của ngôn ngữ chung -CLR, bạn hiểu như thế nào?",
+  "answer": "CLR (Common Language Runtime) có thể thực thi chương trình ở nhiều ngôn ngữ khác nhau, bao gồm cả C#. Thời gian chạy của ngôn ngữ chung (CLR) có cấu trúc hỗ trợ xử lý tác vụ quản lý bộ nhớ, thu thập rác, xử lý bảo mật, và giống như một hệ thống xử lý thường gặp với đầy đủ các thành phần.",
+  "url": "https://glints.com/vn/blog/bo-cau-hoi-phong-van-c/",
+  "source": "Glints Blog"
+}

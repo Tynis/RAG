@@ -1,0 +1,6 @@
+{
+  "title": "[AWS Practioner] [1.主要なサービス] 2.VPC",
+  "content": "VPCに関連するCoreServiceについて概要的に紹介されていただく。\n以下の写真にはVPCのメイン機能を順番に説明する。\n1. VPC\nVPC\n(Virtual Private Cloud)は自分 (\nPrivate\n) で定義できる仮想 (\nVirtual\n)クラウド (\nCloud\n)という意味です。IP帯を選択するから、subnet作成、route table、gateway定義、安全性及びデータベースにアクセスためにIPv4とIpv6利用するまで自分で決定する環境を作成できる。\nVPCの設定も更新できる、他のVPCからアクセスPublic Subnetも作成できる、逆にインターネットをアクセスしないPrivateのサーバーとデータベースも作成できる。安セキュリティを強化ためにRoute table, net gatewayによってセキュリティのレイアを追加できる。\n2. Subnet\n管理しやすいのためにVPCを\nSubnet\nに仕切る。一つのsubnetに複数のinstanceがあることが出来る。\n通常はPublicとPrivateに分ける。PublicはInternetにアクセスするServiceに向け、むしろPrivateはInternetにアクセス不要のService（例：データベース）。詳しくは\nSubnetの詳細\nに参考してください。\n3. Gateway\nVPCは\nGateway\n経由にInternetに繋がる。route提供するによってInternetに繋げるのを許可する。Internet GatewayによってInstanceがInternetに繋げる、かつ外のresouceもこのInstanceにアクセスできるようになる。\n4. Route Table\n簡単というと\nTable\nを見てから\nRoute\nをわかるようになる。例えばSubnetAからSubnetBまで行ける、SubnetCは外のインターネットにアクセスできる。一つのSubnetは一つのRoute Tableに繋げるけど、一つのRoute Tableは複数のSubnetに紐づくできる。\n5. EC2 Instance\nインスタンスとは AWS クラウドにある仮想サーバーです。EC2を作成仕方について\nリンク\nを参考してください。\n参考資料\nSubnetの詳細\nEC2 Instance作成仕方",
+  "url": "https://viblo.asia/p/aws-practioner-1主要なサービス-2vpc-bWrZnmqQKxw",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "15. Làm thế nào để truy cập các thành viên cha mẹ (parent members) trong lớp con (child class)?",
+  "answer": "Trong Python, bạn có thể truy cập các parent members (thuộc tính hoặc phương thức) trong một child class – lớp con bằng cách sử dụng hàm super(). Hàm super() trả về một đối tượng tạm thời của lớp parent, cho phép bạn gọi các phương thức của nó hoặc truy cập các thuộc tính của nó.\nĐây là một ví dụ:",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

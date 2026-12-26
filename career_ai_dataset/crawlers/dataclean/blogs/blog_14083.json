@@ -1,0 +1,6 @@
+{
+  "title": "Host CI/CD web tĩnh dựa vào AWS S3, AWS pipeline và Github (Part 2)",
+  "content": "Ở\npart 1\n, chúng ta đã tìm hiểu về cách host static website bằng Amazon S3, ở bài này chúng ta sẽ tiến hành tạo pipeline và tiến hành liên kết với Github, chạy CI/CD, etc,...\nTạo code pipeline mới\nChọn Github version\nLiên kết với Github\nChọn repo và branch và click Next.\nVì là static web nên chúng ta bỏ qua bước build, chọn Skip build stage -> Skip\nThêm deploy và click next\nXác nhận lại lần nữa và bấm vào \"Create Pipeline\"\nChúng ta có thể xác nhận việc source và deploy\nTiến hành kiểm trả lại host, quay lại Bucket, và tìm đến file index.html\nTips\nKiểm tra CI/CD bằng các chỉnh sửa lại source code trong github, Pipeline sẽ tự động deloy lại lần nữa.\nClean up\nEmpty bucket and delete each bucket -> Làm rỗng bucket và xóa mỗi bucket\nDelete Pipelines -> Xóa pipeline\nDelete exits policy and role releated to pipeline -> Trong IAM, Xóa policy và liên quan đến pipeline",
+  "url": "https://viblo.asia/p/host-cicd-web-tinh-dua-vao-aws-s3-aws-pipeline-va-github-part-2-aWj53zPPl6m",
+  "source": "Viblo"
+}

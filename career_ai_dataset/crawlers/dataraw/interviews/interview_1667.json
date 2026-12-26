@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "Hiệu suất của việc sử dụng Hooks sẽ khác như thế nào so với các lớp?",
+  "answer": "React Hooks sẽ tránh được rất nhiều chi phí như tạo cá thể, liên kết các sự kiện, v.v., có trong các lớp.\nCác hook trong React sẽ tạo ra các cây thành phần nhỏ hơn vì chúng sẽ tránh được việc lồng nhau tồn tại trong HOC (Các thành phần thứ tự cao hơn) và sẽ hiển thị các props dẫn đến việc React phải thực hiện ít công việc hơn.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

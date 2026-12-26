@@ -1,0 +1,6 @@
+{
+  "title": "100 ngày học DevOps (ngày 4)",
+  "content": "Tiếp tục hành trình 100 ngày Devops nhé các bạn , ngày 4 này mình sẽ giới thiệu cấu hình cài đặt CloudWatch log agent Installation trên Centos7\nVấn đề cảnh cáo khi hệ thống có sự cố là vô cùng quan trong, chúng ta hãy đi tìm hiểu giải pháp bên dưới .\nProblem Statement :\nViệc chúng ta cần làm là Collect System log (/var/log/messages and /var/log/secure) và đẩy nó vào CloudWatch Logs\nTiếp đến là collect những metrics từ Memory, Disk Space, Swap Utilization\nSolution :\nAWS Console\nAWS System Manager\nCloudWatch Logs là gì.\nAmazon CloudWatch được sử dụng để theo dõi, lưu trữ và truy cập các file logs từ Amazon Elastic Compute Cloud (Amazon EC2),  AWS CloudTrail, Route 53, DNS Logs hoặc từ những nguồn khác , và sau đó bạn có thể truy xuất dữ liệu logs được liên kết từ CloudWatch Logs\nContinue reading ...\nLink\n(Viết bài trên Viblo phải down rồi upload hình lên mệt quá\n, nên tạm thời mình direct link sang bên dưới nha . có thời gian nhiều mình sẽ viết lên Viblo )\nNguồn :",
+  "url": "https://viblo.asia/p/100-ngay-hoc-devops-ngay-4-ORNZqGYM50n",
+  "source": "Viblo"
+}

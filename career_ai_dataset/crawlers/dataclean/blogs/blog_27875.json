@@ -1,0 +1,6 @@
+{
+  "title": "[TIL] Tại sao ['1', '7', '11'].map(parseInt) lại bằng [1, NaN, 3] trong Javascript",
+  "content": "Đoạn code\n['1', '7', '11'].map(parseInt)\nkhông thực hiện như mong muốn bởi\n.map\ngửi 3 arguments vào trong hàm\nparseInt\ntrên mỗi record. Giá trị thứ 2 của argument truyền vào\nparseInt\nđược tính như một radix  parameter (ví dụ parseInt('123', 10)). Vì vậy nên mỗi record string trong mảng được parse với các radix khác nhau. 7 radix = 1\nparseInt(7, 1)\n= NaN, 11 radix = 2\nparseInt(11, 2)\n= 3, 1 thì vẫn sẽ parse đúng bởi mặc định parseInt radix đã bằng 0. 0 cũng là một falsy\nMột cách xử lý vấn đề này là sử dụng đoạn code\n['1','7','11'].map(v => parseInt(v)\n, hoặc với lodash\n_.map(['1','7','11'], _.parseInt)\nBài viêt hơi ngắn nhưng bạn cũng có thể biết thêm một cái mới từ javascript, chờ một bài TIL sau của mình nhé ^^",
+  "url": "https://viblo.asia/p/til-tai-sao-1-7-11mapparseint-lai-bang-1-nan-3-trong-javascript-Az45bzrQ5xY",
+  "source": "Viblo"
+}

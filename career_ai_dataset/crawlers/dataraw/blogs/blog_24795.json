@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/websphere-maximo-import-chung-chi-ssl-tu-gmail-pPLkNgRNJRZ",
+  "title": "[WEBSPHERE - MAXIMO] - IMPORT chứng chỉ SSL từ Gmail",
+  "content": "1. Đăng nhập Websphere Admin Console\n2. Vào\nSecurity → SSL certificate and key management\nChọn\nKey stores and certificates\nChọn\nCellDefaultTrustStore\nTrong phần* Additional Properties* chọn\nSigner certificates\n3. Trong phần\nSigner certificates\n, chọn:\n[Retrieve from port]\nHost:\nsmtp.gmail.com\nPort: 465\nAlias: smtp.gmail.com_cert\n4. Nhấn\nRetrieve Signer Information\n5. Nếu chứng chỉ hiển thị hợp lệ → bấm OK hoặc Apply\n6. Save configuration\nCấu hình SSL trong System properties (MAXIMO)\n| Property Name               | Value                         |\n| --------------------------- | ----------------------------- |\n| `mail.smtp.host`            | `smtp.gmail.com`              |\n| `mail.smtp.port`            | `465`                         |\n| `mail.smtp.ssl.enable`      | `true`                        |\n| `mail.smtp.auth`            | `true`                        |\n| `mail.smtp.starttls.enable` | `false` (bỏ hoặc đặt `false`) |\n| `mxe.smtp.user`             | `[email protected]`           |\n| `mxe.smtp.password`         | App Password (Encrypted)      |",
+  "source": "Viblo"
+}

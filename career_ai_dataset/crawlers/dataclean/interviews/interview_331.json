@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "12. Hãy giải thích các chức năng Split() và Join() trong Python",
+  "answer": "Bạn có thể sử dụng hàm split() để tách một chuỗi dựa trên dấu phân cách thành danh sách các chuỗi.\nBạn có thể sử dụng hàm join() để nối danh sách các chuỗi dựa trên dấu phân cách để tạo thành một chuỗi.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

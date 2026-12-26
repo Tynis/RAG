@@ -1,0 +1,6 @@
+{
+  "title": "100 ngày học DevOps (ngày 5) - Tích hợp Notification Slack",
+  "content": "Chúng ta đã đi được tới buổi thứ 5 rồi , hy vọng các bạn dành thời gian cùng mình tham gia hết khóa này nha =)) .\ngọi vui là trong thế giới giang hồ Devops thì không ai phủ nhận tầm quan trọng của việc Notification especially trong các trường xảy ra các sự cố liên quan đến hạ tầng như (Server Down/CPU Utilization high…) , Trong bài này mình sẽ hướng dẫn các bạn tích hợp CloudWatch với Slack .\nĐể thực hiện điều này thì chúng ta cần thực hiện theo những bước bên dưới .\nCreate an AWS Access key and Secret Key\nCreate an IAM Role\nDeploy the lambda function\nCreate an SNS topic\nCreate a Cloudwatch Alarm\nBước 1 : Create an AWS Access key and Secret Key\nGo to IAM console\n#/home\nClick on Users → Particular user → Security Credentials\nClick on Create Access Key**\nSau khi tạo xong thì bạn nên lưu lại Access Key vs Secret Key để cho lần sau sử dụng .\nBước 2 : Create an IAM Role\nGo to IAM console\n#/home\nRoles → Create role → AWS service → Lambda**\ncác bạn đọc full bài theo link nguồn bên dưới nha (Viblo bắt phải Download và upload hình host nên hơi phiền =))\nNguồn :",
+  "url": "https://viblo.asia/p/100-ngay-hoc-devops-ngay-5-tich-hop-notification-slack-bWrZnEqrKxw",
+  "source": "Viblo"
+}

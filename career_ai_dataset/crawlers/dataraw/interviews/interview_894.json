@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "10. CAS trong .NET có nghĩa là gì?",
+  "answer": "CAS, hoặc Bảo mật truy cập mã, là một tính năng bảo mật trong .NET Framework giúp kiểm soát và hạn chế quyền truy cập của một ứng dụng. Nó đảm bảo rằng mã chỉ được cấp các quyền cần thiết để thực hiện các hành động dự định của nó, giảm nguy cơ về hành vi nguy hiểm hoặc truy cập trái phép.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

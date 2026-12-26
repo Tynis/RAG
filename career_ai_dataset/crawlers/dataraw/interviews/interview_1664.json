@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "React Hooks là gì?",
+  "answer": "React Hooks là các hàm tích hợp cho phép các nhà phát triển sử dụng các phương thức trạng thái và vòng đời trong các thành phần React. Đây là những tính năng mới được bổ sung có sẵn trong phiên bản React 16.8. Mỗi vòng đời của một thành phần có 3 giai đoạn bao gồm gắn kết, ngắt kết nối và cập nhật.\nCùng với đó, các thành phần có thuộc tính và trạng thái. Hooks sẽ cho phép các nhà phát triển sử dụng các phương pháp này để cải thiện việc tái sử dụng mã với tính linh hoạt cao hơn trong việc điều hướng cây thành phần.\nĐọc thêm: React Native Là Gì? Vì Sao Bạn Nên Học React Native?",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

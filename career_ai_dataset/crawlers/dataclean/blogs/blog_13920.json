@@ -1,0 +1,6 @@
+{
+  "title": "[Deep Learning] Graph Neural Network - A literature review and applications",
+  "content": "Nghiêm cấm Topdev và TechTalk reup dưới mọi hình thức!\nCác nội dung chính sẽ được đề cập trong bài blog lần này\nGraph representation learning and application?\n1 số lý thuyết đồ thị cơ bản\n1 số bài toán điển hình của Graph Neural Network trong thực tế\nLink Prediction\nNode Classification\nCommunity Detection\nNode Embedding - Graph Representation Learning\nDeepWalk\nNode2Vec\nSpectral vs Spatial Graph Neural Network\nGCN\nGraphSage (an inductive learning method)\n1 số ứng dụng trong thực tế\n1 số bài toán và hướng phát triển khác\nHạn chế và lưu ý\n1 số paper và nguồn tài liệu đáng chú ý",
+  "url": "https://viblo.asia/p/deep-learning-graph-neural-network-a-literature-review-and-applications-6J3ZgP0qlmB",
+  "source": "Viblo"
+}

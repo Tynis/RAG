@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Tại sao 018 Trừ 017 lại bằng 3?",
+  "answer": "Kết quả của việc chuyển đổi kiểu cho ra kết quả 018 – 017 trả về 3. Đây là một trường hợp của số bát phân (octal numbers).\nTrong Javascript, tiền tố 0 sẽ chuyển đổi bất kỳ số nào đứng sau thành số bát phân. Tuy nhiên, số 8 không được sử dụng trong hệ bát phân nên với các số có chưa số 8, chúng sẽ trở về số thập phân thông thường.\nDo đó 018 – 17 tương đương với 18 (số thường) – 15 (bát phân của 017) và trả về kết quả là 3.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

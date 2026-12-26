@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "Những hạn chế của React là gì?",
+  "answer": "Một số hạn chế của React bao gồm:\nReact không phải là một framework toàn diện vì nó chỉ là một thư viện.\nCác thành phần của React rất nhiều và sẽ mất thời gian để nắm bắt đầy đủ lợi ích của tất cả.\nCác lập trình viên mới bắt đầu có thể khó nắm bắt các khái niệm về React.\nViệc mã hóa có thể trở nên phức tạp vì nó sẽ sử dụng khuôn mẫu nội tuyến và JSX.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

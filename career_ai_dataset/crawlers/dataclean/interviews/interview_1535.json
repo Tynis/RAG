@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn BA Thường Gặp",
+  "question": "Sự khác nhau giữa sketch, wireframe, prototype?",
+  "answer": "Sketch là bước vẽ phác thảo, độ xác thức thấp, mục đích cuối của bước này là lấy ý tưởng, brainstorm để dự án được thuận lợi hơn.\nWireframe là bước tiếp nối bước sketch, bước này xây dựng khung cơ bản của website/ứng dụng bao gồm các quyết định về nội dung và vị trí đặt trên website/ứng dụng. Bản vẽ phải thể hiện được các chức năng chính, chế độ xem và mối tương quan giữa các tính năng.\nPrototype là thiết kế gần giống nhất với sản phẩm cuối cùng nhất, tức là có thể thao tác trên màn hình như sản phẩm hoàn chỉnh. Prototype giúp xác định quy trình từng bước, hay phản ánh các bước mà người dùng cần thực hiện. Có thể nói, đây là bước thiết kế cần nhiều kiến thức về trải nghiệm người dùng (UX) nhiều nhất.",
+  "url": "https://glints.com/vn/blog/bo-cau-hoi-phong-van-business-analyst/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn React Native Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Bạn hiểu keys là gì? Tầm quan trọng của nó như thế nào?",
+  "answer": "Keys đóng nhiệm vụ thông báo cho React biết những item nào được thay đổi, thêm vào hoặc được xóa đi khỏi list.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-react-native/",
+  "source": "Glints Blog"
+}

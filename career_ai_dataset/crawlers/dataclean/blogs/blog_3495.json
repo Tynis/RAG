@@ -1,0 +1,6 @@
+{
+  "title": "[Elasticsearch - CLI] Explain và Validate Queries",
+  "content": "Đôi khi, bạn có thể thấy rằng kết quả tìm kiếm không hiển thị theo thứ tự mong muốn hoặc một số\ndocuments\nđược xếp hạng cao hơn những\ndocuments\nkhác. Elasticsearch cung cấp hai API hữu ích để giúp bạn hiểu rõ hơn về cách hoạt động của truy vấn tìm kiếm:\nExplain API\n: Giải thích điểm số của một\nquery\ntrên một\ndocument\ncụ thể.\nValidate API\n: Kiểm tra tính hợp lệ của một\nquery\nmà không thực thi nó.\nVí dụ, để nhận được lời giải thích về lý do tại sao một cuốn sách cụ thể lại phù hợp với\nquery\n, ta có thể sử dụng:\n$ curl -i  -d '\n{\n  \"query\": {\n    \"term\": {\n      \"publisher\": \"Manning\"\n    }\n  }\n}'\nKết quả sẽ bao gồm chi tiết về\nscoring\n, giúp bạn hiểu tại sao một\ndocument\ncó thứ hạng cao hơn hoặc thấp hơn trong kết quả tìm kiếm.\nTương tự, để kiểm tra xem một\nquery\ncó hợp lệ hay không trước khi thực thi, ta có thể sử dụng:\n$ curl -i  -d '\n{\n  \"query\": {\n    \"term\": {\n      \"publisher\": \"Manning\"\n    }\n  }\n}'\nNếu\nquery\nhợp lệ, Elasticsearch sẽ trả về\n\"valid\": true\n. Điều này rất hữu ích để kiểm tra trước khi thực thi truy vấn trên một\ncluster\nthực tế.",
+  "url": "https://viblo.asia/p/elasticsearch-cli-explain-va-validate-queries-oK9Vy6YO4QR",
+  "source": "Viblo"
+}

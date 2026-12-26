@@ -1,0 +1,6 @@
+{
+  "title": "[Android] Trick đổi package name siêu nhanh cho Android project.",
+  "content": "Nếu bạn đang vật vã làm sao để đổi package name một cách dễ dàng thì đây là bài viết dành cho bạn.\nHoặc nếu chưa thì nó cũng sẽ giúp ích cho bạn trong tương lai.\nAndroid Studio có khả năng refactor tuyệt vời chỉ bằng cách chuột phải vào file hoặc package => Chọn refactor => rename => done.\nTuy nhiên điều này không hiệu quả nếu như bạn muốn đổi package name từ com.android.example => brand.com.product\nCách làm chỉ đơn giản gồm 3 bước:\nCopy package name => Nhấn tổ hợp phím Ctrl + shift + R => Replace all\nClick chuột phải vào package root(ở đây là com) => chọn Show in explorer => Đổi tên thành \"brand\" => Vào tiếp bên trong đổi tên \"android\" => \"com\"\nMở lại Android Studio => Build => Clean project\nSau đó vào File => Invalidate Cahes/ Restart => Chọn invalidate and restart.\nNgoài ra các bạn có thể sử dụng plugin của bạn\n@nguyenphuc22\nđể automated các công việc này nhé:",
+  "url": "https://viblo.asia/p/android-trick-doi-package-name-sieu-nhanh-cho-android-project-Ljy5VQAGlra",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "16. NULL là gì?",
+  "answer": "Kiểu dữ liệu NULL là kiểu dữ liệu một giá trị đặc biệt. Một biến kiểu dữ liệu NULL là một biến không có giá trị. Nó có thể được chỉ định bằng cách sử dụng như sau: $var = NULL; hoặc $var = null;",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

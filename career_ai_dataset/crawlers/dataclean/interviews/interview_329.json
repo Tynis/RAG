@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "10. Phân biệt Xrange và Range trong Python",
+  "answer": "Trong Python 2, xrange và range là hai hàm được sử dụng để tạo một chuỗi số. Sự khác biệt chính nằm ở việc sử dụng bộ nhớ của chúng.\nXrange trả về một trình vòng lặp tạo ra các số một cách nhanh chóng mà không lưu trữ toàn bộ chuỗi trong bộ nhớ. Nó rất hữu ích khi làm việc với phạm vi lớn hoặc trong các tình huống mà hiệu quả bộ nhớ là rất quan trọng.\nRange trả về một danh sách chứa tất cả các số trong phạm vi đã chỉ định. Nó tiêu tốn bộ nhớ để lưu trữ chuỗi hoàn chỉnh trước. Lệnh này phù hợp với phạm vi nhỏ hơn hoặc khi cần truy cập ngẫu nhiên vào các phần tử.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

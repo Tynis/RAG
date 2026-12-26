@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "7. Memory được quản lý như thế nào trong Python?",
+  "answer": "Memory trong Python được xử lý tự động bởi trình thông dịch Python. Python sử dụng một kỹ thuật gọi là đếm tham chiếu để theo dõi các đối tượng trong Memory. Khi số lượng tham chiếu của một đối tượng bằng 0, nghĩa là nó không còn được sử dụng nữa, trình thu gom rác của Python sẽ giải phóng Memory do đối tượng đó chiếm giữ.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

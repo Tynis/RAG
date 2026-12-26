@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn React Native Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Refs là gì? Vai trò của nó như thế nào?",
+  "answer": "Refs được dùng để tham chiếu đến một node DOM hoặc cũng có thể là một thể hiện của một component. Khi đó, refs sẽ return về một node mà bạn tham chiếu tới.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-react-native/",
+  "source": "Glints Blog"
+}

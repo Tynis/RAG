@@ -1,0 +1,6 @@
+{
+  "title": "Bài 1 : Cài đặt Oracle VM VirtualBox 7 trên Ubuntu 22.04",
+  "content": "Khi bắt đầu Series này phần không thể thiếu là mô hình máy chủ để mình thực hành, ở bài này mình sẽ hướng dẫn các bạn tạo 6 máy chủ ảo hóa bằng VirtualBox 7 theo kiến thức basic nhất.\nTải và cài đặt VirtualBox 7 trên Ubuntu 22.04\nBước 1.  Bạn cần phải chạy\nupdate\nvà\nupgrade\nUbuntu trước\n(Điều kiện bắt buộc)\n$ sudo apt update && sudo apt upgrade\nBước 2. Cài đặt VirtualBox\nBấm tổ hợp phím\nCTRL + ALT + T\nđể mở\nTerminal\ngõ các lệnh sau\nwget\n\n&& sudo sh\ninstall-virtualbox.sh\nBước 3. Mở VirtualBox\nBạn đã cài đặt thành công phần mềm VirtualBox trên hệ thống Ubuntu của mình. Bây giờ đăng nhập vào máy tính để bàn Ubuntu để bắt đầu sử dụng VirtualBox.\nTìm kiếm\"VirtualBox\" trong các ứng dụng và bạn sẽ thấy biểu tượng trình khởi chạy như hiển thị bên dưới:\nNhấp vào biểu tượng Launcher để khởi động VirtualBox trên hệ thống Ubuntu của bạn.\nCảm ơn các bạn đã theo dõi bài viết",
+  "url": "https://viblo.asia/p/bai-1-cai-dat-oracle-vm-virtualbox-7-tren-ubuntu-2204-MkNLrZx7LgA",
+  "source": "Viblo"
+}

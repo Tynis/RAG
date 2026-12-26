@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn Java Thường Gặp Bạn Nên Tham Khảo",
+  "question": "Tại sao Java lại độc lập nền tảng?",
+  "answer": "Java độc lập nền tảng là do Java sử dụng JVM, máy ảo Javacung cấp cách thực thi mã Java độc lập với nền tảng.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java/",
+  "source": "Glints Blog"
+}

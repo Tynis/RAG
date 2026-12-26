@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Golang Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Bạn biết gì về Golang?",
+  "answer": "Golang (còn được gọi là Go) là một ngôn ngữ lập trình mã nguồn mở được phát triển bởi các kỹ sư hàng đầu của Google. Ngôn ngữ này giúp xây dựng phần mềm một cách dễ dàng, tin cậy và hiệu quả. Go đã xuất hiện từ năm 2007 và được công bố chính thức dưới dạng mã nguồn mở vào năm 2009. Phiên bản ổn định đầu tiên 1.0 được Google giới thiệu vào tháng 3/2012.\nTrong năm 2018, Google thông báo về Golang 2 và đề cập đến sự đóng góp từ cộng đồng, tuy nhiên, cho đến hiện tại, chưa có kế hoạch cụ thể về ngày ra mắt của Golang 2.\nSứ mệnh của Golang là tăng cường năng suất phát triển phần mềm, đặc biệt là trong lĩnh vực xử lý đa nhân (multicore processing), mạng (network) và các dự án có mã nguồn lớn. Golang hướng tới việc cung cấp một cú pháp đơn giản, mạnh mẽ và hiệu quả để giải quyết các thách thức trong lĩnh vực lập trình.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-golang-thuong-gap/",
+  "source": "Glints Blog"
+}

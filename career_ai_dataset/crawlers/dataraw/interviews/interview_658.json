@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "14. Nêu sự khác nhau của 2 loại biến trong Python: Global và Local",
+  "answer": "Biến Global được khai báo bên ngoài hàm hoặc trong không gian Global. Các biến này có thể được truy cập từ bất kỳ chức năng nào trong chương trình.\nBiến Local là bất kỳ biến nào được khai báo trong một hàm. Biến này chỉ hiện diện trong không gian Local.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

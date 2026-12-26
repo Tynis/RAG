@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/huong-dan-cai-dat-python-37-tren-centos-7-aAY4qwQpLPw",
+  "title": "Hướng dẫn cài đặt Python 3.7 trên CentOS 7",
+  "content": "Mặc định các HĐH Centos đều được cài đặt sẵn Python 2. Trong bài viết này mình sẽ hướng dẫn các bạn cách cài đặt môi trường Python 3.7 trên hệ điều hành Centos 7.\n1. Cài đặt các yêu cầu\nTrước khi cài đặt Python, bạn cần phải cài đặt GCC compiler, bạn phải chạy với quyền root hoặc sudo\nyum install gcc openssl-devel bzip2-devel libffi-devel\n2. Download Python 3.7\nBạn tải bản cài đặt từ website chính thức\ncd /usr/src\nwget https://www.python.org/ftp/python/3.7.3/Python-3.7.3.tgz\nBây giờ giải nén file đã tải về\ntar xzf Python-3.7.3.tgz\n3. Cài đặt Python 3.7\nBạn di chuyển vào thư mục Python-3.7 và chạy các lệnh dưới\ncd Python-3.7.\n./configure --enable-optimizations\nmake altinstall\nSử dụng\nmake altinstall\nđể tránh thay thế tệp binary mặc định của python\n/usr/bin/python\nBây giờ xóa file nén đã tải về đi\nrm /usr/src/Python-3.7.3.tgz\n**4. Kiểm tra Python Version **\npython3.7 -V\nBài sau mình sẽ hướng dẫn cài môi trường Oracle Client cho phép bạn thao tác Python kết nối đến Database Oracle (Đây là 1 CSDL được đông đảo các nhà phát triển phần mềm sử dụng)",
+  "source": "Viblo"
+}

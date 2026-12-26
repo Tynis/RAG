@@ -1,0 +1,6 @@
+{
+  "title": "[Tutorial] Học Golang bằng các ví dụ - Example 2: Values",
+  "content": "Go có nhiều loại giá trị khác nhau bao gồm:  strings, integers, floats, booleans, v.v ... Dưới đây là một vài ví dụ cơ bản.\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n    // Chuỗi, có thể được thêm vào bằng cách sử dụng dấu \"+\".\n    fmt.Println(\"go\" + \"lang\")\n\n    //Integers and floats.\n    fmt.Println(\"1+1 =\", 1+1)\n    fmt.Println(\"7.0/3.0 =\", 7.0/3.0)\n\n    // Kiểu logic đúng/sai: Boolean với các toán tử boolean.\n    fmt.Println(true && false)\n    fmt.Println(true || false)\n    fmt.Println(!true)\n}\n$ go run values.go\ngolang\n1+1 = 2\n7.0/3.0 = 2.3333333333333335\nfalse\ntrue\nfalse\nVí dụ tiếp theo:\nVariables\nSource:\n\nNguồn:",
+  "url": "https://viblo.asia/p/tutorial-hoc-golang-bang-cac-vi-du-example-2-values-bWrZn4Xr5xw",
+  "source": "Viblo"
+}

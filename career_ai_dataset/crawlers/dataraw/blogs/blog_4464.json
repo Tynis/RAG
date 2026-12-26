@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/selenium-webdriver-la-cai-giong-gi-vyDZO04Olwj",
+  "title": "Selenium WebDriver là cái giống gì?",
+  "content": "WebDriver là gì?\nWebDriver là 1 automation framework của web , cho phép thực thi các test của bạn đối với các trình duyệt khác nhau, không chỉ Firefox, Chrome ( nó không giống như Selenium IDE )\nWebDriver cũng cho phép bạn sử dụng các\nngôn ngữ lập trình\ntrong việc tạo test script của bạn\nBạn có thể sử dụng\nconditional operations\nnhư if- else hay là switch-case hoặc vòng lặp do-while\nTại sao sử dụng Selenium Web Driver?\nNgười dùng có thể dùng miễn phí\nKiến trúc đơn giản: + Điều khiển trình duyệt từ hệ điều hành. + Bạn chỉ cần IDE và trình duyệt là xong.\nNgôn ngữ lập trình hỗ trợ: Web Driver hỗ trợ bạn viết kịch bản kiểm thử bằng các ngôn ngữ khác nhau như Java, .NET, PHP, Python, Perl, Ruby và bạn có thể sử dụng các điều kiện if else, các vòng lặp để tăng tính chính xác cho kịch bản kiểm thử. Bạn không cần phải biết tất cả chúng. Bạn chỉ cần có kiến thức trong một. Tuy nhiên, trong hướng dẫn này, chúng tôi sẽ sử dụng Java với Eclipse làm IDE của chúng tôi.\nTốc độ: Khi so sánh với các công cụ khác của bộ Selenium, WebDriver là công cụ nhanh nhất trong số tất cả do tương tác trực tiếp từ hệ điều hành tới trình duyệt.",
+  "source": "Viblo"
+}

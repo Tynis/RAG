@@ -1,0 +1,386 @@
+
+THỨ TỰ NÊN LÀM	Priority	Folder	Vì sao
+1		blogs		dễ crawl + giá trị cực cao
+2		forums		tạo conversational AI
+3		roadmaps	reasoning/career guidance
+4		interviews	Q&A reasoning
+
+
+Đây mới là câu hỏi rất quan trọng 😄
+Vì:
+
+# NLP không phải “crawl càng nhiều càng tốt”.
+
+---
+
+# Mà là:
+
+## crawl đúng semantic information.
+
+---
+
+# Tức là:
+
+không phải:
+
+```txt id="jlwm2h"
+crawl nguyên cái website
+```
+
+---
+
+# Mà là:
+
+```txt id="x5d2zt"
+crawl phần model cần học
+```
+
+---
+
+# Bây giờ:
+
+mình sẽ nói rất cụ thể:
+
+| Folder | Cần lấy gì | Vì sao |
+| ------ | ---------- | ------ |
+
+---
+
+# 1. BLOGS
+
+# CỰC QUAN TRỌNG
+
+---
+
+# CẦN THU THẬP:
+
+| Field        | Bắt buộc       |
+| ------------ | -------------- |
+| title        | ✅              |
+| content      | ✅              |
+| tags         | ✅              |
+| category     | nên có         |
+| author       | optional       |
+| publish date | optional       |
+| comments     | rất tốt nếu có |
+
+---
+
+# KHÔNG cần:
+
+| Không cần     |
+| ------------- |
+| navbar        |
+| footer        |
+| ads           |
+| related posts |
+| login section |
+
+---
+
+# TẠI SAO?
+
+---
+
+# Blogs dạy model:
+
+| Skill              |
+| ------------------ |
+| explanation        |
+| educational tone   |
+| tutorial style     |
+| reasoning          |
+| structured writing |
+
+---
+
+# MODEL học:
+
+```txt id="jlwm0t"
+Docker là gì
+Backend roadmap
+Marketing strategy
+```
+
+---
+
+# ĐÂY:
+
+# cực quan trọng cho generative AI.
+
+---
+
+# NÊN THU THẬP:
+
+| Type          |
+| ------------- |
+| tutorials     |
+| career advice |
+| soft skills   |
+| productivity  |
+| AI            |
+| finance       |
+| marketing     |
+| education     |
+
+---
+
+# KHÔNG chỉ:
+
+```txt id="jlwm3m"
+IT
+```
+
+---
+
+# 2. FORUMS
+
+# SIÊU QUAN TRỌNG
+
+---
+
+# CẦN THU THẬP:
+
+| Field        | Bắt buộc |
+| ------------ | -------- |
+| post title   | ✅        |
+| post content | ✅        |
+| comments     | ✅        |
+| replies      | rất tốt  |
+| tags         | optional |
+| timestamp    | optional |
+
+---
+
+# TẠI SAO?
+
+---
+
+# Forums:
+
+# tạo conversational intelligence.
+
+---
+
+# MODEL học:
+
+| Skill             |
+| ----------------- |
+| chatting          |
+| opinions          |
+| human tone        |
+| arguments         |
+| empathy           |
+| casual Vietnamese |
+
+---
+
+# Ví dụ:
+
+```txt id="jlwmw0"
+Em 27 tuổi học IT có muộn không?
+```
+
+---
+
+# Forums:
+
+giúp model:
+
+```txt id="jlwmz5"
+trả lời như người thật
+```
+
+---
+
+# KHÔNG có forums:
+
+model sẽ:
+
+```txt id="jlwmf7"
+robotic
+```
+
+😄
+
+---
+
+# CỰC KỲ QUAN TRỌNG:
+
+## comments còn quan trọng hơn posts 😄
+
+---
+
+# Vì:
+
+comments:
+
+```txt id="jlwm7g"
+giống hội thoại thật
+```
+
+---
+
+# 3. ROADMAPS
+
+# RẤT QUAN TRỌNG
+
+---
+
+# CẦN THU THẬP:
+
+| Field         | Bắt buộc |
+| ------------- | -------- |
+| roadmap title | ✅        |
+| steps/stages  | ✅        |
+| descriptions  | ✅        |
+| prerequisites | rất tốt  |
+| timelines     | optional |
+
+---
+
+# TẠI SAO?
+
+---
+
+# Roadmaps dạy:
+
+| Skill       |
+| ----------- |
+| sequencing  |
+| planning    |
+| progression |
+| guidance    |
+
+---
+
+# Ví dụ:
+
+```txt id="jlwm4q"
+Frontend:
+HTML → CSS → JS → React
+```
+
+---
+
+# Model học:
+
+```txt id="jlwmqo"
+how to guide people
+```
+
+---
+
+# Đây:
+
+# cực mạnh cho career chatbot.
+
+---
+
+# 4. INTERVIEWS
+
+# SIÊU HỢP CHATBOT
+
+---
+
+# CẦN THU THẬP:
+
+| Field            | Bắt buộc |
+| ---------------- | -------- |
+| question         | ✅        |
+| answer           | ✅        |
+| role             | rất tốt  |
+| experience level | optional |
+| domain           | optional |
+
+---
+
+# TẠI SAO?
+
+---
+
+# Đây:
+
+# gần instruction dataset nhất 😄
+
+---
+
+# Ví dụ:
+
+```txt id="jlwm9r"
+Q: Điểm yếu của bạn là gì?
+A: ...
+```
+
+---
+
+# Model học:
+
+| Skill                    |
+| ------------------------ |
+| answering                |
+| conversational reasoning |
+| HR communication         |
+| structured response      |
+
+---
+
+# ĐÂY:
+
+# cực hợp fine-tuning.
+
+---
+
+# TƯ DUY QUAN TRỌNG NHẤT
+
+Bạn đang:
+
+# build semantic corpus.
+
+---
+
+# KHÔNG phải:
+
+```txt id="jlwmnb"
+HTML archive
+```
+
+---
+
+# NÊN:
+
+## chỉ lấy phần:
+
+```txt id="jlwm5o"
+human knowledge
+```
+
+---
+
+# CÁI MODEL CẦN HỌC
+
+| Folder     | Human capability |
+| ---------- | ---------------- |
+| jobs       | nghề nghiệp      |
+| blogs      | giải thích       |
+| forums     | nói chuyện       |
+| roadmaps   | hướng dẫn        |
+| interviews | trả lời          |
+
+---
+
+# KHI KẾT HỢP LẠI:
+
+## chatbot sẽ:
+
+* biết nghề nghiệp
+* biết giải thích
+* biết nói chuyện
+* biết hướng dẫn
+* biết trả lời
+
+---
+
+# Đó là:
+
+# generative AI behavior 😄

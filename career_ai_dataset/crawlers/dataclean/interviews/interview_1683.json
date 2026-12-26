@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Pure Pipe là gì?",
+  "answer": "Pure pipe là các pipe sử dụng các chức năng thuần túy. Do đó, một pure pipe không sử dụng bất kỳ trạng thái bên trong nào và đầu ra vẫn giữ nguyên miễn là các tham số được truyền giữ nguyên. Angular chỉ gọi pipe khi phát hiện thay đổi trong các tham số được truyền. Chỉ có một phiên bản duy nhất của pure pipe được sử dụng trong tất cả các Components.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

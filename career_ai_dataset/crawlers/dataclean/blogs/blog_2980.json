@@ -1,0 +1,6 @@
+{
+  "title": "Sử dụng makefile 1 cách hiệu quả",
+  "content": "1. Makefile là gì?\nMakefile là 1 file đặc biệt, nó thông thường nó được đặt tên\nMakefile\nhay\nmakefile\n. Lệnh make sẽ đọc file này để thực thi các lệnh trong đó.\n2. Vì sao cần hiểu về makefile\nTrong khá nhiều project, lệnh make được sử dụng để thực thi các lệnh phức tạp, khá nhiều bạn không hiểu nó là gì, mà chỉ biết làm theo hướng dẫn, không hề hiểu bản chất nó để làm gì.\nKhi mình hiểu nó thực hiện gì thì sẽ hiểu bản chất từng bước, nếu có lỗi có thể dễ dàng fix.\n2.1. Ví dụ:\nMình có 1 repo đơn giản như thế này\n\nTrong\nREADME.md\ncó hướng dẫn, nếu muốn start thì gõ\nmake up\nhay muốn dừng thì gõ\nmake down\nBản chất lệnh\nmake\nsẽ đọc nội dung file makefile và thực hiện theo nó. Nhìn vào nội dung file mình sẽ thấy.\nCực kỳ đơn giản:\nmake up -> docker-compose up -d\nmake down -> docker-compose down --remove-orphans\n3. Kết luận\nKhông đơn thuần chỉ là hiểu lệnh, từ đó chúng ra có thể viết thêm các lệnh phức tạp hơn, phục vụ cho nhu cầu làm việc.",
+  "url": "https://viblo.asia/p/su-dung-makefile-1-cach-hieu-qua-E1XVOb9DLMz",
+  "source": "Viblo"
+}

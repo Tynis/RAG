@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/flutter-image-boxfit-cheatsheet-naQZRLnq5vx",
+  "title": "Flutter image BoxFit cheatsheet",
+  "content": "Tổng hợp flutter image\nBoxFit\nđể các bạn dễ hình dung và chọn lựa trong quá trình dev flutter.\nImage\n.\nnetwork\n(\n'https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/nature-quotes-1557340276.jpg?crop=1.00xw:0.757xh;0,0.0958xh&resize=1200:*'\n,\nfit\n:\nBoxFit\n.\ncontain\n,\n)\n,\nTài liệu:\nhttps://api.flutter.dev/flutter/painting/BoxFit-class.html",
+  "source": "Viblo"
+}

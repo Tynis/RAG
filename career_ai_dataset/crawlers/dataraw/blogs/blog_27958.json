@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/security-testing-cho-ga-mo-a05-2021-security-misconfiguration-zXRJ82mNVGq",
+  "title": "[Security testing cho gà mờ] A05: 2021 SECURITY  MISCONFIGURATION",
+  "content": "Cấu hình sai bảo mật là gì?\nTheo OWASP:\nCấu hình sai bảo mật là các biện pháp kiểm soát bảo mật\nđược thiết lập không chính xác hoặc không an toàn, khiến\nhệ thống và dữ liệu của bạn gặp rủi ro.\nVề cơ bản, bất kỳ thay đổi cấu hình, cài đặt mặc định\nhoặc sự cố kỹ thuật trên bất kỳ thành phần\nnào trong endpoint của bạn đều có thể dẫn đến cấu hình\nsai.\nCOMMON SECURITY MISSCONFIGURATION\nVí dụ: Khi bị lỗi show trang lỗi chứa thông tin nhạy cảm\nThay vì vậy, nên hiển thị chung chung là\nMỘT SỐ LỖI PHỔ BIẾN\nContent Security Policy _(CSP) Header Not Set\nX-Content-Type-Options Header Missing\nBonus\n:\nTrang web scan lỗi bảo mật header:\nhttps://securityheaders.com\nVí dụ: Scan website\nhttps://testphp.vulnweb.com\nMột số lỗi bảo mật config header\nCông cụ để lấy tất cả các tên miền mà website tải tài nguyên về nếu triển khải bổ sung config header CSP:\nhttps://www.webpagetest.org/",
+  "source": "Viblo"
+}

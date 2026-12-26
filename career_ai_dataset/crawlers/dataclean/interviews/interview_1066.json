@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "11. Cho biết sự khác biệt giữa Hot Reload và Hot Restart",
+  "answer": "Hot reload: Hot reload là một tính năng mạnh mẽ trong Flutter cho phép các nhà phát triển xem các thay đổi được thực hiện đối với mã ngay lập tức mà không làm mất trạng thái hiện tại của ứng dụng. Nó cập nhật giao diện người dùng trong thời gian thực, giúp quá trình phát triển nhanh hơn và hiệu quả hơn.\nHot restart: Mặt khác, Hot restart sẽ khởi động lại hoàn toàn ứng dụng Flutter. Nó loại bỏ trạng thái ứng dụng hiện tại và tải lại toàn bộ ứng dụng từ đầu. Hot restart rất hữu ích khi có các thay đổi đối với phần phụ thuộc của ứng dụng hoặc khi các thay đổi về mã không được phản ánh chính xác với Hot reload.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Bạn hiểu gì về phạm vi trong Angular?",
+  "answer": "Phạm vi trong Angular liên kết HTML, tức là chế độ xem và JavaScript hay bộ điều khiển. Nó như mong đợi là một đối tượng với các phương thức và thuộc tính có sẵn. Phạm vi có sẵn cho cả chế độ xem và bộ điều khiển. Khi bạn tạo bộ điều khiển trong Angular, bạn chuyển đối tượng $scope làm đối số.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

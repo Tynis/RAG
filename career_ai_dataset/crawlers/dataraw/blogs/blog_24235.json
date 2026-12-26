@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/slide-chia-se-ve-git-workflow-cac-van-de-thuong-gap-mot-so-rule-nen-co-khi-tao-pull-request-E375z4BjZGW",
+  "title": "[Slide] Chia sẻ về Git Workflow - Các vấn đề thường gặp - Một số rule nên có khi tạo Pull Request",
+  "content": "Dưới đây là slide chia sẻ của mình về Git, hy vọng sẽ giúp các bạn mới sử dụng Git tự tin hơn để xử lý các tình huống thường gặp trong công việc. Nội dung trong Slide của mình sẽ nói về các điểm sau:\nGit basic concepts: Các khái niệm cơ bản cần nắm được\nGit workflow: Quy trình làm việc với Git hiệu quả git-flow\nCác vấn đề thường gặp với Git và cách xử lý\nGit commit conventional: Viết commit message theo chuẩn semantic\nGợi ý bổ sung thêm một số rule khi tạo PR trong dự án\nMời các bạn cùng đón đọc!\nNếu thấy nội dung này bổ ích, hãy mời tôi một tách cà phê nha!\nhttps://kimyvgy.webee.asia",
+  "source": "Viblo"
+}

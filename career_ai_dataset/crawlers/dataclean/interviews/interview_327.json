@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "8. Namespaces trong Python là gì? Tại sao lại sử dụng chúng?",
+  "answer": "Trong Python, Namespaces là một hệ thống theo dõi các tên được gán cho các đối tượng. Namespaces giúp tránh xung đột khi đặt tên và cung cấp cách tổ chức và truy cập các biến, hàm và lớp. Chúng đảm bảo rằng các tên là duy nhất và có thể được sử dụng mà không có xung đột trong các phạm vi khác nhau. Python cung cấp các loại Namespaces khác nhau, bao gồm Namespaces toàn cầu, Namespaces cục bộ và Namespaces tích hợp.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

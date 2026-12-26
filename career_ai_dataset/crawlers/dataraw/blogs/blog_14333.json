@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/clear-cache-route-view-config-trong-laravel-8-07LKXQ32ZV4",
+  "title": "Clear Cache Route, View, Config trong laravel 8",
+  "content": "Hello mọi người\nTrong dự án thực tế nhiều khi chúng thêm code vào files route hoặc config nhưng chương trình nó vẫn không chạy, không nhận code mình vừa thêm.\nĐể giải quyết vấn đề này chúng ta có thể sử dụng những laravel command sau để clear Cache of Route, View, Config nhé.\nClear Cache:\nphp artisan cache:clear\nClear Route Cache:\nphp artisan route:cache\nClear View Cache:\nphp artisan view:clear\nClear Config Cache:\nphp artisan config:cache\nChúng ta cũng có thể sử dụng clear cache thông qua code trong route như dưới nhé.\nRoute::get('/clear-cache-all', function() {\n    Artisan::call('cache:clear');\n  \n    dd(\"Cache Clear All\");\n});\nHy vọng bài viết này có ích cho các bạn!",
+  "source": "Viblo"
+}

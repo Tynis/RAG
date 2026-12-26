@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Mục đích chính của Angular là gì?",
+  "answer": "Mục đích chính của việc sử dụng Angular là tạo các ứng dụng web nhanh, linh động và có thể dễ dàng mở rộng. Chúng ta có thể tạo các ứng dụng này rất dễ dàng với Angular bằng cách sử dụng các thành phần và chỉ thị.\nAngular đã được bắt đầu dưới dạng framework SPA (Single Page Application) và giờ đây, nó hỗ trợ nội dung động dựa trên những người dùng khác nhau thông qua phép nội xạ phụ thuộc. Nó cung cấp một nền tảng để dễ dàng phát triển các ứng dụng dựa trên web và trao quyền cho các nhà phát triển giao diện người dùng trong việc quản lý các ứng dụng đa nền tảng. YouTube TV là ví dụ phổ biến nhất sử dụng Angular.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

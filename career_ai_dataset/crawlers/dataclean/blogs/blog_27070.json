@@ -1,0 +1,6 @@
+{
+  "title": "[Deep Learning] Key Information Extraction from document using Graph Convolution Network - Bài toán trích rút thông tin từ hóa đơn với Graph Convolution Network",
+  "content": "Các nội dung sẽ được đề cập trong bài blog lần này\nTổng quan về GNN, GCN\nBài toán Key Information Extraction, trích rút thông tin trong văn bản từ ảnh\nMô hình GNN\nTập dữ liệu hóa đơn - SROIE / ICDAR 2019\nInvoice-GCN\nHuấn luyện mô hình với GCN\n1 số cách tiếp cận và hướng phát triển khác cho bài toán KIE\nKết luận",
+  "url": "https://viblo.asia/p/deep-learning-key-information-extraction-from-document-using-graph-convolution-network-bai-toan-trich-rut-thong-tin-tu-hoa-don-voi-graph-convolution-network-djeZ1yPGZWz",
+  "source": "Viblo"
+}

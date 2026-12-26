@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Làm cách nào để bạn kiểm tra một số có phải là số nguyên hay không?",
+  "answer": "Để kiểm tra một số có phải số nguyên hay không, cách nhanh chóng là sử dụng hàm issInteger. Tuy nhiên cách này sẽ không cho bạn biết số đó là số âm hay số dương.\nCách làm khác là lấy số đo chia số cho 1 và xem có phần dư hay không.\nĐọc thêm: Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

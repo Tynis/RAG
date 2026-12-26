@@ -1,0 +1,7 @@
+{
+  "category": "Kinh Nghiệm Trả Lời Câu Hỏi Phỏng Vấn Java Spring Ghi Điểm",
+  "question": "MVC interceptor được hiểu như thế nào?",
+  "answer": "Được dùng để xử lý các yêu cầu của khách hàng trước, trong và sau khi thao tác. Điều giúp hạn chế tối đa sự làm lặp lại của mã code.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java-spring/",
+  "source": "Glints Blog"
+}

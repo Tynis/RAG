@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "14. Liệt kê các lớp cảm biến Java",
+  "answer": "Cảm biến Java trên Android gồm có 4 lớp, cụ thể là: Sensor, SensorEvent, SensorEventListener, và SensorManager.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

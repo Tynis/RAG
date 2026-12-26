@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn API Testing Phổ Biến Nhất",
+  "question": "17. Nên kiểm tra bảo mật API như thế nào?",
+  "answer": "Để kiểm tra tính bảo mật của API trong quá trình kiểm tra API, chúng ta cần xác thực 2 điều:\nXác thực: Liệu danh tính của người dùng cuối có chính xác hay không.\nỦy quyền: Người dùng có được phép truy cập tài nguyên hay không.\nNgoài ra, chúng ta cũng có thể xác thực xem chứng chỉ TLS hoặc SSL được sử dụng qua giao thức HTTPS có hợp lệ hay không.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-api-testing/",
+  "source": "Glints Blog"
+}

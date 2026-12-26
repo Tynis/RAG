@@ -1,0 +1,6 @@
+{
+  "title": "Sử dụng v-model trên component lồng nhau",
+  "content": "Tình huống đề ra\nBạn có component nhận vào prop, muốn sử dụng v-model để nó tự cập nhập giá trị khi có thay đổi\nBạn truyền nó vào như thế này, với hy vọng mọi thứ chạy ngon lành\nNHƯNG TIẾC LÀ KHÔNG\nNó sẽ thông báo trong console, “\nAvoid mutating a prop directly since the value will be overwritten whenever the parent component re-renders\n. “\nVề nguyên tắc, chúng ta ko được thay đổi giá trị của\nprop\n, nếu không lúc re-render nó sẽ ko còn đúng nữa\nĐể nó chạy ngon lành, chúng ta không dùng prop. Khi sử dụng\nv-model\nnó làm cho chúng ta 2 việc, bind giá trị vào biến\nvalue\n, gắn handle cho sự kiện** v-on:input**. Túm lại chúng ta ko cần dùng prop làm gì cả, chỉ việc dùng lùng\nvalue\nbên trong component\nKhi sử dụng\nNếu nó thêm một cấp nữa thì sao? Ví dụ bên trong Address.vue chúng ta nhét thêm một component cháu nội của Form nữa\nState component\nNó sẽ tiếp tục chửi bới chúng ta, vì chúng ta đi thay đổi prop nữa rồi, chúng ta cần đưa nó về\ncomputed\nCách này giống như chúng ta dùng controlled component trong React. Hi vọng với cách này mọi người sẽ không còn đau đầu với v-model và child components\nRef:",
+  "url": "https://viblo.asia/p/su-dung-v-model-tren-component-long-nhau-gGJ599Mr5X2",
+  "source": "Viblo"
+}

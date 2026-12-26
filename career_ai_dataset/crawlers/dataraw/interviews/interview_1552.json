@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Làm thế nào để tạo API trong PHP?",
+  "answer": "API là viết tắt của Giao diện lập trình ứng dụng (Application Programming Interface). Nó xác định các hàm và biến. Giao tiếp giữa cơ sở dữ liệu thông qua các phần mở rộng PHP được xử lý bởi API.\nBây giờ, REST API là kiến trúc web sử dụng giao thức HTTP để trao đổi dữ liệu giữa hai chức năng là application hoặc system. Dưới đây là cách tạo API REST trong PHP bằng cách xem xét ví dụ về truy cập dữ liệu từ cơ sở dữ liệu bằng PHP script.\nBước 1 – Tạo cơ sở dữ liệu: Để tạo cơ sở dữ liệu, hãy chạy truy vấn dưới đây:",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}

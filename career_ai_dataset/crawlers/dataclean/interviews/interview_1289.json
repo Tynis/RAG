@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn Thuật Toán Và Gợi Ý Cách Trả Lời",
+  "question": "2. Quicksort là gì?",
+  "answer": "Đây là một trong các câu hỏi thuật toán khi phỏng vấn để kiểm tra khả năng áp dụng thuật toán của bạn ở mức cơ bản. Thuật toán Quicksort là một phương pháp sắp xếp nhanh cho các truy vấn hoặc danh sách. Nó sử dụng kỹ thuật ‘phân chia và chinh phục’, chia danh sách thành ba phần:\nMột phần tử pivot được chọn từ mảng.\nCác phần tử nhỏ hơn pivot được đặt ở bên trái để tạo mảng con bên trái.\nCác phần tử lớn hơn pivot được đặt ở bên phải để tạo mảng con bên phải.\nTrong mỗi mảng con, quá trình lặp lại với việc chọn một phần tử trục và sắp xếp các giá trị còn lại.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-thuat-toan/",
+  "source": "Glints Blog"
+}

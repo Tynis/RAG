@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "13. Nêu các cách khác nhau để dấu element trong CSS",
+  "answer": "Có một số cách để ẩn các phần tử (element) trong CSS:\ndisplay: none: Loại bỏ hoàn toàn phần tử khỏi luồng tài liệu, làm cho phần tử ẩn và không chiếm bất kỳ dung lượng nào.\nvisibility: hidden: Ẩn phần tử nhưng vẫn dành không gian mà nó chiếm giữ, duy trì vị trí của nó trong bố cục.\nopacity: 0: Làm cho phần tử trong suốt, ẩn nó một cách hiệu quả trong khi vẫn chiếm không gian và giữ nguyên bố cục của nó.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

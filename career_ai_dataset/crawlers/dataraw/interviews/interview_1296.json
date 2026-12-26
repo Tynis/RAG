@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn Thuật Toán Và Gợi Ý Cách Trả Lời",
+  "question": "9. Cách để so sánh hai thuật toán được viết cho cùng một bài toán",
+  "answer": "Để so sánh giữa hai thuật toán viết cho cùng một vấn đề, chúng ta có thể xem xét một số yếu tố quan trọng như độ phức tạp thời gian, độ phức tạp không gian, tính ổn định, và cũng xem xét hiệu suất thực tế trong các điều kiện đầu vào cụ thể. Đối với độ phức tạp thời gian, chúng ta có thể sử dụng ký hiệu Big O để đánh giá cách mà thời gian chạy của thuật toán tăng theo kích thước của đầu vào.\nNgoài ra, việc kiểm tra và so sánh hiệu suất thực tế trên dữ liệu thực tế là một cách quan trọng để đảm bảo rằng thuật toán hoạt động hiệu quả trong mọi tình huống.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-thuat-toan/",
+  "source": "Glints Blog"
+}

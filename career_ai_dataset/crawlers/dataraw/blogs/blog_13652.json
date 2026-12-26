@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/regex-voi-python-RQqKLLpzK7z",
+  "title": "Regex với Python",
+  "content": "Như ở\nbài viết trước\nmình đã giới thiệu một số khái niệm về regex cơ bản. Ở bài viết này mình sẽ giới thiệu đến các bạn việc sử dụng regex trong ngôn ngữ lập trình, ở đây là python.\n1. Thư viện\nRegex sử dụng module re để làm việc trong python, module này là thư viện built-in trong python, bạn không cần phải cài đặt để sử dụng\nimport re\n2. Một số hàm\n2.1. re.match\nCú pháp\nre.match(pattern, string, flags=0)\nSo khớp pattern với string với các flag tùy ý. Dưới đây là cú pháp cho hàm này.\npattern : Đây là chuỗn cần so khớp.\nstring : Đây là chuỗi để tìm kiếm pattern cón tồn tại trong đó không.\nflags : Bạn có thể xác định các flag khác nhau bởi sử dụng toán tử |. Các modifier này sẽ được liệt kê ở bảng bên dưới.\nHàm re.match trả về 1 đối tượng nếu match thành công và trả về None nếu như thất bại\n2.2. re.search\nCú pháp\nre.search(pattern, string, flags=0)\nHàm này thực hiện tìm kiếm chuỗi khớp trên 1 string và trả về các giá trị được so khớp\n2.3. re.split\nCú pháp\nre.split(pattern, string, maxsplit=0, flags=0)\nre.split trả về các ký tự được phân tách nhờ đoạn pattern",
+  "source": "Viblo"
+}

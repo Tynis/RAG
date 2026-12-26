@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/the-first-spring-web-application-5OXLAoqZ4Gr",
+  "title": "The first Spring web application",
+  "content": "Welcome to WEBSTORE !\nWebstore is a web application for selling Laptops Smart-phone, Tablet. Here, customers can see product details and order anything available in the store.\nSource\nGithub link repository:\nkimduong322/webstore\nSoftware Requirements for develop\nJava Platform(JDK) 8 or higher version\nApache-maven-3.8.6\nTomcat Server 8.5\nEclipse for Enterprise Java and Web developer.\nPostman Chorme App\nTechnical\nSpring web-mvc framework\nHyperSQL DataBase\nSpring Security, RESTful Service with Ajax, Spring Web flow\nJSP/JSTL\nSpring MVC Test for test unit,...\nDatabase design\nThe following picture is database design of WEBSTORE web application.\nMore in\nsrc/main/resources/db/sql/create-table.sql\nGetting Started\nClone repository\nDownload Tomcat Server 8.5\nRun on Server\nRelated book\nSpring MVC: Beginner's Guide Second Edition - Amuthan Ganeshan\nSome capture of application\nUpdate later.. : )))",
+  "source": "Viblo"
+}

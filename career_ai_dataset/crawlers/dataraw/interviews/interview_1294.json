@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn Thuật Toán Và Gợi Ý Cách Trả Lời",
+  "question": "7. Sắp xếp theo đống được hiểu là gì?",
+  "answer": "Sắp xếp theo đống liên quan đến việc so sánh các mục bằng thuật toán sắp xếp. Đầu vào được phân chia thành vùng được sắp xếp và vùng chưa được sắp xếp. Quyết định về việc mục nào được chuyển sang vùng được sắp xếp phụ thuộc vào loại đống, có thể là đống tối đa hoặc đống tối thiểu. Trong đống tối đa, phần tử lớn nhất ở gốc, trong khi đối với đống tối thiểu, phần tử nhỏ nhất ở gốc.\nKhi sử dụng sắp xếp theo đống trên đống tối đa, vùng không được sắp xếp sẽ thu hẹp lại khi phần tử lớn nhất được chuyển sang vùng được sắp xếp. Đối với đống tối thiểu (min-heap), mục nhỏ nhất sẽ được chuyển vào vùng đã sắp xếp.\nTrong đống tối đa, giá trị của nút cha luôn lớn hơn giá trị con của chúng. Để sắp xếp các phần tử của đống tối đa bằng cách sử dụng sắp xếp đống, cần thực hiện các bước sau:",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-thuat-toan/",
+  "source": "Glints Blog"
+}

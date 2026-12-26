@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/huong-dan-cach-su-dung-github-ORNZqpXqK0n",
+  "title": "Hướng Dẫn Cách Sử Dụng Github",
+  "content": "Yêu cầu thực hiện\t\t\t\t\n1/ Đã cài đặt phần mềm SmartGit\t\t\t\n2/ Đã có tài khoản\nhttps://github.com\n1.Tạo repositories\nBước 1\t\t\t\t\t\t\t\t\t\t\t\t\nĐăng nhập\nhttps://github.com\nBước 2\t\t\t\t\t\t\t\t\t\t\t\t\nĐiền thông tin repository\nBước 3\t\t\t\t\t\t\t\t\t\t\t\t\nThông tin project đã được tạo\n2.Pull-Push-Source\nBước 1\nCopy đường dẫn URL đã tạo\nBước 2\t\t\t\t\nDùng SmartGit để thực hiện pull source\nBước 3\t\t\t\nTạo thử 1 file test.txt và pull lên\n3.Tạo Branch\nBước 1\t\t\t\nTạo branch week1 từ main",
+  "source": "Viblo"
+}

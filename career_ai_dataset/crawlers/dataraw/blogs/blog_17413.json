@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/gitflow-xu-ly-conflict-nhanh-hotfix-va-develop-y37Ld1YoVov",
+  "title": "[Gitflow] Xử lý conflict nhánh hotfix và develop - Viblo",
+  "content": "Xử lý Conflict\nKhi anh em sử dụng Gitflow trong việc quản lý code hàng ngày, có thể anh em sẽ gặp trường hợp dính\nconflict\nkhi tạo pull request từ nhánh\nhotfix\nvào nhánh\ndevelop\n(\nBước 1\n+\nBước 2\n).\nDưới đây là cách mình giải quyết conflict này:\nBước 3\n: Tạo nhánh\nhotfix-tmp\ntừ nhánh\nhotfix\n.\nBước 4\n: Chạy lệnh\ngit merge origin/develop\nvà xử lý các conflict (ở đây mình dùng vscode để xem UI cho dễ xử lý conflict).\nBước 5\n: Đẩy nhánh\nhotfix-tmp\nvà tạo pull request vào nhánh\ndevelop\n.\nSau khi\nhotfix-tmp\nđược merge vào\ndevelop\n, nhánh\nhotfix\nsẽ không còn conflict.\nMình đã áp dụng cách này và thấy rất hiệu quả, hi vọng có thể giúp ích cho anh em.\nKết\nAnh em kết nối với mình qua linkedin để có nhiều bài viết hay khác nhé:\nwww.linkedin.com/in/pdthien",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Golang Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Ngôn ngữ lập trình Golang có đặc tính gì?",
+  "answer": "Golang là một ngôn ngữ kiểu tĩnh (static typed), do đó, mọi phần tử trong ngôn ngữ này đều phải được khai báo kiểu trước. Ban đầu, Golang sử dụng trình biên dịch thông qua ngôn ngữ C. Tuy nhiên, từ phiên bản 1.5, tác giả đã tự viết một trình biên dịch riêng dành cho ngôn ngữ này. Một trong những ưu điểm của trình biên dịch này là thời gian build rất nhanh so với các trình biên dịch của những ngôn ngữ kiểu tĩnh khác.\nNgôn ngữ lập trình này hỗ trợ kiến trúc 64-bit và cung cấp một bộ thu gom rác tự động (Garbage Collector). Bên cạnh đó, nó cũng hỗ trợ cả Web Assembly. Ngôn ngữ này cũng hỗ trợ lập trình đồng thời (concurrent) dựa trên từ khóa “go” được đặt trước nơi gọi hàm (kỹ thuật này có tên là Goroutine).\nNhờ đó, Golang được xem là một ngôn ngữ lập trình thích hợp trong việc phát triển các dự án về system như Network, Proxy, Distributed Computing, Cloud Native, v.v.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-golang-thuong-gap/",
+  "source": "Glints Blog"
+}

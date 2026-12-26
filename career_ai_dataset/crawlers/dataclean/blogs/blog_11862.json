@@ -1,0 +1,6 @@
+{
+  "title": "Sử dụng vòng lặp for vẽ tam giác sao trong PHP",
+  "content": "Viết chương trình in ra hình tam giác sao.\nHướng giải quyết:\nNhập vào số dòng in ra sao\nSử dụng vòng lặp loop để in ra được các hình tam giác khác nhau\nNhập vào số dòng\n<!DOCTYPE html>\n<html>\n<body>\n\n<form action=\"testsao.php\" method=POST>\nNhập vào số dòng: <input type=\"number\" name=\"soDong\"><br />\n<input type=\"submit\">\n</form>\n\n</body>\n</html>\nCode demo\nTam giác vuông đơn giản\n<?php\n    $n= $_POST[\"soDong\"];\n    //Tam giac vuông đơn giản\n    for($i=0; $i<$n; $i++) {\n        for($j=0; $j<$i; $j++) {\n            echo \"*\";\n        }\n        echo \"<br>\";\n    }\n?>\nTam giác vuông ngược\n<?php\n    $n= $_POST[\"soDong\"];\n    //Tam giac vuông ngược\n    for ($i=0; $i<=$n; $i++) {\n        for ($j=$n; $j>$i; $j--) {\n            echo '*'; \n        }\n        echo '<br>';\n    }\n?>\nTam giác đều\n<?php\n    $n= $_POST[\"soDong\"];\n    //Tam giác đều\n    for ($i=0; $i<=$n; $i++){\n        for ($j=$n; $j>$i; $j--) { \n            echo '&nbsp; &nbsp;'; \n        } \n        for ($k=0; $k<$i; $k++) { \n            echo '*&nbsp; &nbsp;'; \n        } \n        echo '<br>';\n    }\n\n?>",
+  "url": "https://viblo.asia/p/su-dung-vong-lap-for-ve-tam-giac-sao-trong-php-RQqKLeJOZ7z",
+  "source": "Viblo"
+}

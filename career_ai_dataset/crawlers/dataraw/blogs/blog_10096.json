@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/keycloak-secure-any-application-yMnKM8qj57P",
+  "title": "Keycloak Secure any application",
+  "content": "In life, there are many problems posed to the software industry . But most of the software that we create has a security and decentralization mechanism and user management.\nSo what can keycloak do in the above problems?\nAdd Authentication and Authorization to your system.\nAdd UserManagerment to your system.\nAdd Single-Sign-on and Single-Sign-out to your system.\nAdd Permission(Role-User) to your system.\nCan be used for most types of software deployment models(microservice-monolithic)\nFor ease of visualization I drew it with MONOLITHIC\nbefore the keycloak\nAfter:\nSo what happens when we use the MICROSERVICE ?\nThe remaining problem is just how to learn and implement them. Stay tuned in the following section !! Tks ALL.",
+  "source": "Viblo"
+}

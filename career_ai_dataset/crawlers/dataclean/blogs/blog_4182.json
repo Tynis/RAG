@@ -1,0 +1,6 @@
+{
+  "title": "Java SE 8 Oracle Certified Associate 1Z0-808 - #9",
+  "content": "1. Câu hỏi\n2. Phân tích\nĐây là 1 câu hỏi không quá khó nhưng rất dễ làm sai nếu không hiểu rõ bản chất của tính kế thừa và ép dữ liệu (cast).\nSyntax code\nClass A and B khai báo public trong package com.udayan.oca.\nMethod print() của A được overridden bởi B chính xác.\nMethod print() cũng là public không có lỗi trong quá trình compile.\nPhân code trong hàm main\nLet's check the code inside main method.\nA obj1 = new A();\n=> Tạo Object obj1 của class A.\nB obj2 = (B)obj1;\n=> Object obj1 là 1 instance của class A, vậy lúc runtime obj2 sẽ tham chiếu đến đối tượng class A.\nVì class con (sub type) không được tham chiếu đến Object của class cha (super). Nên sẽ xảy ra lỗi ClassCastException lúc runtime.\nĐể dễ hiểu hơn ta có thể hình dung bài toán cụ thể: Ví dụ class B (sub-class) có thêm 1 số thuộc tính và method mà class A (super) không có.\nKhi gán\nB obj2 = (B)obj1;\nlúc đó obj2 sẽ có quyền theo tác với các thuộc tính này, nhưng vì class A không có nên nó sẽ không biết để thao tác.\nTham khảo thêm\nĐáp án:\n3. Kết luận\nBạn có thể gõ code vào IDE để chạy lại và kiểm tra\nSource\ncho câu hỏi",
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-9-5pPLkdg8VRZ",
+  "source": "Viblo"
+}

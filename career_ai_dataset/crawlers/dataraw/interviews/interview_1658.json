@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "React là gì?",
+  "answer": "React là một thư viện JavaScript mã nguồn mở và front-end rất hữu ích trong việc phát triển giao diện người dùng dành riêng cho các ứng dụng có một trang duy nhất. Nó hữu ích trong việc xây dựng các thành phần giao diện người dùng (UI) phức tạp và có thể tái sử dụng của các ứng dụng web và di động vì nó tuân theo phương pháp component-based. Tức là hướng tiếp cận theo từng thành phần cấu tạo của đoạn mã.\nCác tính năng quan trọng của React bao gồm:\nHỗ trợ kết xuất phía máy chủ.\nSử dụng DOM ảo thay vì DOM thực (Mô hình đối tượng dữ liệu) vì các thao tác RealDOM rất tốn kém.\nTuân theo ràng buộc dữ liệu một chiều hoặc luồng dữ liệu.\nSử dụng các thành phần giao diện người dùng có thể tái sử dụng hoặc có thể kết hợp để phát triển chế độ xem.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Composer run slowly - Make it run faster",
+  "content": "Let's talk about: \"\nWhat's the reasons that make\ncomposer\nrun slowly?\n\" and \"\nHow to make it run faster?\n\".\nThere're 2 main reasons for this problem:\nDownload strategy\nis not good;\nand\nDownload speed\nis slow because of the server's distance;\nDownload strategy\nThanks to\nhirak/prestissimo\npackage, we can improve the download strategy become better.\nThis is a composer plugin that downloads packages in parallel to speed up the installation process.\nRun command to install package:\ncomposer\nglobal require hirak/prestissimo\nChange mirror\nYou can found mirrors list in this page:\n\n. Choose a mirror near you and run command to change mirror.\nDon't worry about the command syntax. Because in each mirror page, they will provide you the command that you need to run.\nExample: command for the\nGermany mirror\nwill look like:\ncomposer\nconfig -g repos.packagist\ncomposer\n\nConclusion\nHope that article could help you solve the problem:\ncomposer run slowly\n. Please let me know if you have any better solution.\nYou can read original post here:\nComposer run slowly - Make it run faster\n.",
+  "url": "https://viblo.asia/p/composer-run-slowly-make-it-run-faster-Qbq5QQjG5D8",
+  "source": "Viblo"
+}

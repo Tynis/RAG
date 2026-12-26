@@ -1,0 +1,6 @@
+{
+  "title": "Chuyển Type từ JSON sau khi Fetch API",
+  "content": "Năm mới chúc mọi người có nhiều sức khoẻ, ai mà chạy deadline thì sớm hoàn thành công việc để có 1 buổi Happy ending thật là vui nè!\nBài viết trước mình có giới thiệu các bạn 1 Extension để Request api => nhận dữ liệu JSON\nLink bài viết\nGiới thiệu\nThì từ dữ liệu JSON để khai báo type trong ứng dụng được viết bằng Typescript thì các bạn sẽ copy Respone đó rồi check type cho từng field. Nhưng không, để chuẩn Type Name cũng như tạo type nhanh thì mình giới thiệu các bạn 1 extensions vô dùng ảo diệu và nhanh chóng như cái tên của nó: Paste JSON as Code. Nó đây nè:\nSử dụng\nTrước tiên hãy vào extension của VsCode và install nó về trước nhá\nVí dụ ở đây mình có file user.json\nBôi đen những đoạn muốn tạo type rồi nhấn Ctrl + Shift  + P, sau đó tìm/ chọn Open quicktype for JSON\nFile type sau khi tạo\nCuối cùng chỉ cần copy type này vào file type của project của các bạn là được",
+  "url": "https://viblo.asia/p/chuyen-type-tu-json-sau-khi-fetch-api-5OXLAoxv4Gr",
+  "source": "Viblo"
+}

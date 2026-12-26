@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Toán tử || dùng để làm gì trong JavaScript",
+  "answer": "Toán tử || trả về true nếu 1 trong 2 số hạng là true : a || b.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

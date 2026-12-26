@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/phan-tich-gocryptfs-R5JRQNpd4Gv",
+  "title": "Phân tích gocryptfs",
+  "content": "Link cần đọc:\nhttps://nuetzlich.net/gocryptfs/forward_mode_crypto/\nFile Contents\nMã hóa nội dung của file dùng thuật toán AES-256-GCM\nĐầu vào (input)\nPlaintext: Dữ liệu trong file mà ta muốn bảo vệ.\nContent Key: được tạo ra từ Master Key => HKDF\nIV: được tạo ra từ /dev/urandom của linux/unix\nTạo AAD\nFile ID\nBlock N: số thứ tự của block data đang được mã hóa. Mỗi block có kích thước là 4096 bytes.\nVD: File có kích thước 8192 bytes => Có 2 block data: block 0 và block 1\ncat (concatenate): Nối File ID và Block N  => AAD\nSau khi quá trình mã hóa hoàn tất => Tag (kích thước 16 bytes) được tạo ra => Để kiểm tra dữ liệu có bị chỉnh sửa không ?\nVd: ta có một bìa thư chứa một bức thư bên trong, để đề phòng ai đó đọc lén thì có một cái dấu niệm phong bằng tem hay bằng sáp. Nếu có ai mở lá thư thì nó sẽ mất hoặc vỡ.\nCấu trúc cirphertext sau khi được mã hóa gồm 3 phần",
+  "source": "Viblo"
+}

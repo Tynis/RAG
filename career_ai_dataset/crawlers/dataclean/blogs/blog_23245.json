@@ -1,0 +1,6 @@
+{
+  "title": "(EzyPlatform) Khởi tạo dự án E-Learning trên nền tảng Ezyplatform",
+  "content": "Phần này hướng dẫn khởi tạo một dự án e-learning trên nền tảng ezyplatform.\nBước 1: Tạo thư mục cho dự án E-Learning\n(Tạo dự án và thiết lập dự án làm tương tự như bài viết\nTại đây\n)\nBước 2: Thiết lập cho dự án E-Learning\nThêm các plugin cần thiết cho một dự án e-learning, các plugin này bao gồm:\nelearning\nezymail\necommerce\nezylogin\nezypayment\nezysupport\nezyarticle\nezyrating\nTại trang admin, thêm các plugin trên vào (nếu chưa được thêm trước đó\n- sử dụng:\n.\\cli.bat \"console admin\"\n)\nSau khi đã thêm đầy đủ các plugin trên, link dự án elearing đã tạo với các plugin đó\n- sử dụng\nezy.bat link [tên_plugin]\n(để sử dụng các thư viện được viết sẵn tại các plugin).\nSau khi thêm, trong phần\nexternal libraries\ncủa dự án sẽ xuất hiện các plugin vừa thêm:\nChạy: maven --> root --> install. Nếu báo lỗi về phiên bản của plugin thì chỉnh lại phiên bản của plugin đó đúng với phiên bản của nó trong thư mục ezyplatform.\nPhiên bản của các plugin trong thư mục ezyplatform:\nPhiên bản của plugin sử dụng trong dự án:\nPhần này hướng dẫn khởi tạo dự án E-Learning với EzyPlatform và cài đặt các plugin cần thiết cho dự án.",
+  "url": "https://viblo.asia/p/ezyplatform-khoi-tao-du-an-e-learning-tren-nen-tang-ezyplatform-EvbLbabWJnk",
+  "source": "Viblo"
+}

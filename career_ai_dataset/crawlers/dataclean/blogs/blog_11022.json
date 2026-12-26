@@ -1,0 +1,6 @@
+{
+  "title": "Tìm hiểu về utility types trong Typescript",
+  "content": "Ở bài viết này chúng ta sẽ tìm hiểu về 1 số ultility types trong Typescript.\nPick<T,K>\nSử dụng\npick\nđể tạo ra type mới từ 1 type trước đó với chỉ 1 số key cần thiết.\ntype Pick<T, K extends keyof T> = {\n    [P in K]: T[P];\n};\ntype Person = { name: string; age: number }\ntype Name = Pick<Person , 'name'>;\n\nconst n: Name = {name: 'John'}; // ok\nconst err: Name = {name: 'John', age: 26} // error\nOmit<T,K>\nSử dụng\nPick\nrất tiện lợi. Tuy nhiên đôi khi chúng ta muốn làm ngược lại.\nChúng ta cần tạo 1 type bao gồm tất cả trừ 1 vài field từ 1 type trước đó.\ntype Omit<T, K extends keyof T> = Pick<T, Exclude<keyof T, K>>\ntype Person = { name: string; age: number }\n\ntype Name = Omit<Person , 'age'>;\n\nconst n: Name = {name: 'John'}; // ok\nconst err: Name = {name: 'John', age: 26} // error",
+  "url": "https://viblo.asia/p/tim-hieu-ve-utility-types-trong-typescript-63vKjjyVK2R",
+  "source": "Viblo"
+}

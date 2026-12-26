@@ -1,0 +1,6 @@
+{
+  "title": "[Homelab] #16 Cài đặt YT DLP Web UI",
+  "content": "Mình thường hay tải video trên youtube, facebook các thứ. Nhưng mà dùng với bên thứ 3 như y2mate hoặc\nSeal\nthì nó thật sự hơi phiền. Vì lâu lâu Seal có một vài lỗi trông khá lạ, không cho phép tải. Còn y2mate thì nhiều quảng cáo quá\nThôi thì cứ dùng trực tiếp của cái này đi. Tiện thể self-hosted một chút.\nQuy trình thì vẫn\nnhư cũ\nthôi. Paste enter, yes yes yes\nVấn đề Web UI xấu quá.\nDù gì thì chính chủ cũng thừa nhận là a terrible web ui\nVấn đề dung lượng lưu trữ\nViệc cài đặt thông qua PVE script thì nó sẽ mặc đụng sử dụng ổ LVM. Thế thì chiếm tiện nghi hết trơn mấy chỗ còn lại rồi. Tốt nhất nên cài tay để có thông hiểu về ổ cứng.\nLựa chọn thay thế - Tube Archivist\nCó lẽ sẽ chuyển sang cái này dùng. Dù gì thì hiện tại vẫn đang dùng\nSeal\ncho điện thoại Android và y2mate cho web. Hai cái đó dùng cũng được. Việc self-host một nền tảng tải video Youtube chưa đến mức quá cần thiết.",
+  "url": "https://viblo.asia/p/homelab-16-cai-dat-yt-dlp-web-ui-PoL7ee0l4vk",
+  "source": "Viblo"
+}

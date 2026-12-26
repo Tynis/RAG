@@ -1,0 +1,6 @@
+{
+  "title": "[SAP C02]AWS Certificate Manager",
+  "content": "Definition\nĐể host public SSL certificate của bạn trên aws có 2 cách:\nMua certificate và upload nó thông qua CLI\nNhờ ACM cung cấp và làm mới public SSL Certificate cho bạn (miễn phí)\nIntergration\nACM load SSL certificate vào 1 số dịch vụ như:\nApplication Load Balancer\nCloudFront\nApi Gateway\nGood to know\n1.Khả năng tạo public certificates:\nCertificate phải được cấp bởi trusted public certificate authority(CA)\nPhải xác thực DNS\n2.Khả năng tạo private certificates:\nDùng cho nội bộ bên trong ứng dụng\nBạn là người tạo CA cho riêng mình\nỨng dụng của bạn phải tin tưởng CA mà bạn đã tạo\n3.Làm mới certificate\nTự động nếu được tạo và cung cấp bởi ACM\nNếu bạn upload nó lên thì phải làm mới thủ công và upload lại một lần nữa\nMột điều vô cùng quan trọng đó là ACM là regional service\n: Chính vì vậy với các ứng dụng global cần phải tạo Certificate ở mỗi region, và cũng không thể copy certs cross region.",
+  "url": "https://viblo.asia/p/sap-c02aws-certificate-manager-2oKLn1BGJQO",
+  "source": "Viblo"
+}

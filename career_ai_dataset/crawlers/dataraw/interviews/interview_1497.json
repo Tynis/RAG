@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn C# Được Hỏi Nhiều Nhất",
+  "question": "Thế nào là attribute trong C#?",
+  "answer": "Câu hỏi tiếp theo trong bộ câu hỏi phỏng vấn C#: Attribute trong C# được hiểu là gì?\nAttribute trong C# là một thẻ khai báo, được sử dụng có mục đích truyền thông tin tới runtime về những hành vi của các phần tử như phương thức, lớp, cấu trúc, enum, assembly, v.v trong chương trình.\nThuộc tính này được sử dụng để thêm metadata, chẳng hạn lệnh biên dịch và thông tin khác như mô tả, bình luận, phương thức và các lớp của chương trình.",
+  "url": "https://glints.com/vn/blog/bo-cau-hoi-phong-van-c/",
+  "source": "Glints Blog"
+}

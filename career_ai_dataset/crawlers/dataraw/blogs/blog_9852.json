@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/how-to-debug-in-ide-phpstorm-bWrZnxa95xw",
+  "title": "How to debug in IDE PhpStorm ?",
+  "content": "Làm thế nào để debug trên phpstorm?\nKhi mới bắt đầu code php với zf2 trên phpstorm, mình tự hỏi làm thế nào debug được như java mà chúng ta thường làm, sau một hồi hỏi han giáo sư Google, mình thấy khá nhiều cách, với người bắt đầu có thể làm cho loạn hoặc khó tìm được cách tiếp cận đúng ngay, để rút ngắn thời gian của các bạn mới bắt đầu, mình xin chia sẻ cách mình đã làm thành công như sau :\nStep 1 : Thêm\nExtension\nXdebug helper vào trình duyệt của bạn.\nStep 2 : Chọn\nStep 2 :\nStep 3 :\nStep 4 : Click\nStep 5 :\nStep 6 : Click chuột phải chọn Manage Extensions\nClick vào icon extension chọn debug\n=> Yep! Done, đến đây các bạn đặt breakpoint trong IDE rồi debug thôi, chúc các bạn thành công!",
+  "source": "Viblo"
+}

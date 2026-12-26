@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn API Testing Phổ Biến Nhất",
+  "question": "16. Bạn hiểu thế nào về Input injection?",
+  "answer": "Input injection là hành động mô phỏng đầu vào để API Testing. Nó có thể được mô phỏng theo nhiều cách khác nhau:\nGọi phương thức trực tiếp\nYêu cầu giao diện trợ năng\nMô phỏng đầu vào cấp thấp\nMô phỏng trình điều khiển thiết bị\nMô phỏng Robot.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-api-testing/",
+  "source": "Glints Blog"
+}

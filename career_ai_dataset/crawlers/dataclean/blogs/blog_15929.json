@@ -1,0 +1,6 @@
+{
+  "title": "Nguyên tắc thứ ba trong SOLID: Liskov Substitution Principle",
+  "content": "Năm 1988, Barbara Liskov đã phát biểu những điều sau như một cách để định nghĩa các subtype:\nNếu đối với mỗi đối tượng\no1\nthuộc kiểu\nS\ncó một đối tượng\no2\nthuộc kiểu\nT\nsao cho tất cả các chương trình\nP\nđược định nghĩa theo\nT\n, thì behaviour của\nP\nkhông thay đổi khi\no1\nđược thay thế bằng\no2\n, thì\nS\nđược coi là một subtype của\nT\n.\nNghe mấy cái này mình lại nhớ về mấy cái định lý toán học ngày xưa, nó hàn lâm quá nhưng đôi khi việc định nghĩa cần phải chặt chẽ nên nó vậy.\nNếu chúng ta liên hệ đến tính kế thừa trong lập trình hướng đối tượng rồi đọc lại định nghĩa trên thì sẽ hiểu ngay thôi. Vì đây là một nguyên tắc trong thiết kế nên nó cần được phát biểu tổng quát để cho những trường hợp rộng hơn.\nDịch ra từ chính cái tên, thì đây về cơ bản là nguyên tắc của việc thay thế được tạo ra bởi ông Liskov. Để hiểu về nguyên tắc này, chúng ta hãy cùng xem xét một số ví dụ sau.\nCách sử dụng đúng đắn tính Kế thừa (Inheritance)\nGiả sử chúng ta có một class tên là",
+  "url": "https://viblo.asia/p/nguyen-tac-thu-ba-trong-solid-liskov-substitution-principle-gDVK2BajKLj",
+  "source": "Viblo"
+}

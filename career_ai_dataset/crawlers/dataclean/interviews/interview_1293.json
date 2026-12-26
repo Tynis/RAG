@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn Thuật Toán Và Gợi Ý Cách Trả Lời",
+  "question": "6. Hoạt động của tìm kiếm nhị phân như thế nào?",
+  "answer": "Tìm kiếm nhị phân được áp dụng để định vị một phần tử trong một mảng đã được sắp xếp. Quá trình bắt đầu bằng việc kiểm tra phần tử ở giữa mảng. Nếu phần tử cần tìm khớp với mục giữa, tìm kiếm kết thúc thành công. Ngược lại, nếu phần tử đích lớn hơn phần tử giữa, tìm kiếm được chuyển sang nửa trên của mảng (tất cả giá trị lớn hơn). Nếu phần tử đích thấp hơn phần tử giữa, quá trình tìm kiếm di chuyển xuống nửa dưới của mảng (tất cả giá trị nhỏ hơn).\nPhức tạp về thời gian:\nTrường hợp tốt nhất: O(1) – Xảy ra khi giá trị cần tìm khớp với mục ở giữa từ đầu.\nTrường hợp xấu nhất: O(logn) – Xảy ra khi giá trị nằm ở bước cuối cùng hoặc không tồn tại trong mảng.\nTrường hợp trung bình: O(logn).",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-thuat-toan/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Làm thế nào để tạo một cơ sở dữ liệu sử dụng PHP và MySQL",
+  "answer": "Các bước cần thiết để tạo cơ sở dữ liệu MySQL bằng PHP là:\nThiết lập kết nối đến máy chủ MySQL từ tập lệnh PHP của bạn.\nNếu kết nối thành công, hãy viết truy vấn SQL để tạo cơ sở dữ liệu và lưu trữ nó trong một biến chuỗi (string variable).\nThực hiện truy vấn.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}

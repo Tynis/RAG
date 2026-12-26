@@ -1,0 +1,6 @@
+{
+  "title": "Cách đọc ảnh bằng PIL và chuyển sang tensor trong Pytorch UwU1",
+  "content": "Đọc ảnh PIL và output của nó sau khi đi qua hàm ToTensor()\n1.PIL\nPIL viết tắt cho Python Image Library. Muốn đọc ảnh dùng PIL, ta dùng code sau:\nfrom PIL import Image\n\nimport numpy as np\n\npil_img = Image.open(image_path)\n\na = np.array(pil_img)\nĐầu ra sẽ\nmột mảng 3 chiều\nsử dụng kênh màu RGB\nvà thứ tự các chiều được lưu trong ổ cứng là (H, W, C)\nẢnh PIL được sử dụng khá phổ biến khi người ta muốn code deep learning bằng pytorch. Đơn giản vì hàm ToTensor() của torch.transform nhận đầu vào trực tiếp là PIL image (Ngoài ra cũng nhận cả numpy array đúng format nữa nhưng mà đọc ảnh trực tiếp bằng PIL thì sẽ tiện hơn nhiều vì chỉ cần hai bước là đọc + truyền vào)\n2. Sau khi đi qua ToTensor()\nSử dụng code sau để chuyển PIL image sang tensor\nimport torch\nimport torchvision.transforms as transforms\n\ntransform = transforms.Compose([transforms.ToTensor()])\ntensor_img = transform(pil_img)\nOutput sẽ:\nđược lưu trong ổ cứng theo thứ tự C,H,W\nrange các giá trị pixel còn từ [0, 1]\nchuyển sang tensor (sure vì cái hàm tên là ToTensor() mà 🤡)",
+  "url": "https://viblo.asia/p/cach-doc-anh-bang-pil-va-chuyen-sang-tensor-trong-pytorch-uwu1-018J2bZ1JYK",
+  "source": "Viblo"
+}

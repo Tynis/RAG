@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn API Testing Phổ Biến Nhất",
+  "question": "7. Những lợi thế khi sử dụng API Testing là gì?",
+  "answer": "Một số lợi thế đáng kể nhất của API Testing bao gồm:\nKiểm tra chức năng cốt lõi: Loại thử nghiệm này cung cấp quyền truy cập vào toàn bộ hệ thống mà không cần giao diện người dùng. Các chức năng của ứng dụng sẽ được đánh giá từ đầu đến cuối mà không cần GUI (Giao diện người dùng đồ họa) giúp phát hiện các sự cố có nguy cơ trở nên nghiêm trọng hơn tại thời điểm thử nghiệm GUI.\nHiệu quả về thời gian và chi phí: API Testing thường tốn ít thời gian hơn so với thử nghiệm GUI. Nó cũng yêu cầu ít mã hơn để kiểm tra các chức năng, do đó giúp thiết lập dễ dàng hơn và truy cập nhanh hơn vào phạm vi kiểm tra. Nó cũng dẫn đến tiết kiệm chi phí hiệu quả cho dự án.\nKhông phụ thuộc vào ngôn ngữ: Việc truyền dữ liệu giữa nền tảng thử nghiệm với các ứng dụng được thực hiện bằng cách sử dụng XML hoặc JSON và hoàn toàn độc lập với các ngôn ngữ được sử dụng để phát triển hệ thống. Bộ tự động hóa thử nghiệm có thể được phát triển bằng bất kỳ ngôn ngữ nào.\nDễ tích hợp với GUI: API Testing cung cấp các bộ thử nghiệm rất linh hoạt giúp tích hợp dễ dàng hơn với các thử nghiệm GUI. Chẳng hạn, trước khi bắt đầu các trường hợp kiểm tra GUI, sử dụng các trường hợp kiểm tra API, chúng ta có thể tạo những người dùng mẫu có thể đóng vai trò là cơ sở ban đầu cho các kiểm tra GUI.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-api-testing/",
+  "source": "Glints Blog"
+}

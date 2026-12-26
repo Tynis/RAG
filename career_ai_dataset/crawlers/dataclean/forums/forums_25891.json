@@ -1,0 +1,7 @@
+{
+  "title": "Cần lời khuyên về công việc lập trình embedded automotive",
+  "context": "Mình đang làm tại công ty F về lập trình Embedded Autosar. Lúc trước đã intern ở đây thì thấy không đọc nổi mấy cuốn specs của Autosar nên đã ko dám theo đuổi mảng này. Hiện tại đã được refer về làm một team chuyên về làm tool (generation tool, để gen ra mấy file .c .h từ config).\n\nTheo như mình được biết thì dev tool chủ yếu là như làm dâu trăm họ, sai đâu làm nấy, chỉ cần biết output cần làm ra là gì là được, ko cần có kiến thức lý thuyết về mảng autosar hay embedded. Cũng vì vậy nên tương lai của hướng này có vẻ ko rõ ràng lắm, làm technical leader hay PO thì ko đc, mà PM thì mình cũng hên xui ko biết có nên đi theo hướng này ko, vì khả năng làm việc giao tiếp với người khác khá kém.\n\nMình muốn hỏi ai đã từng làm ở cty F về mảng này cho mình xin lời khuyên là nên dev tool hay trở lại làm Autosar và làm những thứ bắt đầu từ module cơ bản nhất gần với hướng embedded đã quen thuộc khi còn ở đại học (Port, Dio, MCU,...) sau đó phát triển dần dần lên.",
+  "comment": "richard_lin01\nMember\nJun 3, 2024\n#2\ncũng muốn hóng về autosar",
+  "url": "https://voz.vn/t/can-loi-khuyen-ve-cong-viec-lap-trinh-embedded-automotive.967350/",
+  "source": "VOZ Tuyển dụng"
+}

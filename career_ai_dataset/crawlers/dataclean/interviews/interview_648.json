@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "3. Giải thích nguyên tắc của nguyên tắc DRY và DIE",
+  "answer": "Nguyên tắc DRY (Don’t Repeat Yourself) là một nguyên tắc phát triển phần mềm quy định rằng các nhà phát triển không nên sao chép mã. Mã trùng lặp có thể dẫn đến các vấn đề về bảo trì vì các thay đổi cần được thực hiện ở nhiều nơi.\nNguyên tắc DIE (Duplication Is Evil) cũng khá tương tự với nguyên tắc DRY. Tuy nhiên, nó tiến thêm một bước bằng cách tuyên bố rằng ngay cả một lượng nhỏ trùng lặp cũng không được chấp nhận.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

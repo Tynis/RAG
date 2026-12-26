@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-2-BQyJKRqW4Me",
+  "title": "Java SE 8 Oracle Certified Associate 1Z0-808 - #2",
+  "content": "1. Câu hỏi\n2. Phân tích\nĐọc từng dòng code để phân tích, mình tập trung vào 2 line 12->16\nbreak và continue được sử dụng trong vòng lặp, không có lỗi complile\nỞ vòng lặp đầu tiên x = 0\nSmith\nđược thêm vào list. điều kiện case = 2 không match, nên block code đó bỏ qua.\nlệnh break được gọi, thoát ra khỏi vòng loop, khi đó list chỉ có 1 phần tử\nSmith\n-> In ra\n1\nĐáp án:\n3. Kết luận\nCần xem lại kiến thức về vòng lặp for, switch, break, continue.\nSource\ncho câu hỏi",
+  "source": "Viblo"
+}

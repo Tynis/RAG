@@ -1,0 +1,6 @@
+{
+  "title": "Thuật toán AES-SIV",
+  "content": "Phân tích goscrypt\nMỗi thư mục phải có một chìa khó phụ riêng (Directory IV).\nĐể đảm bảo rằng khi mà có 2 file có tên giống nhau nhưng nằm ở thư mục khác nhau thì sẽ mã hóa ra những cái tên khác nhau.\nTại sao mã hóa lại cố định ?\nTrong cùng một thư mục, một tên file nhất định sẽ luôn cho ra một kết quả mã hóa duy nhất.\nTại sao cần vậy ?\nĐể máy tính không bị nhầm lẫn. Nếu một cái tên mà mỗi lần mã hóa lại ra một kết quả khác nhau, hệ điều hành sẽ không thể tìm thấy file đó khi bạn muốn mở nó, hoặc vô tình tạo ra hai file mã hóa khác nhau nhưng khi giải mã lại trùng tên nhau (xung đột).\nGiới hạn độ dài tên file\nKhi mã hóa và chuyển sang dạng văn bản (Base64), tên file thường dài ra đáng kể.\nGiới hạn: Tên file thực tế của chỉ nên dài tối đa 175 kí tự.\nNếu quá 175 kí tự thì sẽ được xử lí ....",
+  "url": "https://viblo.asia/p/thuat-toan-aes-siv-K9Vy8Y5OLQR",
+  "source": "Viblo"
+}

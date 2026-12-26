@@ -1,0 +1,6 @@
+{
+  "title": "Cách kiểm tra website được viết  bằng ngôn ngữ gì với buibuiltwith.com",
+  "content": "Có nhiều cách để biết xem website được xây dựng bằng ngôn ngữ gì, ví dụ như bạn có thể view source lên để xem cấu trúc của website. Nhưng việc này đòi hỏi bạn phải có chuyên môn về\nthiết kế website\nvà không phải bất kỳ website nào cũng có thể xem bằng cách này được. Bài viết này Mino sẽ chi sẻ cho các bạn cách để biết website được xây dựng ngôn ngữ gì nào với\nbuiltwith.com\nnhé.\nĐầu tiên bạn truy cập vào website:\n\nTại ô nhập “Enter a website address, a technology name or a keyword” bạn điền địa chỉ website bạn muốn kiểm tra vào và bấm “Lookup“.\nSau đó thông tin website sẽ được hiển thị cho bạn xem.\nVí dụ đối với website\nviblo.asia\nthông tin sẽ như bên dưới:\nFrameworks:  Express, Nuxt.js\nJavaScript Libraries: Vue, Webpack,\nSocket.IO\n..\nSSL Certificates:  SSL by Default, Cloudflare SSL\n...\nVà còn nhiều thông tin khác nữa.\nTrên đây Mino đã chia sẻ cách kiểm tra website được xây dựng bằng ngôn ngữ gì với\nbuiltwith.com\n.\nChúc các bạn thành công.",
+  "url": "https://viblo.asia/p/cach-kiem-tra-website-duoc-viet-bang-ngon-ngu-gi-voi-buibuiltwithcom-vyDZOYo95wj",
+  "source": "Viblo"
+}

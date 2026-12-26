@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "12. Các mệnh đề (clauses) phổ biến nhất được sử dụng trong truy vấn SQL SELECT là gì?",
+  "answer": "Các mệnh đề SQL này thường được sử dụng với câu lệnh SELECT bao gồm:\nFROM: chỉ định (các) bảng mà dữ liệu được lấy từ đó.\nWHERE: lọc các bản ghi dựa trên các tiêu chí nhất định.\nGROUP BY: nhóm các bản ghi dựa trên các tiêu chí nhất định.\nHAVING: lọc các bản ghi được nhóm dựa trên các tiêu chí nhất định.\nORDER BY: sắp xếp các bản ghi theo thứ tự tăng dần hoặc giảm dần.\nLIMIT giới hạn số lượng bản ghi được trả về từ một truy vấn.\nOFFSET: chỉ định điểm bắt đầu mà các bản ghi được trả về.\nAS: tạo bí danh cho tên cột hoặc tên bảng.\nJOIN: kết hợp các bản ghi từ hai hoặc nhiều bảng.\nUNION: kết hợp tập hợp kết quả của hai hoặc nhiều truy vấn CHỌN.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

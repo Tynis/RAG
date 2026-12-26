@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "13. Sự khác biệt giữa một lớp trừu tượng (abstract class) và một giao diện (interface) là gì?",
+  "answer": "Lớp trừu tượng trong .NET là lớp không thể khởi tạo được và có thể chứa hỗn hợp cả phương thức trừu tượng và không trừu tượng. Nó phục vụ như một lớp cơ sở để các lớp dẫn xuất kế thừa từ đó. Mặt khác, một giao diện xác định một hợp đồng mà một lớp phải thực hiện. Nó chỉ định một tập hợp các thành viên mà một lớp phải cung cấp các triển khai.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

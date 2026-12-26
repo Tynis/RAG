@@ -1,0 +1,6 @@
+{
+  "title": "Sử dụng GitHub Copilot 1 cách hiệu quả",
+  "content": "1. GitHub Copilot là gì?\nLà tool được phát triển bới Github và OpenAI hỗ trợ người dùng trong quá trình phát triển, nó giống như chat GPT, nhưng có 1 ưu điểm là nó dự trên context project của mình để gợi ý. Giúp làm việc nhanh và hiệu quả hơn.\n\n2. Sử dụng sao cho hiệu quả\nHầu hêt các IDE thông dụng đều hỗ trợ github codepilot. Trong bài này mình sẽ sử dụng IntelliJ\n2.1. Tìm kiếm trên cửa sổ Github Codepilot chat\nKhi bạn tìm kiếm ở cửa sổ này, nó sẽ đọc code của bạn, và tìm kiếm trên kho thư viện để tìm tra câu trả lời phù hợp\n2.2. Sử dụng tên Method ý nghĩa để Github Codepilot gợi ý code\nPhần màu nâu là phần github codepitlot tự động gợi ý cho bạn.\n2.3. Sử dụng comment chuẩn để github codepitlot tự gợi ý code\n3. Kết luận\nĐây là 1 công cụ khá tuyệt vời hỗ trợ việc viết code nhanh hơn, gợi ý tốt hơn. Nhưng k thể phục thuộc vào nó, tất cả những hàm được nó viết ra cần phải hiểu để sử dụng cho hiệu quả.",
+  "url": "https://viblo.asia/p/su-dung-github-copilot-1-cach-hieu-qua-PwlVmz9l45Z",
+  "source": "Viblo"
+}

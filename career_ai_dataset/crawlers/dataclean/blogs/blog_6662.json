@@ -1,0 +1,6 @@
+{
+  "title": "Distributed Lock: Khi backend chạy nhiều instance",
+  "content": "Khi hệ thống có nhiều instance:\nCron job (schedule job) có thể chạy trùng\nĐơn hàng có thể bị xử lý hai lần\nRace condition xuất hiện\n→ Redis thường được dùng để giải quyết bằng\ndistributed locking\n.\nDùng lệnh:\nSET key value NX PX 30000\n→ Ý nghĩa:\nNX:\nchỉ set nếu chưa tồn tại\nPX:\ntự động hết hạn sau 30 giây\nTrong Java\nRedisson:\nRLock\ntryLock()\nauto unlock với\nrelease time\nVí dụ thực tế:\nLock xử lý đơn hàng\n→Tránh double charge khi 2 request cùng đến.\nLock batch job/schedule job\n→Chỉ cho phép 1 instance chạy cron job.\nIdempotent API\n→Đảm bảo 1 transaction ID chỉ xử lý một lần.\n*\nLưu ý quan trọng\nLuôn set expire time\nKhông giữ lock quá lâu\nRedis lock không thay thế DB transaction\nVẫn cần unique constraint ở database\n==> Chú ý: Redis lock là lớp bảo vệ ở application level, không phải ACID transaction.\nTham khảo:\n1.\nDistributed Locks with Redis - Redis IO\n2.\nDistributed Locking Mechanism using Redis - Medium\n3.\nTop 10 Redis Use Cases - Algomaster Newsletter",
+  "url": "https://viblo.asia/p/bai-3-distributed-lock-khi-backend-chay-nhieu-instance-ymJXDQrEJkq",
+  "source": "Viblo"
+}

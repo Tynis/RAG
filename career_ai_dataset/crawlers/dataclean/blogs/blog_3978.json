@@ -1,0 +1,6 @@
+{
+  "title": "Oauth2 là gì",
+  "content": "Oauth2 là 1 cách để mà 1 trang web có thể lấy thông tin của người dùng qua 1 ứng dụng khác đã lưu thông tin người dùng mà không biết thông tin đăng nhập vào nó. ví dụ bạn dùng 1 trang web học tiếng anh khi đăng ký sẽ có nút đăng ký với  gg . luồng sẽ là bạn nhấn đăng ký với gg , sau đó web học tiếng anh chuyển bạn đến trang Oauth của gg bạn phải đăng nhập tk gg của mình vào, xong gg sẽ gửi cho bên web tiếng anh 1 cái token , sau đó web sẽ dùng token này để gửi kèm với request sang bên gg để lấy thông tin tên , email cả bạn để tạo tk của bạn trong trang học tiếng anh .",
+  "url": "https://viblo.asia/p/oauth2-la-gi-bA468RgBLKv",
+  "source": "Viblo"
+}

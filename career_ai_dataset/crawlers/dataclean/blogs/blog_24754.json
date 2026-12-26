@@ -1,0 +1,6 @@
+{
+  "title": "Tìm hiểu cách hoạt động của các loại license mã nguồn mở (Open-source license)",
+  "content": "I. Dẫn nhập\nNhư chúng ta đã biết thì gần đây Facebook đã thay đổi license của nhiều thư viện chính chủ từ\nBSD-3\nsang\nMIT\nvà điều này mang rất nhiều ý nghĩa quan trọng. Về bản chất thì các license có gì khác nhau? Các sử dụng chúng như thế nào? Trong khuôn khổ bài viết này chúng ta sẽ có những cái nhìn tổng quan về các loại license phổ biến và cũng như cách áp dụng chúng cho các dự án open-source trên Github. Nội dung tiếng Anh của bài viết được tham khảo tại\nđây\nII. Nội dung chính\n1. Quyền quản lý\nCác license phổ biến đều có một đặc điểm chung quan trọng đó là đều được phê duyệt bởi Open Source Initiative (\nOSI\n). OSI được thành lập vào năm 1998 với mục tiêu thúc đẩy sự phát triển của phần mềm mã nguồn mở. OSI đã tạo ra Open Source Definition (\nOSD\n) để định nghĩa mã nguồn mở là gì.\nDưới đây cách OSI nói về chính họ:\nOpen Source Initiative (OSI) là một công ty phi lợi nhuận với phạm vi toàn cầu được thành lập để phổ biến và ủng hộ các lợi ích của mã nguồn mở, góp phần xây dựng cầu nối giữa các thành phần trong cộng đồng mã nguồn mở.\n2.",
+  "url": "https://viblo.asia/p/tim-hieu-cach-hoat-dong-cua-cac-loai-license-ma-nguon-mo-open-source-license-GrLZDknOKk0",
+  "source": "Viblo"
+}

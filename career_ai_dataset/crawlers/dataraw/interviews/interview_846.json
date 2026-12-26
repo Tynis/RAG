@@ -1,0 +1,7 @@
+{
+  "category": "Kinh Nghiệm Trả Lời Câu Hỏi Phỏng Vấn Java Spring Ghi Điểm",
+  "question": "Concern và cross-cutting khác nhau như thế nào?",
+  "answer": "Concern được dùng khi triển khi một chức năng nhất định vào ứng dụng. Trong khi đó, cross-cutting concerns được áp dụng cho toàn bộ dự án (các module trong ứng dụng sẽ đều bị tác động).",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java-spring/",
+  "source": "Glints Blog"
+}

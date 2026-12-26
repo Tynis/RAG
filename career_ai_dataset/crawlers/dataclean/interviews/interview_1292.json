@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn Thuật Toán Và Gợi Ý Cách Trả Lời",
+  "question": "5. Giải thích các ký hiệu khác nhau được sử dụng khi nói đến độ phức tạp về thời gian?",
+  "answer": "Qua câu trả lời của bạn với câu hỏi này, người phỏng vấn có thể hiểu hơn về mức độ hiểu biết về cách hoạt động của các thuật toán và khả năng điều chỉnh chúng để đạt được kết quả mong muốn.\nViệc sử dụng ký hiệu giúp dự đoán hiệu suất của thuật toán. Dưới đây là một số ký hiệu bạn có thể sử dụng để đánh giá phức tạp thời gian:\nBig Omega: Biểu thị sự lặp lại “nhiều hơn hoặc giống như”. Là giới hạn dưới chặt chẽ của sự tăng trưởng thời gian chạy của thuật toán, thường là trường hợp phức tạp nhất.\nBig-O: Được hiểu là số lần lặp lại “ít hơn hoặc giống như”. Là giới hạn trên chặt chẽ của sự tăng trưởng thời gian chạy của thuật toán, thường là trường hợp xấu nhất.\nBig Theta: Đại diện cho sự lặp lại “giống như”. Vừa là giới hạn trên chặt chẽ và là giới hạn dưới chặt chẽ về sự tăng trưởng thời gian chạy của thuật toán.\nLittle-O: Biểu thị sự lặp lại “ít hơn”. Là giới hạn trên không chặt chẽ về mặt tiệm cận.\nLittle Omega: Đại diện cho sự lặp lại “nhiều hơn”. Là giới hạn dưới không chặt chẽ về mặt tiệm cận.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-thuat-toan/",
+  "source": "Glints Blog"
+}

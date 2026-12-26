@@ -1,0 +1,6 @@
+{
+  "title": "Một số thủ thuật Ruby dành cho người mới học",
+  "content": "Word Array\nĐây là một cách tạo mảng rất tiện ích mà không phải ai cũng biết:\n%w(vi du 1})=> # \"vi, du, 1\"\nNối Chuỗi\nĐối với các chuỗi lặp đi lặp lại chúng ta có thể dùng toán tử *:\n[1, 2, 3] * 3 == [1, 2, 3, 1, 2, 3, 1, 2, 3] # true\nĐịnh Dạng Số Thập Phân\nKhi bạn muốn hiển thị số thập phân theo một định dạng nhất định:\nnumber = 9.5\n\"%.2f\" % number # => \"9.50\"\nXóa Thư Mục\nĐây là công việc tương đối phổ biến mà các lập trình viên phải đối mặt. Có nhiều cách khác nhau để xóa thư mục và đây là một trong những cách ngắn và nhanh nhất để làm công việc trên:\nrequire 'fileutils'\nFileUtils.rm_r 'somedir'\nLưu ý: Kiểm tra kỹ lưỡng các file trong thư mục trước khi chạy câu lệnh trên vì sau khi xóa các file này không thể hồi phục được\nMassive Assignment\nMassive assignment trong Ruby cho phép bạn phải gán giá trị cho nhiều biến cùng một lúc:\na, b, c, d = 1, 2, 3, 4\nTính năng này tỏ ra đặc biệt hữu dụng đối với các phương thức với nhiều tham số:\ndef my_method(*args)\n  a, b, c, d = args\nend",
+  "url": "https://viblo.asia/p/mot-so-thu-thuat-ruby-danh-cho-nguoi-moi-hoc-924lJpR6KPM",
+  "source": "Viblo"
+}

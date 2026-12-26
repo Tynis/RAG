@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn Java Thường Gặp Bạn Nên Tham Khảo",
+  "question": "Có mấy loại access modifier? Phân biệt sự khác nhau giữa chúng?",
+  "answer": "Có 4 loại access modifier là: private, default, protected, public. Trong đó:\nPublic: Có thể truy cập ở bất cứ đâu.\nPrivate: Chỉ có thể truy cập trong cùng class.\nDefault: Có thể truy cập trong cùng class và cùng package.\nProtected: Có thể truy cập trong cùng class, package và ngoài package bởi lớp con.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java/",
+  "source": "Glints Blog"
+}

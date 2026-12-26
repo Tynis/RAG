@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "6. Bạn hiểu gì về Break, Pass và Continue trong Python?",
+  "answer": "Break: Câu lệnh break được sử dụng để thoát khỏi vòng lặp sớm. Khi gặp phải, nó kết thúc vòng lặp hiện tại và chuyển điều khiển sang câu lệnh tiếp theo bên ngoài vòng lặp.\nContinue: Câu lệnh Continue là một câu lệnh giữ chỗ không làm gì cả. Nó được sử dụng khi một câu lệnh được yêu cầu về mặt cú pháp, nhưng bạn không muốn thực hiện bất kỳ hành động nào.\nPass: Câu lệnh Pass được sử dụng để bỏ qua mã còn lại trong một vòng lặp và chuyển sang lần lặp tiếp theo.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

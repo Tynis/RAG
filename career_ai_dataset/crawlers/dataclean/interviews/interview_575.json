@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "3. Xác định các loại danh sách trong HTML.",
+  "answer": "HTML hỗ trợ ba loại danh sách: danh sách có thứ tự, danh sách không có thứ tự và danh sách định nghĩa. Cụ thể:\nDanh sách có thứ tự được tạo bằng thẻ <ol> và hiển thị danh sách được đánh số.\nDanh sách không có thứ tự được tạo bằng thẻ <ul> và hiển thị danh sách có dấu đầu dòng.\nDanh sách định nghĩa được tạo bằng cách sử dụng thẻ <dl> và bao gồm một loạt các thuật ngữ và định nghĩa tương ứng của chúng, được đánh dấu bằng các thẻ <dt> và <dd> tương ứng.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

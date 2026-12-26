@@ -1,0 +1,6 @@
+{
+  "title": "Top 5 plugin hữu ích dành cho Android Studio",
+  "content": "1. Butterknife Zelenzy\nChỉ với một cú click và bạn đã có thể generate ra tất cả các view element trong resource được gán vào biến và sẵn sàng có thể sử dụng ngay lập tức mà không phải tự tay khai báo mất thì giờ.\n2. ADBWIFI\nĐây là một plugin cho phép bạn debug app của bạn trên device thông qua wi-fi mà không cần phải kết nối dây dợn rườm rà.\n\n3. ADB Idea\nLà một plugin giúp bạn tăng tốc các tác vụ thường xuyên phải sử  dụng với end-device\nCác command được cung cấp bao gồm:\nUninstall App\nKill App\nStart App\nRestart App\nClear App Data\nClear App Data and Restart\n\nCác command có thể dễ dàng được truy cập bằng cách nhấn tổ hợp phím:\nMac OSX: Ctrl+Shift+A\nWindows/Linux: Ctrl+Alt+Shift+A\n4. Key Promoter\nMột \"thầy giáo khó tính\" luôn chờ trực bạn click vào toolbar hay một button nào đó để nhắc nhở bạn có thể thực hiện thao tác tương đương với các phím tắt trên bàn phím.\nRất phù hợp dành cho các bạn muốn tăng tốc lập trình.\n\n5. Code Glance\nMột panel show minimap code tương tự như trên Sublime giúp bạn tìm tìm kiếm code dễ dàng hơn.",
+  "url": "https://viblo.asia/p/top-5-plugin-huu-ich-danh-cho-android-studio-Qbq5QANG5D8",
+  "source": "Viblo"
+}

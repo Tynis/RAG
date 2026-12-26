@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "4. Lists và Tuples là gì? Phân biệt chúng",
+  "answer": "Lists và Tuples đều là các kiểu dữ liệu chuỗi có thể lưu trữ một tập hợp các đối tượng trong Python. Các đối tượng được lưu trữ trong cả hai chuỗi có thể có các kiểu dữ liệu khác nhau. Lists được biểu diễn bằng dấu ngoặc vuông [‘sara’, 6, 0,19], trong khi Tuples được biểu thị bằng dấu ngoặc tròn (‘ansh’, 5, 0,97).\nNhưng sự khác biệt thực sự giữa chúng là gì? Sự khác biệt chính giữa hai loại này là trong khi Lists có thể thay đổi, thì mặt khác, Tuples là các đối tượng không thay đổi. Điều này có nghĩa là Lists có thể được sửa đổi, nối thêm hoặc cắt khi đang di chuyển nhưng Tuples không đổi và không thể sửa đổi theo bất kỳ cách nào. Bạn có thể chạy ví dụ sau trên Python IDLE để xác nhận sự khác biệt:",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

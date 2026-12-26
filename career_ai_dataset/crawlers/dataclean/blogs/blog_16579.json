@@ -1,0 +1,6 @@
+{
+  "title": "MailEclipse: package quản lý Laravel mailables",
+  "content": "MailEclipse là một package khá hay giúp bạn tạo và quản lý mailables cho ứng dụng Laravel của bạn một cách dễ dàng và trực quan thông qua web UI. Chỉ cần thao tác trên website, bạn có thể quản lý mailables mà không cần sử dụng đến command line, tạo mail template sử dụng WYSIWYG editor và nhiều tính năng khác.\nTính năng\nTạo mailables không cần sử command line\nXem thử/chỉnh sửa tất cả mailables của bạn ở cùng một nơi.\nHổ trợ templates (trên 20 mail temaplate có sẵn)\nWYSIWYG Email HTML/Markdown editor.\nSử dụng đơn giản, thích hợp với cả những người mới bắt đầu sử dụng Laravel\nvà nhiều hơn nữa :#)\nCài đặt\nThông qua Composer:\n$ composer require qoraiche/laravel-mail-editor\nSau đó publish file cấu hình và assets:\nphp artisan vendor:publish --provider=\"qoraiche\\mailEclipse\\mailEclipseServiceProvider\"\nSử dụng\nBạn có thể xem video hướng dẫn dưới đây để dễ dàng sử dụng hơn:\nSau khi cài đặt xong, truy cập vào đường dẫn\ndomain/maileclipse\nđể bắt đầu sử dụng thôi, bạn có thể tùy chỉnh lại đường dẫn này trong file config bất cứ lúc nào.\nMột số hình ảnh\nDanh sách mailables\nTạo mới mailables\nDanh sách mail template\nChỉnh sửa mail template\nRelated:",
+  "url": "https://viblo.asia/p/maileclipse-package-quan-ly-laravel-mailables-E375zXxJZGW",
+  "source": "Viblo"
+}

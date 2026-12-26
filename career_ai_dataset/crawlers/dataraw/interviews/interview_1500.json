@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn C# Được Hỏi Nhiều Nhất",
+  "question": "Sự khác biệt giữa mã quản lý và không được quản lý?",
+  "answer": "Mã quản lý là một dạng framework bên trong bộ Garbage Collection, dùng để xóa bộ nhớ không dùng. Đây là những mã chạy nền ứng dụng ở trên .NET.\nTrong khi đó, mã không được quản lý là mã được thực thi không theo thời gian thực của ứng dụng và chạy bên ngoài khung .NET.",
+  "url": "https://glints.com/vn/blog/bo-cau-hoi-phong-van-c/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/so-sanh-microtask-va-macrotask-trong-javascript-qua-vi-du-thuc-te-de-hieu-Yym40GxKV91",
+  "title": "So sánh Microtask và Macrotask trong JavaScript qua ví dụ thực tế dễ hiểu",
+  "content": "So sánh Microtask và Macrotask trong JavaScript qua ví dụ thực tế dễ hiểu\nXin chào mọi người, mình là [Tên bạn] đây!\nGần đây khi ôn phỏng vấn, mình thấy có rất nhiều câu hỏi xoay quanh\nEvent Loop\n,\nMicrotask\n,\nMacrotask\ntrong JavaScript. Bài viết này sẽ giúp bạn phân biệt rõ ràng 2 loại task này qua ví dụ minh họa dễ hiểu.\n1. Event Loop là gì?\nEvent Loop là cơ chế giúp JavaScript xử lý bất đồng bộ (async). Dù chỉ chạy trên 1 luồng (single-threaded), nhưng nhờ Event Loop, JavaScript vẫn có thể “làm nhiều việc một lúc”.\n2. Microtask vs Macrotask\nTiêu chí\nMicrotask\nMacrotask\nVí dụ\nPromise.then\n,\nqueueMicrotask()\nsetTimeout\n,\nsetInterval\nƯu tiên\nCao hơn\nThấp hơn\nThực thi khi nào\nSau khi call stack rỗng\nSau khi\ntoàn bộ\nmicrotask xong\n3. Ví dụ minh họa\nconsole\n.\nlog\n(\n'Start'\n)\n;\nsetTimeout\n(\n(\n)\n=>\n{\nconsole\n.\nlog\n(\n'Macrotask - setTimeout'\n)\n;\n}\n,\n0\n)\n;\nPromise\n.\nresolve\n(\n)\n.\nthen\n(\n(\n)\n=>\n{\nconsole\n.\nlog\n(\n'Microtask - Promise'\n)\n;\n}\n)\n;\nconsole\n.\nlog\n(\n'End'\n)\n;",
+  "source": "Viblo"
+}

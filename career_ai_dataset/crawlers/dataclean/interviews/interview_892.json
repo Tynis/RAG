@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "8. Các khía cạnh thiết yếu (essential aspects) của .NET là gì?",
+  "answer": ".NET là một cơ sở hạ tầng bao gồm nhiều tính năng như miền ứng dụng, hệ thống loại tiêu chuẩn và hồ sơ. Nhà tuyển dụng có thể yêu cầu xác định hiểu biết của bạn về các khía cạnh thiết yếu của .NET. Thông thường, các chuyên gia .NET có thể xem xét “thư viện lớp” và “Thời gian chạy ngôn ngữ chung” như những thành phần quan trọng nhất. Bạn có thể trả lời bằng cách liệt kê các tính năng chính và giải thích lý do tại sao bạn cho rằng chúng cần thiết.\nVí dụ: “Thời gian chạy ngôn ngữ chung (CLR) và thư viện Lớp là những khía cạnh thiết yếu nhất của .NET Framework. CLR cung cấp các công cụ và tài nguyên xây dựng giúp các nhà phát triển thiết lập nền tảng cho việc xây dựng ứng dụng. Thư viện lớp là một công cụ hỗ trợ việc chạy các chương trình. Thư viện chứa các lớp thiết yếu cung cấp chức năng chung mà nhiều ứng dụng có thể chia sẻ.”",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

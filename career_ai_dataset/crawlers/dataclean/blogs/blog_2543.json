@@ -1,0 +1,6 @@
+{
+  "title": "Quản lý laravel queue work với PM2",
+  "content": "Thông thường với ứng dụng Laravel, chúng ta thường chạy và giám sát queue bằng cách sử dụng supervisor. Tuy nhiên supervisor chỉ có trên linux, trong trường hợp máy chủ là windows hoặc đơn giản là muốn tìm một giải pháp khác thay thế ta có thể sử dụng PM2.\nĐể sử dụng PM2 thì trước tiên trên máy cần có nodejs và npm.\nCài đặt PM2\nPM2 được cài đặt qua npm\nnpm install pm2 -g\nCấu hình PM2 file cho Laravel queue\nTạo file laravel-queue-pm2.yml (tên file tùy ý) trong thư mực root của project.\napps:\n  - name: laravel-queue-pm2\n    script: artisan\n    exec_mode: fork\n    interpreter: php\n    instances: 1\n    args:\n      - queue:work\n      - --tries=5\n      - --sleep=1\nChạy laravel queue với PM2\nMở terminal ở thư mục root của dự án và chạy lệnh:\npm2 start laravel-queue-pm2.yml\nVậy là xong, laravel worker đã được chạy ở background.\nMột số command PM2 thường dùng\nKiểm tra danh sách các process đang chạy:\npm2 list\nKiểm tra log:\npm2 logs laravel-queue-pm2\nTự động chạy PM2 khi hệ thống khởi động\nChúng ta sẽ sử dụng lệnh như sau:\npm2 startup\npm2 save\nCảm ơn các bạn đã đọc bài. Hy vọng bài viết đem lại một lựa chọn mới trong việc quản lý queue cho các ứng dụng laravel.",
+  "url": "https://viblo.asia/p/quan-ly-laravel-queue-work-voi-pm2-E1XVObGDLMz",
+  "source": "Viblo"
+}

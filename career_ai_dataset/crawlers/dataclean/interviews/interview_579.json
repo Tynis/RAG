@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "7. Các loại Selectors khác nhau trong CSS là gì?",
+  "answer": "Selectors hay bộ chọn CSS xác định những thành phần nào trên trang web sẽ được áp dụng các quy tắc CSS. Một số bộ chọn CSS phổ biến bao gồm:\nBộ chọn lớp (ví dụ: .class-name) nhắm mục tiêu các phần tử có thuộc tính lớp cụ thể.\nBộ chọn ID (ví dụ: #id-name) nhắm mục tiêu một phần tử duy nhất có thuộc tính ID cụ thể.\nBộ chọn phần tử (ví dụ: p) nhắm mục tiêu tất cả các phần tử của một loại cụ thể, chẳng hạn như đoạn văn.\nBộ chọn thuộc tính (ví dụ: [thuộc tính=giá trị]) nhắm mục tiêu các phần tử dựa trên các giá trị thuộc tính cụ thể.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

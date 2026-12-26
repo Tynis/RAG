@@ -1,0 +1,6 @@
+{
+  "title": "Áp dụng DarkTheme vào ứng dụng Android",
+  "content": "Làm thế nào để thay đổi darktheme mà không cần khởi tạo lại app?\nĐầu tiên bạn phải thêm\nconfigChanges mode\nvào activity trong file Manifest\nDòng code này sẽ ngăn việc khởi tạo lại ứng dụng khi áp dụng darktheme theo cách thủ công hoặc từ thanh thông báo, vì vậy nếu bạn đã sử dụng color-night.xml, nó sẽ bị bỏ qua vì ứng dụng của bạn không được tạo lại.\nVậy nếu chỉnh màu bằng tay thì sao?\nỞ đây mình sẽ tạo thêm các màu với tên \"Night\" ở cuối để phân biệt ở file\ncolors.xml\nSau đó, vào Activity và override lại hàm onConfigurationChanged và áp dụng màu dựa trên\nnightModeFlags\nonConfigurationChanged sẽ được gọi khi trạng thái DayNight thay đổi. VD: Khi bạn bật/ tắt chế độ darkmode trên notification bar hay thực thi bằng code\nVậy khi fragments nằm trong Activity thì làm sao để bắt sự kiện thay đổi?\nDễ thôi, mình chỉ cần tạo một interface và các fragment sẽ kế thừa nếu muốn áp dụng darkmode\nVà fragment kế thừa interface đó\nVà bạn phải notify Fragments sự kiện đó ở Activity, mỗi khi configuration thay đổi, fragment cũng sẽ nhận được trạng thái\nDayNight\nSử dụng bằng cách sau:\nVà thành quả cuối cùng",
+  "url": "https://viblo.asia/p/ap-dung-darktheme-vao-ung-dung-android-OeVKBnb0KkW",
+  "source": "Viblo"
+}

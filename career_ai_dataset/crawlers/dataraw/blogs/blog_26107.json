@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/how-to-set-up-java-home-in-window-os-XL6lAvNp5ek",
+  "title": "How to set up JAVA_HOME in window OS",
+  "content": "Làm thế nào để cài JAVA_HOME trên window và xem intellij của mình đã trỏ đúng phiên bản java chưa?\nStep 1 : Tải phiên bản java cần dùng ở\nđây\nchạy và cài đặt bình thường.\nCài đặt thành công thì nó sẽ có 2 thư mục này  :\nStep 2 :  Cài đặt biến môi trường JAVA_HOME\nIcon window -> gõ : View advanced system settings -> enter\nChọn Enviroment Variables...\nTiếp tục chọn : New ...\nNext step :\nVariable name : JAVA_HOME\nVariable value : chính là đường dẫn thư mục jdk của bạn ở trên khi cài xong java\nTiếp tục : Double clicks vào biến path\nTiếp nhé : Chọn new\nĐiền %JAVA_HOME%\\bin vào chỗ đang nháy nháy nhé\nOkiii done! Tiếp theo check xem biến đã được tạo chưa\ncmd\ngõ : echo %JAVA_HOME%\nKết quả hiện ra đường dẫn mình đã cài đặt ở trên là thành công nhé :\nMở inteliji chọn :\nNếu chưa đúng với phiên bản java trong máy, bạn chọn new ...\nChọn đúng verison java của mình , các bạn không nên nhầm giữa việc trỏ ver java cho debug và run project nhé!\nThế là done! Chúc các bạn thành công nhé! ^^",
+  "source": "Viblo"
+}

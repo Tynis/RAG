@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/homelab-3-dashboard-cho-homelab-18J2eBbM4YK",
+  "title": "[Homelab] #3 Dashboard cho Homelab - Viblo",
+  "content": "Mình sẽ hướng dẫn cách setup Gethomepage.dev, một công cụ đã inspire mình rất lớn trong quá trình làm series này. Do chưa có ai hướng dẫn về việc setup này, nên mình cũng sẽ ghi lại toàn bộ quá trình mình làm coi như hướng dẫn người đi sau cũng như take note lại cho bản thân.\n1. Gethomepage.dev là gì?\nGethomepage.dev\nlà một dashboard ứng dụng hiện đại, hoàn toàn tĩnh, nhanh chóng, bảo mật, được proxy đầy đủ, và có thể tùy chỉnh cao với tích hợp cho hơn 100 dịch vụ và dịch sang nhiều ngôn ngữ. Dễ dàng cấu hình qua file YAML hoặc thông qua việc phát hiện nhãn Docker.\nNói tóm gọn lại, nó là cái mà site\nqvtek\nđã dùng, đã inspire cho mình rất lớn trong quá trình làm và tạo nên series này.\n2. Bắt đầu cài đặt\nVào mục \"Create CT\":\nThiết lập các thông số như trong hình:\nChọn LXC Container ở đây mình dùng Debian 13:\nChỉnh Disksize ở đây mình để mặc định:\nChỉnh Corememory:\nCấu hình này giữ nguyên, có thể thay đổi static network nếu thích:\nChỗ này giữ nguyên hết:\nTới đây thì ấn Finish thôi:\n3. Thành quả",
+  "source": "Viblo"
+}

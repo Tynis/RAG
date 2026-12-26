@@ -1,0 +1,6 @@
+{
+  "title": "Oracle RAC (Real Application Clusters) — Deep Dive - Viblo",
+  "content": "Mục tiêu tài liệu\n: Giải thích toàn diện kiến trúc Oracle RAC từ nền tảng đến ứng dụng thực tế, bao gồm cơ chế nội bộ, điểm mạnh/yếu, và so sánh với các giải pháp hiện đại.\nMục lục\nRAC là gì và tại sao cần nó?\nKiến trúc tổng quan\nCác thành phần cốt lõi — giải thích chi tiết\n3.1 Oracle Instance\n3.2 Cache Fusion & GCS\n3.3 GES — Global Enqueue Service\n3.4 Private Interconnect\n3.5 Shared Storage & ASM\n3.6 Voting Disk & OCR\n3.7 SCAN & VIP\nLuồng Cache Fusion chi tiết\nĐiểm mạnh của RAC\nĐiểm yếu và rủi ro của RAC\nVí dụ triển khai thực tế tại Big Tech\nSo sánh RAC với các giải pháp hiện đại\nKhi nào nên và không nên dùng RAC?",
+  "url": "https://viblo.asia/p/oracle-rac-real-application-clusters-deep-dive-bA468B2BLKv",
+  "source": "Viblo"
+}

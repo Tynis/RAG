@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "12. Các loại bộ nhớ (memories) được hỗ trợ trong .NET framework là gì?",
+  "answer": ".NET framework hỗ trợ nhiều loại bộ nhớ khác nhau, bao gồm bộ nhớ ngăn xếp, bộ nhớ heap và heap được quản lý. Bộ nhớ ngăn xếp được sử dụng để lưu trữ các biến cục bộ và thông tin lệnh gọi hàm, trong khi bộ nhớ heap được sử dụng để cấp phát bộ nhớ động. Heap được quản lý là nơi các đối tượng được cấp phát và quản lý bởi garbage collection.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

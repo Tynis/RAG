@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/sap-c02-trusted-advisor-gwd43DewJX9",
+  "title": "[SAP C02] Trusted Advisor",
+  "content": "Trusted Advisor là một dịch vụ online giúp giảm chi phí, cải thiện performance, nâng cao tính bảo mật bằng cách tối ưu môi trường trên aws. Dịch vụ này cung cấp những hướng dẫn một cách real time để giúp bạn provision những dịch vụ theo một cách tốt nhất. Trusted Advisor quét hạ tầng aws của bạn và so sánh nó với aws best practices trên 5 tiêu chí:\nCost Optimizing\nPerformance\nSecurity\nFault Tolerance\nService Limit\nTrusted Advisor có 2 phiên bản: Core Check và Recommendations(free):\n7 Core Checks: S3 bucket permissions, Security Groups, IAM use, MFA on root account, EBS public snapshots, RDS public snapshots.",
+  "source": "Viblo"
+}

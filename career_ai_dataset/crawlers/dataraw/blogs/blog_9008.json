@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/referenceerror-vs-undefined-errors-trong-js-bXP4WMxdL7G",
+  "title": "ReferenceError vs undefined errors trong JS",
+  "content": "Disclaim: Fresher forever\nOk, let go...\nMột cách vắn tắt,\nundefined\nerrors không thực sự là error, mà là một kiểu dữ liệu trong JS, là khi một biến được khai báo nhưng chưa được gán dữ liệu thì sẽ có kiểu là\nundefined\nVí dụ như\nlet a;\nconsole.log(a);  // undefined\nMột số case khác bạn có thể gặp giá trị này là với một hàm không định nghĩa rõ giá trị trả về (trong python sẽ là\nNone\nhehe), hoặc khi bạn muốn lấy giá trị một thuộc tính của đối tượng mà thuộc tính này chưa tồn tại (\nobj.some_prop\n)\nCòn về\nReferenceError\n,  thì là khi bạn truy cập một biến chưa được khai báo (let, const, var, tự search thêm nha) hoặc không tồn tại trong scope hiện tại (lại tự search ha), mấy case hay gặp là\nBiến chưa được khai báo\nconsole.log(x);  // ReferenceError: x is not defined\nVariable Hoist (đẩy lên vị trí cao hơn, hiểu ha, search thêm nha)\nconsole.log(y);  // ReferenceError: y is not defined\nlet y = 5;\nBlock scope với\nlet\nvà\nconst\nif (true) {\n    let z = 10;\n}\nconsole.log(z);  // ReferenceError: z is not defined\nStrict mode (không cho phép ngầm định nghĩa biến global)\n'use strict';\na = 5;  // ReferenceError: a is not defined\nHết rồi ...",
+  "source": "Viblo"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/deploy-website-vuejs-len-aws-s3-vlZL9aKbLQK",
+  "title": "Deploy website vuejs lên aws s3",
+  "content": "Hôm này mình hướng dẫn public website front vuejs lên aws s3.\nThực hiện build source vuejs của bạn, run command sau:\nnpm run build\nSau khi build xong source sẽ được build ra thư mục dist như sau:\nĐăng nhập vào AWS và truy cập vào s3\nTạo 1 bucket cho web của bạn setting như sau:\nBỏ checked block all public access\nsau khi tạo xong chúng ta vào bucket vừa tạo\nTại mục properties > statis web hosting > chúng ta chọn edit và chọn enable, điền vào trang index và error của bạn, thường là index.html là trang index\nSau đó chuyển sang tab permissions\nTại mục bucket policy cấu hình json như sau:\n{\n    \"Version\": \"2012-10-17\",\n    \"Statement\": [\n        {\n            \"Effect\": \"Allow\",\n            \"Principal\": \"*\",\n            \"Action\": \"s3:GetObject\",\n            \"Resource\": \"arn:aws:s3:::bucket-cua-ban/*\"\n        }\n    ]\n}\nNhư vậy bạn đã public website lên aws s3, bạn có thể truy cập web của bạn tại link trong tab properties:\nHôm sau mình sẽ hướng dẫn các bạn đẩy website đã deploy lên aws s3 lên cloudFront và gắn vào domain mà các bạn đã có!",
+  "source": "Viblo"
+}

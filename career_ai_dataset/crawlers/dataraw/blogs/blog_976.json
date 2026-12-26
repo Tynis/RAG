@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/golang-and-module-XL6lAN145ek",
+  "title": "Golang and module",
+  "content": "Ờ bài viết này chúng ta sẽ tìm hiểu về go module.\nGOPATH\nTrước version 1.11, để có thể code với go, source code của bạn cần đặt đúng folder,\ncụ thể trong thư mục\n$GOPATH/src\n.\nTuy nhiên cộng đồng cũng có những tool giúp ta quản lý dependency như cách node (npm) làm.\nGodep là 1 ví dụ như thế.\nBạn có thể tìm hiểu thêm về\ngodep ở đây\nGo Module\nBắt đầu từ version 1.11,  Go team đã hỗ trợ việc quản lý dependency đơn giản hơn bằng module.\nCác bước thực hiện:\nTạo folder project\n$ mkdir -r /tmp/hello-http\n$ cd /tmp/hello-world\nKhởi tạo module\n$ go mod init hellohttp\n// Bạn có thể đặt tên cho module theo ý\nTạo file\nhello.go\nnhư sau:\npackage main\n\nimport (\n   \"net/http\"\n   \n)\n\nfunc main() {\n   http.HandleFunc(\"/\", index)\n   http.ListenAndServe(\":3000\", nil)\n}\n\nfunc index(w http.ResponseWriter, r *http.Request) {\n   w.Write([]byte(\"hello world\"))\n}\nBuild và chạy app\n$ go build\n$ ./hello",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn API Testing Phổ Biến Nhất",
+  "question": "20. Có thể hack API trong khi test hay không?",
+  "answer": "Trong quá trình API Testing, điều cần thiết là phải tuân theo các phương pháp thử nghiệm đạo đức và có trách nhiệm. Cố gắng hack hoặc khai thác API mà không có sự cho phép thích hợp là bất hợp pháp và phi đạo đức. API Testing tập trung vào việc đảm bảo chức năng, bảo mật và độ tin cậy của API, không ảnh hưởng đến tính toàn vẹn của chúng hoặc vi phạm bất kỳ luật hay quy định nào.\nĐọc thêm: Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết\nKết luận",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-api-testing/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "11. Khi nào thì DOW reflow xảy ra?",
+  "answer": "DOW (Mô hình đối tượng tài liệu) reflow, còn được gọi là bố cục hoặc chỉnh lại dòng, xảy ra khi các thay đổi đối với DOM (thêm, xóa hoặc sửa đổi các thành phần) hoặc thuộc tính CSS ảnh hưởng đến bố cục của trang web. Nó xảy ra khi trình duyệt tính toán lại vị trí và kích thước của các phần tử dựa trên thông tin được cập nhật. DOW reflow có thể được kích hoạt bằng các hành động như thay đổi kích thước cửa sổ trình duyệt, thay đổi kích thước phông chữ hoặc sửa đổi kiểu bằng JavaScript.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

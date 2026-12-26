@@ -1,0 +1,6 @@
+{
+  "title": "Tại sao lại cần import React from 'react' trong functional component",
+  "content": "Mình có 1 component như thế này\nimport React from \"react\";\nconst App = () => (\n  <div>Hello World!!!</div>\n);\nexport default App;\nBạn có bao giờ tự hỏi là ở dưới không bao giờ dùng đến\nReact\nmà lại phải import ở trên không ? Xóa đoạn import đấy đi thì lại bị báo lỗi\nSau một lúc tìm hiểu thì mình cũng đã biết tại sao. Vấn đề là do\nJSX\ncái đoạn \"trông như HTML\" ở trong component đấy là\nJSX\n. Sau khi đoạn \"trông như HTML\" đấy được babel biên dịch lại thì nó sẽ trông như thế này\nvar App = function App() {\n  return React.createElement(\n    \"div\",\n    null,\n    \"Hello World!!!\"\n  );\n};\nGiờ thì bạn đã thấy là\nReact\nđược dùng ở\nReact.createElement\nrồi đúng không. Đó là lý do tại sao mà có vẻ như là code của bạn không bao giờ dùng đến biến\nReact\nnhưng vẫn phải import React ở trong functional component.\nNguồn:",
+  "url": "https://viblo.asia/p/tai-sao-lai-can-import-react-from-react-trong-functional-component-Eb85omO4Z2G",
+  "source": "Viblo"
+}

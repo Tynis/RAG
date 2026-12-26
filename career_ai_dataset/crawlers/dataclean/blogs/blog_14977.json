@@ -1,0 +1,6 @@
+{
+  "title": "[SAP C02]AWS Control Tower",
+  "content": "Sử dụng Control Tower là cách đơn giản để setup và quản lý một môi trường aws multi-account an toàn và tuân thủ các quy tắc dựa trên các best practices.\nBenefits\nTự động hoá quá trình cài đặt môi trường của bạn chỉ bằng 1 vài click\nSử dụng Guardrails tự động hoá việc để quản lý  liên tục các policy\nPhát hiện các xung đột trong policy và sửa các xung đột này\nĐiều khiển các compliance trên một dashboard tương tác\nControl Tower chạy trên AWS Organizations:\nNó tự động setup organization và cài đặt các SCP\nTự động tạo các account\nCho phép bạn tạo các pre-approved baseline và configuration options cho các tài khoản của bạn\nSử dụng Service Catalog để tạo các tài khoản mới\nGuardrail level\nMandatory\nĐược tự động bật và enforce bởi Aws Control tower\nRecommended\nDựa vào Best Practice (optional)\nElective\nĐược sử dụng bởi các công ty lớn",
+  "url": "https://viblo.asia/p/sap-c02aws-control-tower-5OXLAm7BLGr",
+  "source": "Viblo"
+}

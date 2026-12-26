@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/cach-tang-swap-cho-ubuntu-0gdJzQdA4z5",
+  "title": "Cách tăng swap cho ubuntu",
+  "content": "Kiểm tra swap space có enable hay không\nsudo swapon --show\nor\nfree -h\nStep 1:\nsudo dd if=/dev/zero of=/swap_file bs=1GB count=1\ntrong đó: bs = blocksize, count = số lượng block\nStep 2:\nSet quyền truy cập 600 cho user để user không đọc được các thông tin quan trọng từ swap file\nsudo chmod 600 /swap_file\nStep 3:\nĐể bật vùng swap cho swap_file:\nsudo mkswap /swap_file\nStep 4:\nBật swap_file\nsudo swapon /swap_file",
+  "source": "Viblo"
+}

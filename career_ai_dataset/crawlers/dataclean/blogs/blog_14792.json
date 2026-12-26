@@ -1,0 +1,6 @@
+{
+  "title": "Tạo modal chỉ với css",
+  "content": "Giới thiệu\nVới dân frontend thì ai cũng biết đến modal của bootstrap rồi, chắc ai cũng tự hỏi boostrap đã làm như nào. Trong bài này mình sẽ giới thiệu cách làm modal, nhưng không phải của bootstrap, mà = css =))\nLý thuyết\nModal sẽ gồm 2 thứ, 1 cái nút để ấn thì show modal, 2 là modal :v\nNếu dùng js thì chỉ cần bắt event click vào nút rồi thêm xóa class vào modal rồi css để nó ẩn hiện là xong, nhưng chỉ với html css thì sao?\nThật may là html có bộ đôi label - input\n<label for=\"control-modal\">Click to show modal</label>\n<input id=\"control-modal\" type=\"checkbox\" />\nKhi dùng 1 thẻ label với att for = id của 1 input checkbox như trên, click vào label cũng đồng nghĩa với việc tick vào checkbox.\nTa sẽ tận dụng việc này để css cho modal\n<body>\n    <input />\n    <label>Button</label>\n    <div class=\"modal\">\n        ...\n    </div>\nClick label -> input:checked ~ .modal {}\nLàm nào\nMình vừa làm sơ sơ theo lý thuyết đã đưa ra, cũng khá ok và đơn giản nhỉ?!\nChúc vui vẻ",
+  "url": "https://viblo.asia/p/tao-modal-chi-voi-css-ByEZkJ9qKQ0",
+  "source": "Viblo"
+}

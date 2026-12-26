@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Một số lợi thế của Angular so với các framework khác là gì?",
+  "answer": "Để trả lời câu hỏi phỏng vấn Angular này, bạn phải đảm bảo các ý sau. Một số lợi thế của Angular so với các framework khác là:\nTính năng vượt trội: Một số tính năng tích hợp sẵn như định tuyến, quản lý trạng thái, thư viện rxjs và dịch vụ HTTP có sẵn ngay từ đầu.\nGiao diện người dùng khai báo: Angular sử dụng HTML để hiển thị giao diện người dùng của ứng dụng vì đây là ngôn ngữ khai báo và điều này dễ sử dụng hơn nhiều so với JavaScript.\nHỗ trợ dài hạn từ Google: Google có kế hoạch gắn bó với Angular và tiếp tục mở rộng quy mô hệ sinh thái của mình vì nó cung cấp hỗ trợ dài hạn cho framework.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

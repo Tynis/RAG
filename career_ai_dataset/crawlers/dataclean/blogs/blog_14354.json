@@ -1,0 +1,6 @@
+{
+  "title": "Cách Tạo và Chạy Containers Đơn Giản",
+  "content": "Docker: Cách Tạo và Chạy Containers Đơn Giản\nDocker đã trở thành một công cụ không thể thiếu cho các nhà phát triển và các nhóm DevOps. Trong bài viết này, chúng ta sẽ tìm hiểu cách tạo và chạy containers một cách đơn giản nhất.\n1. Docker là gì?\nDocker là một nền tảng phần mềm cho phép bạn tự động hóa việc triển khai ứng dụng trong các containers. Containers giúp ứng dụng của bạn chạy nhất quán trong mọi môi trường, từ máy tính cá nhân đến máy chủ.\n2. Cài đặt Docker\nTrước khi bắt đầu, bạn cần cài đặt Docker trên hệ điều hành của mình. Bạn có thể tải Docker từ trang web chính thức của\nDocker\n.\n3. Tạo Dockerfile\nDockerfile là một tệp văn bản chứa các lệnh cần thiết để xây dựng một Docker image.\n# Sử dụng hình ảnh Node.js chính thức\nFROM\nnode:14\n# Tạo thư mục làm việc cho ứng dụng\nWORKDIR\n/app\n# Sao chép package.json và cài đặt các gói\nCOPY\npackage.json ./\nRUN\nnpm install\n# Sao chép mã nguồn\nCOPY\n. .\n# Expose port\nEXPOSE\n3000\n# Chạy ứng dụng\nCMD\n[\n\"node\"\n,\n\"index.js\"\n]",
+  "url": "https://viblo.asia/p/cach-tao-va-chay-containers-don-gian-n1j4lOdlVwl",
+  "source": "Viblo"
+}

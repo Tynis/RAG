@@ -1,0 +1,7 @@
+{
+  "category": "Kinh Nghiệm Trả Lời Câu Hỏi Phỏng Vấn Java Spring Ghi Điểm",
+  "question": "Spring framework có thể được sử dụng theo những cách nào?",
+  "answer": "Spring framework có thể được sử dụng theo các cách dưới đây:\nSử dụng từ xa\nSử dụng như một framework website của bên thứ ba (spring framework ở trung gian)\nSử dụng như một ứng dụng web spring chính thức\nSử dụng như một ean Java Enterprise có khả năng bao bọc POJO đang có (Plain Old Java Object)",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java-spring/",
+  "source": "Glints Blog"
+}

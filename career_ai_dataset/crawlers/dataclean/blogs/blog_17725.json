@@ -1,0 +1,6 @@
+{
+  "title": "Robot Framework Cơ Bản - Phần 1 - HelloWorld",
+  "content": "Pre-condition:\nInstalled Python\nInstalled Robot Framework\nInstalled Notepad++ (Các bạn dùng editor nào cũng ok nhé! Ở đây mình quen sử dụng notepad++ nên mình sài thôi)\nLesson 1: In ra màn hình console dòng chữ HelloWorld\nViết đoạn code sau vào Notepad++\n*** Test Cases ***\nTC001-Greeting\n    Log To Console                      Hello World !!!\nSave\nvới tên file là\nTC001-Greeting.robot\n. Hiện tại mình sẽ lưu vào thư mục tên là RF trên Desktop\nRuncode:\nStep 1: mở command prompt\nStep 2: gõ lệnh để cd đến thư mục RF (C:\\Users\\Dell>\ncd Desktop\\RF\n)\nStep 3: gõ lệnh để thực thi file robot như sau  C:\\Users\\Dell\\Desktop\\RF>\nrobot TC001-Greeting.robot\nSau khi chạy command line, output:\nNếu màn hình console hiển thị Hello World !!! thì bạn đã thành công, các bạn kiểm tra log file html sẽ được kết quả như sau:\nPhần tiếp theo mình sẽ giới thiệu về\nsử dụng biến local\ntrong Robot Framework! Thân\nRobot Framework Cơ Bản - Phần 1 - HelloWorld\nRobot Framework Cơ Bản - Phần 2.1 - Sử dụng biến local",
+  "url": "https://viblo.asia/p/robot-framework-co-ban-phan-1-helloworld-ORNZqjxql0n",
+  "source": "Viblo"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Placeholder và Data-placeholder ?",
+  "content": "Placehodel: Trình dữ chỗ ( theo từ điển).\nThuộc placeholde tính chỉ định một gợi ý ngắn mô tả giá trị dự kiến của trường đầu vào (ví dụ: giá trị mẫu hoặc mô tả ngắn về định dạng dự kiến).\nGợi ý ngắn được hiển thị trong trường nhập liệu trước khi người dùng nhập giá trị.\n1. Các sử dụng placeholder\nBước 1: Thêm thuộc tính placeholder trên thẻ input\nCú pháp:\n<input placeholder=\"value\">\nGiá trị thuộc tính:\nValue\nMô tả\nText\nChỉ định một gợi ý ngắn mô tả giá trị dự kiến của trường đầu vào\nBước 2: Thêm trên CSS\n::placeholder {\n  css declarations;\n}\n2 . Sự khác nhau giữa placeholder và data-placeholder\nThuộc tính placeholder là một thuộc tính HTML5 tiêu chuẩn\ndata-placeholder chỉ là\ndata-\nthuộc tính HTML5 được sử dụng bởi một số plugin javascript. Data là dữ liệu chung được đính kèm với phần tử.\nHãy thử ví dụ dưới đây để rõ sự khác biệt:\n=> Bộ\n::placeholder\nchọn chọn các thành phần biểu mẫu có văn bản giữ chỗ và cho phép bạn tạo kiểu cho văn bản giữ chỗ.\nVăn bản trình giữ chỗ được đặt với thuộc tính trình giữ chỗ, chỉ định một gợi ý mô tả giá trị dự kiến của trường nhập.\n=> data-placeholder là dữ liệu Data là dữ liệu chung được đính kèm với phần tử. Không thể CSS cho nó.",
+  "url": "https://viblo.asia/p/placeholder-va-data-placeholder-x7Z4DDgy4nX",
+  "source": "Viblo"
+}

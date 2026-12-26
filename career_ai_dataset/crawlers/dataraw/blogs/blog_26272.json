@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/127001-khac-gi-0000-khi-chay-uvicorn-trong-container-aNj4vQMOV6r",
+  "title": "127.0.0.1 khác gì 0.0.0.0 khi chạy uvicorn trong container",
+  "content": "Khi chạy một ứng dụng web trên một container Docker sử dụng uvicorn, bạn có thể sử dụng địa chỉ IP \"127.0.0.1\" hoặc \"0.0.0.0\" để chỉ định địa chỉ để kết nối đến ứng dụng.\nTuy nhiên, có sự khác biệt giữa hai địa chỉ này trong ngữ cảnh của một container Docker.\nKhi sử dụng địa chỉ IP \"127.0.0.1\", ứng dụng web chỉ có thể được truy cập thông qua localhost (hay 127.0.0.1) của container. Điều này có nghĩa là ứng dụng web sẽ không được phép truy cập từ bên ngoài container.\nTrong khi đó, khi sử dụng địa chỉ IP \"0.0.0.0\", ứng dụng web có thể được truy cập từ bất kỳ địa chỉ IP bên ngoài container. Điều này cho phép bạn kết nối với ứng dụng web từ máy tính hoặc thiết bị khác trong cùng mạng.\nVì vậy, tùy thuộc vào mục đích sử dụng của ứng dụng web, bạn có thể sử dụng địa chỉ IP \"127.0.0.1\" hoặc \"0.0.0.0\" trong quá trình triển khai trên container Docker với uvicorn.",
+  "source": "Viblo"
+}

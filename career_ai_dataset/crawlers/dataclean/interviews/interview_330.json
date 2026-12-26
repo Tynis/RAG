@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "11. Cách xóa một tệp (file) trong Python là gì?",
+  "answer": "Để xóa một tệp trong Python, bạn có thể sử dụng hàm os.remove() hoặc os.unlink() từ mô-đun os. Các hàm này lấy đường dẫn tệp làm đối số và xóa tệp khỏi hệ thống tệp. Đây là một ví dụ:\nHãy nhớ xử lý các ngoại lệ một cách thích hợp, chẳng hạn như FileNotFoundError nếu tệp không tồn tại. Cả hai hàm split() và join() thường được sử dụng khi làm việc với chuỗi và thao tác với dữ liệu văn bản.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

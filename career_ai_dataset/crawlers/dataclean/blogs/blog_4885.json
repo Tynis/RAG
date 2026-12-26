@@ -1,0 +1,6 @@
+{
+  "title": "Sự khác nhau giữa display: inline, block và inline-block",
+  "content": "Ở bài viết này mình sẽ phân biệt ba kiểu hiển thị:\ndisplay: inline\ndisplay: block\ndisplay: inline-block\ndisplay: inline\nVới kiểu này thì các item sẽ nằm trên cùng một dòng, ví dụ như\n<span>\n. Nếu các items vượt quá độ dài của dòng thì item sẽ xuống dòng mới\nCác item có kiểu display này\nkhông thể set width và height\n.\nCác inline item sẽ chỉ có thể điều chỉnh margin và padding\nleft and right\n(top và bottom thì không thể).\ndisplay: block\nKhác với kiểu\ndisplay: inline\nthì các item có kiểu\ndisplay: block\nluôn được xuống dòng và chiếm toàn bộ width nếu width không được set. Ví dụ sẽ là\ndiv\nCác item có kiểu\ndisplay: block\nsẽ set  được width, height, margin, padding đầy đủ 4 hướng (top, bottom, right, left).\ndisplay: inline-block\nKiểu\ndisplay: inline-block\nsẽ được sắp xếp giống với kiểu\ndisplay: inline\n, nghĩa là các items sẽ được xếp cùng nhau trên một dòng . Tuy nhiên các items sẽ có thuộc tính của\ndisplay: block\nnhư là có set width, height, margin, padding đủ 4 hướng.\nKiểu display này sẽ thường được sử dụng để tạo thanh navbar.",
+  "url": "https://viblo.asia/p/su-khac-nhau-giua-display-inline-block-va-inline-block-oOVlYNon58W",
+  "source": "Viblo"
+}

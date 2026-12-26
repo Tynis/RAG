@@ -1,0 +1,6 @@
+{
+  "title": "🔥 Must Notes When Using Open Sources 🧩",
+  "content": "1. It's about licensing\nWhen building new applications, services that take avantage from\nOpen Source\n. One of the most important things we must take care of is\nLicenses\n, especially when we build\nclosed-source\n,\nproprietary apps\n.\nLet's take an example. Assuming that we're trying to chose a suitable\nRDMBS\nfor our new service. Among potential choises, some prominent ones could be\nMySQL\nand\nPostgreSQL\n. Considering their\nLicensing\n, we got following notes.\nMySQL license\nMySQL\nis free for commercial use under the\nGNU General Public",
+  "url": "https://viblo.asia/p/must-notes-when-using-open-sources-aNj4vvzo46r",
+  "source": "Viblo"
+}

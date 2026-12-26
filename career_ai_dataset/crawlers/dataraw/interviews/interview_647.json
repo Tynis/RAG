@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "2. Quy trình điển hình để triển khai một tính năng mới trong backend là gì?",
+  "answer": "Quy trình triển khai các tính năng trên back-end có thể khác nhau tùy thuộc vào công ty và nhóm công nghệ. Tuy nhiên, quy trình làm việc điển hình sẽ bao gồm việc thảo luận về tính năng với các bên liên quan, thiết kế và tạo nguyên mẫu tính năng, viết mã và thực hiện QA thử nghiệm.\nTrong hầu hết các trường hợp, back-end developer sẽ làm việc với nhà phát triển giao diện người dùng để đảm bảo rằng dữ liệu được truyền chính xác giữa máy khách và máy chủ. Điều cần thiết là đảm bảo rằng mọi tính năng mới đều tương thích ngược với các phiên bản trước của ứng dụng.\nĐọc thêm: Frontend, Backend, Fullstack là gì? Phân Biệt Frontend, Backend, Fullstack",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

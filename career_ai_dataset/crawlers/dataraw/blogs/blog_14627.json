@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/redis-mat-du-lieu-khi-restart-vlZL93yM4QK",
+  "title": "Redis Mất Dữ Liệu Khi Restart - DevOps - Viblo",
+  "content": "Mặc đinh khi restart thì Redis mất dữ liệu. Làm thế nào để tránh mất dữ liệu?\nCó hai phương pháp khắc phục: sử dụng RDB (Redis Database) hoặc AOF (Append Only File)\nRedis Database\nRDB là phương pháp tạo snapshots và khôi phục dữ liệu thủ công bằng câu lệnh Redis, mặc định tệp tin snapshots tên là\ndump.rdb\n. Để tạo snapshots bạn chạy câu lệnh\nSAVE\nhoặc\nBGSAVE\n, ví dụ:\nsave 30 500\nCâu lệnh trên chỉ định Redis tự động tạo snapshots mỗi 30 giây nếu có ít nhất 500 key thay đổi.\nAppend Only File\nAOF là cấu hình để Redis lưu toàn bộ write operation đã thực thi vào tệp tin. Khi Redis bị restart nó sẽ chạy lại tệp tin đó. Bạn bật AOF lên trong tệp tin cấu hình Redis như sau:\nsudo nano /path/to/redis.conf\nTìm\nappendonly\nvà sửa thành\nyes\n:\nappendonly yes\nKhi bạn bật thuộc tính này lên bất kì câu lệnh nào làm thay đổi dữ liệu Redis sẽ được lưu vào AOF. Lưu ý khi bật AOF có ảnh hưởng tới hiệu suất của Redis. Nếu máy chủ đủ mạnh thì bạn nên chạy câu lệnh snapshots từng giây, phương pháp này không gây ảnh hưởng tới hiệu suất của Redis. Tìm hiểu chi tiết tại\nRedis persistence\n.\nDevOps VN\nBài viết gốc:\nRedis mất dữ liệu khi restart",
+  "source": "Viblo"
+}

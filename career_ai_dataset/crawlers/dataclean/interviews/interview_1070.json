@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "15. Bạn hiểu gì về tween animation?",
+  "answer": "Tween animation là một loại hoạt ảnh trong Flutter nội suy giữa hai giá trị trong một khoảng thời gian cụ thể. Nó cho phép chuyển tiếp mượt mà và hoạt ảnh bằng cách xác định giá trị bắt đầu và kết thúc, cũng như thời lượng và đường cong cho hoạt ảnh. Tween animation thường được sử dụng để tạo hiệu ứng động cho các thuộc tính như độ mờ, vị trí, kích thước và màu sắc.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

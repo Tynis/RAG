@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/series-centos-phan-1-dat-ip-tinh-sieu-nhanh-bang-tool-nmcli-GrLZDJa25k0",
+  "title": "[Series CentOS ] Phần 1: Đặt IP tĩnh siêu nhanh bằng tool NMCLI",
+  "content": "Các bước đổi IP tĩnh cho thiết bị sử dụng hệ điều hành CentOS (CentOS 7, CentOS 8 ) một cách đơn giản và cực kì nhanh chóng với 6 CLI sau\n1. Kiểm tra các card đang có và xác định tên card mạng cần đặt ip tĩnh\nnmcli c\n2. Đặt ip với tên card mạng tương ứng\nnmcli c m ens33 ipv4.addresses 192.168.99.100/24\n3. Đặt ip gateway\nnmcli c m ens33 ipv4.gateway 192.168.99.1\n4. Đặt mode static\nnmcli c m ens33 ipv4.method manual\n5. Đặt ip dns\nnmcli c m ens33 ipv4.dns \"8.8.8.8\"\n6. Up card mạng\nnmcli c up ens33\nLưu ý:\nens33\ntên card mạng muốn đặt ip tĩnh (tên card mạng cũng có thể là eth hoặc eno )\ncác tham số ip address, gateway, dns có thể thay đổi tùy ý\ntool nmcli thường có sẵn trong CentOS7, 8.\nCám ơn mọi người đã đọc bài viết của mình và khi đọc xong xin cho mình ý kiến phản hồi. Bài viết sau có hay hơn chính là nhờ vào các ý kiến phản hồi của các bạn. Mình xin cám ơn.",
+  "source": "Viblo"
+}

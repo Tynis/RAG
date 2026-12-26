@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/bai-5-jmeter-lam-viec-voi-postges-aNj4vr6x46r",
+  "title": "Bài 5. Jmeter làm việc với Postges",
+  "content": "Bài này mình sẽ hướng dẫn các làm việc với Postgres sử dụng jmeter\nBước 1 => download file postgresql-42.5.1.jar  => sau khi download coppy vào thư mục lib của Jmeter\n-Bước 2: Create JDBC Connection Configuration\nchuỗi connection tới postgress:\ncấu trúc tổng quát : jdbc:postgresql://{host}[:{port}]/[{database}]\nmình kết nối với local => jdbc:postgresql://localhost:5432/postgres\njdbc driver class => chọn org.postgresql.Driver\nBước 3: tạo JDBC Request\ncâu lệnh select\nVariable Name of Pool => chính là tên JDBC connection cấu hình ở trên\nSQL Query => là nơi để viết câu lệnh SQL\ncâu lênh insert\nkết quả run:",
+  "source": "Viblo"
+}

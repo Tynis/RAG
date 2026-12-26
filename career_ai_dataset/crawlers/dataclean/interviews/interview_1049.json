@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Golang Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Trong Golang, Methods và Function khác nhau như thế nào?",
+  "answer": "Đây không phải là một ngôn ngữ lập trình hướng đối tượng, do đó nó không hỗ trợ các lớp (class) như trong các ngôn ngữ khác. Tuy vậy, chúng ta có thể sử dụng struct trong Golang như một cách thay thế cho class. Để đạt được các hành vi tương tự như class trong các ngôn ngữ khác, ngôn ngữ lập trình này hỗ trợ các methods (phương thức) – đó là một hàm (function) được khai báo cho một kiểu dữ liệu đặc biệt, có tên là receiver. Để tạo một method, cú pháp như sau: “func (t Type) methodName(parameter list)”.\nĐiểm khác biệt cơ bản giữa method và function là ở việc khai báo receiver, cho phép sử dụng tên giống nhau và chỉ cần khác kiểu dữ liệu của receiver.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-golang-thuong-gap/",
+  "source": "Glints Blog"
+}

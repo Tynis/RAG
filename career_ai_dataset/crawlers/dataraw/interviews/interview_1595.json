@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Hoisting là gì?",
+  "answer": "Hoisting là việc JavaScript di chuyển khai báo lên đầu mọi scope (phạm vi). Đây là một khía cạnh không xác định của JavaScript, vậy nên để tránh tạo ra lỗi, bạn nên khai báo tất cả các biến ở đầu mọi scope.\nHoisting chỉ đơn giản là việc bạn có thể sử dụng một biến trước khi nó được khai báo.\nĐọc thêm: Học Lập Trình Web Nên Bắt Đầu Từ Đâu?",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

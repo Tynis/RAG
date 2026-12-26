@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "2. Context là gì?",
+  "answer": "Context trong Android, như tên gọi của nó, là ngữ cảnh của trạng thái hiện tại của các ứng dụng hoặc các đối tượng trong môi trường hệ thống.\nContext đi kèm với các dịch vụ như cấp quyền truy cập vào cơ sở dữ liệu và tùy chọn, giải quyết tài nguyên và còn hơn thế nữa.\nCó hai loại context:",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

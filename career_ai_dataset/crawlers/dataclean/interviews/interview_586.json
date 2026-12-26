@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "14. Sự khác nhau giữa CSS grid và flexbox là gì?",
+  "answer": "CSS grid và flexbox là các hệ thống bố cục trong CSS, nhưng chúng có các mục đích khác nhau:\nCSS grid: Cho phép bố cục dựa trên lưới hai chiều, chia không gian có sẵn thành các hàng và cột. Đó là lý tưởng cho các bố cục phức tạp và sắp xếp các mục theo cả hai hướng.\nFlexbox: Cung cấp mô hình bố cục một chiều, theo hàng hoặc theo cột. Nó tập trung vào việc phân phối và sắp xếp các yếu tố theo một hướng duy nhất. Flexbox phù hợp nhất cho bố cục một chiều, đơn giản hơn.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

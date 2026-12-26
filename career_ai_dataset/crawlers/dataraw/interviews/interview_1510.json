@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn Java Thường Gặp Bạn Nên Tham Khảo",
+  "question": "Tại sao không sử dụng con trỏ trong Java?",
+  "answer": "Con trỏ không được sử dụng trong Java vì con trỏ khá phức tạp và không an toàn.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java/",
+  "source": "Glints Blog"
+}

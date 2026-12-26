@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "10. Sự khác nhau giữa MySQL và SQL là gì?",
+  "answer": "SQL (Structured Query Language) là ngôn ngữ lập trình dùng để giao tiếp với cơ sở dữ liệu. MySQL là một hệ thống quản lý cơ sở dữ liệu quan hệ sử dụng SQL làm ngôn ngữ chính. SQL được sử dụng để tạo, sửa đổi và xóa cơ sở dữ liệu, trong khi MySQL được sử dụng để lưu trữ và truy cập dữ liệu trong cơ sở dữ liệu.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

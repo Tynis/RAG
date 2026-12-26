@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "12. Nêu các thuộc tính Box sizing khác nhau trong CSS",
+  "answer": "CSS cung cấp hai thuộc tính Box sizing khác nhau:\ncontent-box: Giá trị mặc định trong đó chiều rộng và chiều cao của phần tử chỉ đại diện cho vùng nội dung, không bao gồm phần đệm và đường viền.\nborder-box: Chiều rộng và chiều cao của phần tử bao gồm cả vùng nội dung cũng như phần đệm và đường viền. Thuộc tính này đơn giản hóa việc tính toán bố cục bằng cách tính toàn bộ kích thước của phần tử.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Golang Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Trong Golang, Interface là gì?",
+  "answer": "Đây là một trong những câu hỏi phỏng vấn Golang rất hay bắt gặp trong các buổi interview. Interface trong lập trình hướng đối tượng (OOP) giúp xác định các hành vi mà một đối tượng sẽ có mà không cần khai báo nội dung bên trong. Trên Golang, interface là một tập hợp các khai báo phương thức cho phép định nghĩa các hoạt động của chúng.\nKhi một kiểu dữ liệu định nghĩa mọi phương thức trong một interface thì được gọi là “implement” của interface đó. Trong Golang, việc triển khai interface diễn ra một cách ngầm định (implicitly) mà không cần khai báo tường minh bằng bất kỳ từ khóa nào.\nMột điểm thú vị khác của interface là khả năng khai báo kiểu dữ liệu “any” (đại diện cho bất kỳ kiểu dữ liệu nào). Cú pháp interface{} được gọi là Empty Interface, cho phép bạn không cần xác định rõ kiểu dữ liệu của biến. Điều này rất hữu ích khi làm việc với giá trị cho kiểu dữ liệu map trong Golang.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-golang-thuong-gap/",
+  "source": "Glints Blog"
+}

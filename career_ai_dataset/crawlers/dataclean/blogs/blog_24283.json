@@ -1,0 +1,6 @@
+{
+  "title": "[SAP C02] Amazon Kinesis",
+  "content": "Definition\nAmazon Kinesis giúp việc thu thập, xử lý, phân tích real-time và streaming dữ liệu trở nên cực kỳ dễ dàng, bạn cũng có thể theo dõi dữ liệu theo thời gian và phản ứng nhanh chóng với các thông tin mới.\nKinesis Video Stream\nĐây là dịch vụ giúp người dùng có thể dễ dàng stream video từ nhiều các thiết bị kết nối đến aws để phân tích, ML learning, hay các mục đích khác một cách an toàn.\nKinesis Video Stream lưu trữ lâu dài, mã hoá và index video data streams, và cho phép việc truy cập dễ dàng thông qua API.  Producers cung cấp dữ liệu video data streams, dữ liệu được lưu trữ mặc định trong 12 tiếng và có thể lên đến",
+  "url": "https://viblo.asia/p/sap-c02-amazon-kinesis-x7Z4Db1nLnX",
+  "source": "Viblo"
+}

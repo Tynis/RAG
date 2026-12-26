@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn C# Được Hỏi Nhiều Nhất",
+  "question": "Giải thích về quá trình phân tích code trong ngôn ngữ lập trình C#?",
+  "answer": "Trong các câu hỏi thường gặp khi phỏng vấn C#, câu hỏi về quá trình phân tích code đòi hỏi ứng viên trả lời đúng.\nTheo đó, quá trình phân tích code trong C# bao gồm 4 bước chính:\nĐầu tiên, biên dịch mã nguồn.\nTiếp theo, kết hợp mã để tạo mảng, biến và tập hợp.\nTiếp, đăng tải thời gian chạy của ngôn ngữ chung – CLR.\nCuối cùng, thực thi mã assembly chạy bằng thời gian chạy của ngôn ngữ chung.",
+  "url": "https://glints.com/vn/blog/bo-cau-hoi-phong-van-c/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/huong-dan-tao-model-ai-gia-giong-mc-nguyen-ngoc-ngan-0gdJzxXkVz5",
+  "title": "HƯỚNG DẪN TẠO MODEL A.I GIẢ GIỌNG MC NGUYỄN NGỌC NGẠN - Viblo",
+  "content": "Trong video này mình sẽ hướng dẫn các bạn các tạo ra model AI clone giọng của MC Nguyễn Ngọc Ngạn giống như trong video\nhttps://www.youtube.com/shorts/3mMi8Xg5l6I\nCác phần chính trong video này như sau\n00:00 Giới thiệu chủ đề video\n01:58 Chuẩn bị dữ liệu\n02:48 Xử lý dữ liệu\n02:55 Loại bỏ phần thừa bằng Audacity\n04:28 Cắt nhỏ file sử dụng FFMPEG\n06:08 Xử lý âm thanh Ultimate Vocal Remover\n09:40 Upload dữ liệu lên Google Drive\n10:23 Huấn luyện mô hình\n17:45 Inference mô hình\n21:30 Xử lý hậu kì\nHi vọng rằng thông qua hướng dẫn này các bạn có thể biết cách huấn luyện một model AI để giả giọng của một người khác bất kì. Mình xin nhấn mạnh rằng video này chỉ nhằm mục đích chia sẻ về vấn đề kĩ thuật, mình không chịu trách nhiệm nếu cách bạn sử dụng các mô hình AI này vào mục đích xấu.\nMỘT SỐ TÀI NGUYÊN\nCode training:\nhttps://colab.research.google.com/github/34j/so-vits-svc-fork/blob/main/notebooks/so-vits-svc-fork-4.0.ipynb\nDữ liệu và pretrained model:\nhttps://drive.google.com/drive/folders/1b7bEoiRQSALKd8_d7uRRUtj8CyWYD1v2?usp=sharing",
+  "source": "Viblo"
+}

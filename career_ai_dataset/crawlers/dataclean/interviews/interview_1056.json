@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "1. Flutter là gì?",
+  "answer": "Đây là câu hỏi phỏng vấn Flutter phổ biến nhất. Flutter là một công cụ dựa trên giao diện người dùng để tạo các ứng dụng di động. Bạn có thể sử dụng Flutter để tạo các ứng dụng di động được biên dịch nguyên gốc bằng một ngôn ngữ lập trình và một cơ sở mã duy nhất.\nCác ứng dụng di động nhanh và đẹp mắt có thể được phát triển với bộ kỹ năng phù hợp để viết mã trong Flutter. Google đã phát triển khung và mã là nguồn mở. Bản thân Flutter không phải là một ngôn ngữ và nó sử dụng ngôn ngữ Dart để viết code. Flutter có thể dùng để code cho cả IOS và Android và tối ưu hóa tốt nhất cho các ứng dụng di động 2D.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

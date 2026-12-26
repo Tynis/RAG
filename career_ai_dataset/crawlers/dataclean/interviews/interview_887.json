@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "3. JIT trong .NET có nghĩa là gì?",
+  "answer": "JIT, viết tắt của Just-In-Time, đề cập đến quá trình biên dịch trong .NET Framework. Khi một ứng dụng được thực thi, trình biên dịch JIT sẽ chuyển đổi mã MSIL (Ngôn ngữ trung gian của Microsoft) thành mã máy khi chạy. Quá trình biên dịch động này cải thiện hiệu suất bằng cách tối ưu hóa mã cho môi trường phần cứng và phần mềm cụ thể.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

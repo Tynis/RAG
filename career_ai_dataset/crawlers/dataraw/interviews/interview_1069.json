@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "14. Kể tên hai cơ sở dữ liệu được dùng nhiều nhất trong Flutter",
+  "answer": "Hai cơ sở dữ liệu được sử dụng nhiều nhất trong Flutter là:\nSqflite: Sqflite là plugin cung cấp giao diện đơn giản cho cơ sở dữ liệu SQLite trong Flutter. Nó cho phép các nhà phát triển thực hiện các hoạt động cơ sở dữ liệu và lưu trữ dữ liệu cục bộ trên thiết bị.\nFirebase Firestore: Firebase Firestore là cơ sở dữ liệu đám mây NoSQL do Google cung cấp. Nó cung cấp đồng bộ hóa thời gian thực và hỗ trợ ngoại tuyến, khiến database này trở thành lựa chọn phổ biến cho các ứng dụng Flutter.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

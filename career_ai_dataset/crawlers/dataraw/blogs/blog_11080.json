@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/bai-4-cau-truc-cua-project-playwright-aNj4vbY346r",
+  "title": "Bài 4. Cấu trúc của project playwright",
+  "content": "Hi Chào các bạn\nhôm nay mình sẽ giới thiệu về cách xây dựng project automation test sử dụng playwright\nvới project với auto mation test sẽ sử dụng mô hình Page Object Mode ( mỗi page sẽ được đưa thành 1 object)\nCấu trúc Framework như sau:\nCấu trúc Thư mục của project Playwright:\nhelper\n=> chứa các file môi trường cho dự án\n( thông thường dự án bên mình có 4 môi trường test dev, qa, staging, production )\nnode_modules\n=> là thư mục của node khi init node vào project\nscripts\n=> chứa các\nscript.sh\nđể chạy test trên jenkins\nsrc\n=> thư mục chứa hàm function phục vụ cho việc test\ntest-result\n=> nơi chứa report sau khi chạy xong\ntests\n=> folder chứa test cases ( folder này có thể chứa nhiều thư mục test con ở dưới)",
+  "source": "Viblo"
+}

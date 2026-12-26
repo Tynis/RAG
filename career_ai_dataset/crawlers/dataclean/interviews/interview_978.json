@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "9. Sự khác biệt giữa margin & padding",
+  "answer": "Coi hai đối tượng cần xét và mỗi đối tượng sẽ gồm content là nội dung chính bên trong và vòng border bao quanh nó ở bên ngoài.\nPadding sẽ là khoảng cách từ phần viền hiển thị đến nội dung chính bên trong của mỗi đối tượng. Còn Margin là khoảng cách giữa border của hai đối tượng.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

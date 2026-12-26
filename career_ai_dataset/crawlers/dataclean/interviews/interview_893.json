@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "9. Boxing và unboxing trong .NET là gì?",
+  "answer": "Unboxing là quá trình chuyển đổi loại giá trị thành loại tham chiếu, trong khi Boxing là quá trình ngược lại để trích xuất loại giá trị từ đối tượng được đóng hộp. Boxing cho phép các loại giá trị được coi là đối tượng, cho phép chúng được lưu trữ trong các bộ sưu tập hoặc được chuyển dưới dạng tham số phương thức mong đợi các loại tham chiếu.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

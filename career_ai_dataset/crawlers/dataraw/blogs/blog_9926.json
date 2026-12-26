@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/ve-hinh-ellipse-trong-svg-4P856QkOlY3",
+  "title": "Vẽ hình ellipse trong SVG",
+  "content": "Đầu tiên, mình sẽ tạo một khung bao bằng svg như sau:\n<\nsvg\nwidth\n=\n'\n300\n'\nheight\n=\n'\n200\n'\nstyle\n=\n'\nbackground\n:\ncyan\n'\n>\n</\nsvg\n>\nTiếp theo, mình sẽ tạo hình ellipse với bán kính trục tung là 40px và bán kính trục hoành là 80px:\n<\nsvg\nwidth\n=\n'\n300\n'\nheight\n=\n'\n200\n'\nstyle\n=\n'\nbackground\n:\ncyan\n'\n>\n<\nellipse\nrx\n=\n'\n80\n'\nry\n=\n'\n40\n'\n/>\n</\nsvg\n>\nHình ellipse có mặc định màu đen ở góc trên bên trái và tâm đường ellipse nằm tại điểm tọa độ x = 0, y = 0. Mình sẽ di chuyển hình vào vị trí trung tâm.\n<\nsvg\nwidth\n=\n'\n300\n'\nheight\n=\n'\n200\n'\nstyle\n=\n'\nbackground\n:\ncyan\n'\n>\n<\nellipse\ncx\n=\n'\n150\n'\ncy\n=\n'\n100\n'\nrx\n=\n'\n80\n'\nry\n=\n'\n40\n'\n/>\n</\nsvg\n>\nCuối cùng, mình sẽ thêm một số thuộc tính màu nền, viền như bên dưới:\n<\nsvg\nwidth\n=\n'\n300\n'\nheight\n=\n'\n200\n'\nstyle\n=\n'\nbackground\n:\ncyan\n'\n>\n<\nellipse\ncx\n=\n'\n150\n'\ncy\n=\n'\n100\n'\nrx\n=\n'\n80\n'\nry\n=\n'\n40\n'\nfill\n=\n'\nblue\n'\nstroke\n=\n'\norange\n'\nstroke-width\n=\n'\n4\n'\nfill-opacity\n=\n'\n0.5\n'\n/>\n</\nsvg\n>\nBây giờ, bạn có thể tạo một hình ellipse bằng SVG thật dễ dàng!\nNguồn:\nwww.naututs.com",
+  "source": "Viblo"
+}

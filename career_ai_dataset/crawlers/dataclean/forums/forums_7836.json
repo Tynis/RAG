@@ -1,0 +1,7 @@
+{
+  "title": "PLC communication",
+  "context": "Chào các bác\n\nEm là sinh viên khoa cơ khí mới tốt nghiệp, hiện tại công việc của em cần bổ sung kiến thức về PLC communication - để kết nối các PLC khác hãng lại với nhau để triển khai hệ thống Equipment Automation Program (EAP). Nên em mong muốn tìm một nơi để mình có thể học và thực hành trên nhiều dòng PLC khác nhau. Hiện tại em đã có kiến thức cơ bản về PLC, chủ yếu em cần tìm nơi có máy móc để thực hành cho hiệu quả tí\n\nCác anh chị và các bạn đang làm bên tự động hóa chia sẻ giúp em với nha",
+  "comment": "Cá Chiên Xù said:\nCty em chuẩn bị tích hợp hệ thống như bác nói ấy\n\nThật ra job của e cũng k cần trực tiếp triển khai, sẽ có vendor hỗ trợ hết\n\nCơ mà em thấy hứng thú với mấy cái tích hợp PLC nên muốn ngâm cứu thử\nVậy bác muốn chuyển qua công ty khác hay sao, chứ còn chỗ để ngâm cứu ngoài giờ thì chắc k có đâu bác. Nếu cty bác đang làm thì đề xuất nguyện vọng join dự án, nếu đam mê thì chắc ko ai từ chối. Chỉ cần bác làm một hệ thống tích hợp đủ lớn PLC điều khiển thiết bị, HMI dùng để xem, điều khiển, data record vào SQL server, đưa lên web app quản lý sản xuất của một nhà máy tự nhiên mọi thứ nó thông tuệ ngay á mà. Còn PLC ở dưới hãng nào cũng được, miễn là cùng protocol thì nói chuyện với nhau thôi.",
+  "url": "https://voz.vn/t/plc-communication.1193530/",
+  "source": "VOZ Tuyển dụng"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "13. GUI của Android lưu trữ ở đâu?",
+  "answer": "GUI (Graphical User Interface) nghĩa là đồ họa giao diện người dùng. Nó là một công cụ giúp các nhà lập trình Android mô phỏng các kịch bản cụ thể nhất định và xem chúng theo hướng mà người dùng ứng dụng sẽ nhìn thấy.\nGUI của Android được lưu trữ trong “Android SDK”. Để dễ dàng hiểu rõ về nó, hãy tưởng tượng rằng bạn đang dự định làm việc ở trong vườn. Bạn cần thứ gì để làm vườn? Đó chính là công cụ. Các công cụ thường được lưu trữ ở đâu? Chính là nhà kho.\nVậy khi học lập trình Android, Android SDK tương đương với một nhà kho –  lưu trữ tất cả các công cụ cần thiết để nhà phát triển truy cập dễ dàng.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/co-gi-moi-voi-angular-8-924lJLgNKPM",
+  "title": "Có gì mới với angular 8",
+  "content": "Ở bài viết này chúng ta sẽ cùng điểm qua 1 số thay đổi trong angular 8.\nForm\nFormArray.clear\n. FormArray class bổ sung thêm method\nclear\nđể remove các controls.\nVới version < 8, để remove các controls, phải lặp và remove từng controls\nwhile (fbArray.controls.length > 0) {\n    fbArray.removeAt(0)\n}\nSử dụng\nclear\nmethod\nconst fbArr = new FormArray([field1, field2])\nfbArr.clear()\nRouter\nAngular8 sử dụng\nimport\nsyntax khi khai báo lazy route.\nVersion < 8\nloadChildren: './feature/feature.module#FeatureModule'\nVersion 8\nloadChildren: () => import('./feature/feature.module').then(m => m.FeatureModule)\nHTTP\n@angular/http\nsẽ không còn được sử dụng ở version 8.\n@angular/http\nđược đánh deprecated ở các version trước và đến version 8 được xoá hoàn toàn.\nThay vào đó sẽ sử dụng\n@angular/common/http\n.",
+  "source": "Viblo"
+}

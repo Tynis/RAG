@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/techtalk-07-caching-challenges-PAoJeYvKJ1j",
+  "title": "TechTalk 07: Caching Challenges",
+  "content": "Caching là kỹ thuật giúp tăng hiệu năng của hệ thống. Tuy nhiên, ta sẽ gặp phải một số đánh đổi (trade-off) và những thử thách khi sử dụng cache. Trong đó, Cache Invalidation là một trong những vấn đề khó (theo Phil Karlton). Do đó, trong buổi TechTalk này, chúng ta sẽ cùng nhau:\n🔹 Phân tích tại sao Cache Invalidation khó?\n🔹 Tìm giải pháp khắc phục vấn đề trên\n🔹 Tìm hiểu những thử thách khác liên quan tới độ tin cậy (reliability), cao tải (high traffic) đối với một hệ thống cache\nCác bạn xem chi tiết tại đây nhé\nVideo\n📌 Thời gian: 10:00 - 12:00 AM, thứ bảy ngày 25/11/2023\nSlides\nNếu mọi người thấy hay thì cho mình xin 1 upvote 🔼 và share nhé.\nCám ơn mọi người rất nhiều 🙏\n🧑‍💻 40+ Ronin Engineers:\nhttps://ronin-engineer.github.io/introduction\n🏢 System Design VN:\nhttps://fb.com/groups/systemdesign.vn",
+  "source": "Viblo"
+}

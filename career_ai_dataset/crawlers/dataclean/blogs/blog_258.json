@@ -1,0 +1,6 @@
+{
+  "title": "Các trường hợp kiểm thử với Checkbox, Radio button",
+  "content": "Các trường hợp kiểm thử với Checkbox, Radio button\nCheckbox\nCase 1: Kiểm tra trạng thái mặc định của trường\nCase 2: Kiểm tra cho phép Chọn/Bỏ chọn\nCase 3: Kiểm tra cho phép chọn nhiều giá trị không?\nCase 4: Kiểm tra bắt buộc chọn\nCase 5: Kiểm tra việc kích chọn, bỏ kích chọn trên các checkbox\nCase 6: Kiểm tra việc kích chọn tất cả các giá trị\nCase 7: Kiểm tra việc bỏ chọn 1 checkbox trong danh sách khi đang chọn check all\nRadio button\nCase 1: Kiểm tra trạng thái mặc định của trường\nCase 2: Kiểm tra cho phép Chọn/Bỏ chọn\nCase 3: Kiểm tra chọn 2 giá trị (Với Radio button chỉ cho phép chọn 1 giá trị)\nCase 4: Kiểm tra bắt buộc chọn\n=> Trên đây là các case cơ bản đối với checkbox và radio button các bạn có thể tham khảo. Nếu có bất kỳ câu hỏi nào hãy để lại cho mình dưới phần bình luận nhé !",
+  "url": "https://viblo.asia/p/cac-truong-hop-kiem-thu-voi-checkbox-radio-button-5OXLAPDYJGr",
+  "source": "Viblo"
+}

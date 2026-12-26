@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-8-EvbLbwK1Vnk",
+  "title": "Java SE 8 Oracle Certified Associate 1Z0-808 - #8",
+  "content": "1. Câu hỏi\n2. Phân tích\nĐây là 1 câu hỏi không quá khó, nhưng nó cần sự hiểu biết sâu về hệ thống, hiểu về static code trong java.\nXem tài liệu tham khảo ở\nđây\nGiải thích:\nKhi ứng dụng chạy, JVM load class vào trong bộ nhớ, ở thời điểm đó static block được thực hiện. vì biểu thức\n1/0\nthrows RuntimeException nên block code này sẽ throw java.lang.ExceptionInInitializerError.\nMặc dù trong main method không trực tiếp gọi đến block code này.\nRất nhiều người nhầm tưởng hàm main sẽ được gọi trước.\nTheo mình đây cũng là 1 câu hỏi khá hay để ôn lại kiến thức cơ bản.\nĐáp án:\n3. Kết luận\nBạn có thể gõ code vào IDE để chạy lại và kiểm tra\nSource\ncho câu hỏi",
+  "source": "Viblo"
+}

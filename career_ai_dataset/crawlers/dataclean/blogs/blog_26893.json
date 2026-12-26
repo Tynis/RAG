@@ -1,0 +1,6 @@
+{
+  "title": "Triển khai API Gateway trong .NET Core với Ocelot - Quản lý API Gateway với Swagger",
+  "content": "Trước đây, để quản lý các API, ta có công cụ là Swagger, tuy nhiên đối với API Gateway như Ocelot thì sao?\nTrong bài viết này, mình sẽ hướng dẫn cách setup Swagger để quản lý tài liệu API Gateway với SwaggerForOcelot - tổng hợp các service swagger\na. Install package MMLib.SwaggerForOcelot\nb. Config tại program\nc. Cấu hình lại từng route bằng cách thêm swagger key và\n{everything}\nở path\nd. Config swagger endpoints\ne. Kết quả",
+  "url": "https://viblo.asia/p/trien-khai-api-gateway-trong-net-core-voi-ocelot-quan-ly-api-gateway-voi-swagger-L4x5xq1rKBM",
+  "source": "Viblo"
+}

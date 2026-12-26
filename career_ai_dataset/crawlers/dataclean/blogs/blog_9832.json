@@ -1,0 +1,6 @@
+{
+  "title": "10 mẹo hữu ích giúp tinh gọn code cho lập trình viên iOS - Phần 2",
+  "content": "6.\nEnum:\nVí dụ: 1 switch case cho người mua vé xem phim\n“Adult”, “Child”, “Senior” -> hard code. Các giá trị string cho mỗi trường hợp yêu cầu phải chính xác 100%, làm mất thời gian và khó tránh khỏi sai sót\nBạn sẽ không phải ngồi gõ lần lượt từng trường hợp nữa, mà các trường hợp sẽ lần lượt được highlight ra cho bạn sau dấu \".\". Một thay đổi nhỏ nhưng giúp bạn tiết kiệm được rất nhiều thời gian.\n7.\nNil Coalescing:\nVí dụ: Viết hàm chọn color\nQuá dài, thay vào đó:\n8.\nConditional Coalescing:\nVí dụ: cộng biến số\nQuá dài, thay vào đó:\n9.\nFunctional Programming:\nVí dụ: Tìm kiếm số chẵn trong array\nThay vì sử dụng vòng lặp for với logic như trên thì chúng ta hoàn toàn có thể sử dụng filter:\n10.\nSử dụng Closure:\nVí dụ: tính tổng 2 tham số\nThay vì khai báo một function thì chúng ta có thể khai báo một biến và chứa trong đó một closure (block) thực thi logic trên",
+  "url": "https://viblo.asia/p/10-meo-huu-ich-giup-tinh-gon-code-cho-lap-trinh-vien-ios-phan-2-L4x5xPvY5BM",
+  "source": "Viblo"
+}

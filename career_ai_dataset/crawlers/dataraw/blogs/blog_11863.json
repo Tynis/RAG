@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/thuc-hien-dieu-nay-trong-moi-truong-kubernetes-aAY4q1nr4Pw",
+  "title": "Thực hiện điều này trong môi trường Kubernetes",
+  "content": "Cấu hình elasticsearch.yml là file cấu hình chính của Elasticsearch và nó thường được lưu trong thư mục cấu hình của Elasticsearch. Dưới đây là cách bạn có thể thực hiện điều này trong môi trường Kubernetes:\nBước 1: Tạo File elasticsearch.yml\nBạn có thể tạo file elasticsearch.yml với các cấu hình cần thiết cho Elasticsearch. Ví dụ:\n# elasticsearch.yml\ncluster.name: \"docker-cluster\"\nnode.name: \"elasticsearch-node\"\nnetwork.host: 0.0.0.0\nxpack.security.enabled: true\nxpack.security.transport.ssl.enabled: true\nxpack.security.transport.ssl.key: /usr/share/elasticsearch/config/elasticsearch.key\nxpack.security.transport.ssl.certificate: /usr/share/elasticsearch/config/elasticsearch.crt\nBước 2: Tạo ConfigMap trong Kubernetes\nSau khi đã tạo file elasticsearch.yml, bạn cần tạo một ConfigMap để lưu trữ cấu hình này trong Kubernetes:\nkubectl create configmap elasticsearch-config --from-file=elasticsearch.yml -n elks",
+  "source": "Viblo"
+}

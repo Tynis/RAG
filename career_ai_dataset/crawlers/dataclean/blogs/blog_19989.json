@@ -1,0 +1,6 @@
+{
+  "title": "Hướng dẫn tạo tài khoản AWS cho việc thực hành",
+  "content": "Hôm nay mình sẽ viết một bài hướng dẫn tạo tài khoản AWS Tier để thực hành trên môi trường AWS.\nBước 1:\nTruy cập địa chỉ\naws.amazon.com\nvà click vào Create an AWS Account\nBước 2:\nĐiền thông tin email và account name\nBước 3:\nVerify địa chỉ email của bạn\nBước 4:\nNhập thông tin pass root\nBước 5:\nĐiền thông tin cá nhân\nBước 6:\nVerify số điện thoại\nBước 7:\nChọn gói hỗ trợ Các bạn chọn gói Basic support free, sau đó bấm Complete sign up.\nBước 8\n: Kiểm tra email đển để đảm bảo Account của bạn đã được Activated\nVậy là đã hoàn thành việc đăng ký một account aws, các bạn đã có thể bắt đầu sử dụng dịch vụ của AWS.\nMột số lưu ý:\nSau khi hoàn thành chọn gói hỗ trợ, tài khoản của bạn thường được kích hoạt trong vòng vài phút nhưng quá trình này có thể mất tới 24h.\nKhi tài khoản của bạn được kích hoạt, bạn sẽ nhận được emial xác nhận khi đó bạn toàn quyền truy cập vào tất cả các dịch vụ AWS.\nSau 24h khi hoàn thành đăng ký, bạn không nhận được email kích hoạt, hãy liên hệ AWS Support để hỗ trợ.",
+  "url": "https://viblo.asia/p/huong-dan-tao-tai-khoan-aws-cho-viec-thuc-hanh-oK9VyNvA4QR",
+  "source": "Viblo"
+}

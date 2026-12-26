@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Các Components trong Angular là gì?",
+  "answer": "Các câu hỏi phỏng vấn Angular phổ biến thường xuyên khai thác chủ đề liên quan đến Components. Các Components là các khối xây dựng cơ bản của giao diện người dùng trong ứng dụng Angular. Mỗi thành phần được liên kết với một mẫu và là một tập hợp con của các chỉ thị. Một ứng dụng Angular thường bao gồm một Component Angular, được gọi là AppComponent, sau đó phân nhánh thành các thành phần khác tạo ra một hệ thống phân cấp.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

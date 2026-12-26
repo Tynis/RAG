@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Để chuyển mảng thành chuỗi dùng làm gì? Và ngược lại để tách chuỗi thành mảng dùng hàm gì?",
+  "answer": "Trong PHP, để biến các mảng thành một chuỗi ta cần sử dụng hàm Implode(separator,array). Ngoài ra ta còn có thể dùng hàm join($ky_tu,$array) thay thế, tương tự với hàm Implode.\nNgược lại, để tách các chuỗi thành mảng bạn cần sử dụng hàm explode(separator,string,[limit]).\nĐọc thêm: ASP Net Là Gì? Từ Điển A-Z về ASP.Net Framework Trong Lập Trình",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}

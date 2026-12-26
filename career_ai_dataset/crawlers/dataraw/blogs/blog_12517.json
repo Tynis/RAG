@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/linux-cac-lenh-linux-kiem-tra-cac-thong-so-vpsserver-Qbq5QEbw5D8",
+  "title": "[Linux] - Các lệnh Linux kiểm tra các thông số VPS/Server",
+  "content": "Công việc đầu tiên chúng ta cần làm ngay sau khi nhận được tài khoản login VPS/Server đó là kiểm tra cấu hình phần cứng, network coi có đúng như những gì nhà cung cấp đưa ra hay không. Trong bài viết này mình sẽ giới thiệu một số lệnh đơn giản check từng thông số server.\n1. Kiểm tra thông tin CPU\ncat /proc/cpuinfo\n2. Kiểm tra thông tin RAM\nfree -m\n3. Kiểm tra thông tin ổ cứng\nSử dụng lệnh df có sẵn của Linux/Unix\ndf -h\n4. Kiểm tra thông tin Hệ điều hành\nThông tin hệ điều hành, ví dụ centos sẽ được lưu vào file /etc/centos-release\ncat /etc/*-release\nKiểm tra thông số của ổ cứng\ndd if=/dev/zero of=1GB.tmp bs=1024 count=1M conv=fdatasync\nCác bạn có thể thấy tốc độ ổ cứng trên vps là 249MB/s (SSD Disk)\nTham khảo:\nLệnh kiểm tra các thông số VPS/Server",
+  "source": "Viblo"
+}

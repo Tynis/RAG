@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "JSX là gì?",
+  "answer": "JSX là viết tắt của JavaScript XML. Nó cho phép chúng ta viết HTML bên trong JavaScript và đặt chúng trong DOM mà không cần sử dụng các hàm như appendChild () hoặc createElement ().",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "SpringBoot - Schedule - Save Cronjob to DB - AOP",
+  "content": "Spring-boot scheduled task manager with database\nSử dụng springboot scheduled task để quản lý task và set thời gian cho từng task\nTạo thread mới khi run task\nSử dụng cron để set time cho task\nSử dụng DB để lưu thời gian config và thay đổi lịch run task\nSử dụng aop để xử lý cron và log\nsource :\n\nDùng h2 profile cho maven build lifecycle (sẽ trigger spring profile h2).\nVí dụ:\n* mvn clean spring-boot:run -Ph2\n* mvn clean install -Ph2\nDESIGN DOCUMENT\nComponent diagram\nDatabase\nClass diagram\nTasks’ features\nDiagram",
+  "url": "https://viblo.asia/p/springboot-schedule-save-cronjob-to-db-aop-obA46OjlJKv",
+  "source": "Viblo"
+}

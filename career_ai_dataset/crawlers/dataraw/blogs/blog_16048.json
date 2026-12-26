@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/download-and-upload-file-between-local-and-aws-ec2-instance-924lJ3mN5PM",
+  "title": "Download and Upload file between Local and AWS EC2 Instance",
+  "content": "Sometimes you need to upload or download file between local and EC2 instance. So the commands following can help you\nDownload From EC2\n$ cd /path/to/where/store/ec2/pem/file\n$ scp -i {key-file-name}.pem {user}@{ip}:{/path/to/file} {/path/to/where/want/store}\nExample:\n$ scp -i test-ec2.pem ec2-user@10.0.0.1:/usr/tmp/temp.sql .\nUpload to EC2\n$ scp -i {key-file-name}.pem {/path/to/file} {user}@xx.xx.xx.xx:{/path/to/where/store}\n{user}:\nFor Amazon Linux 2 or the Amazon Linux AMI, the user name is\nec2-user\n.\nFor CentOS, the user name is\ncentos\n.\nFor Debian, the user name is\nadmin\n.\nFor Fedora, the user name is\nec2-user\nor\nfedora\n.\nFor RHEL, the user name is\nec2-user\nor\nroot\n.\nFor SUSE, the user name is\nec2-user\nor\nroot\n.\nFor Ubuntu, the user name is\nubuntu\n.\nOtherwise, if ec2-user and root don't work, check with your AMI provider.",
+  "source": "Viblo"
+}

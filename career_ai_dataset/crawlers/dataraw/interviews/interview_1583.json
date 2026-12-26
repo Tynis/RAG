@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Primitive là gì? Nêu các primitive value trong JavaScript",
+  "answer": "Trong JavaScript có hai kiểu dữ liệu: Kiểu nguyên thủy (primitive) và object.\nKiểu nguyên thuỷ là bất biến, một kiểu nguyên thuỷ không phải là object vì vậy chúng không có các method (phương thức) riêng của mình.\nCó sáu loại nguyên thủy trong JS:",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

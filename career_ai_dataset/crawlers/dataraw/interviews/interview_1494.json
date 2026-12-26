@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn C# Được Hỏi Nhiều Nhất",
+  "question": "Thế nào là một Object?",
+  "answer": "Một trong các câu hỏi phỏng vấn C# được hỏi nhiều nhất là “Object là gì? Hay thế nào là một Object?” Object được hiểu là một kiểu dữ liệu cơ bản trong .NET, kế thừa từ System, và thuộc kiểu dữ liệu tham chiếu. Object cung cấp một số phương thức ảo cho phép lập trình viên overload để sử dụng.\nMột số phương thức trong Object có thể kể đến như: Tostring; GetHashCode; Equals; GetType.",
+  "url": "https://glints.com/vn/blog/bo-cau-hoi-phong-van-c/",
+  "source": "Glints Blog"
+}

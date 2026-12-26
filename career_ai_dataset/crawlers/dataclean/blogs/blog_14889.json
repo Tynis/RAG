@@ -1,0 +1,6 @@
+{
+  "title": "Tự động detect user internet connection bằng javascript offline.js",
+  "content": "Offline.js là một thư việc dùng để xác định user có đang kết nối mạng hay không. Đây là hoạt động của offline.js:\nPhụ thuộc và ajax request. Lúc nào có ajax request fail offline.js sẽ request tới url của một image hoặc một resource nào đó.\nNếu request tới image success có nghĩa là kết nối vẫn tồn tại.\nNếu request fail có nghĩa không kết nối được mạng.\nRequest sẽ được lặp lại từ bước 1 đến bước 4.\nCách cài đặt\nJavascript libray\nInclude javascript library vào trong project. Link download tại đây\noffline.js\nChọn theme\nOffline.js đã cung cấp một số theme rất đẹp và nếu bạn không cần dùng bạn có thể bỏ qua bước này. vd:\nBạn có thể tìm hiểu thêm về theme tại đây\ntheme\nChọn ngôn ngữ\nBạn có thể chọn một ngôn ngữ trong danh sách\nngôn ngữ\nSử dụng\nMình sẽ lấy ví dụ về việc gọi check connection liên tục 10s một lần và kết quả sẽ như ảnh bên dưới.\nfunction checkConnection(){\n  $.ajax({\n    url: \"/check_connection\"\n  }).always(function(){\n    setTimeout(function(){\n      self.checkConnection();\n    }, 10000);\n  })\n}",
+  "url": "https://viblo.asia/p/tu-dong-detect-user-internet-connection-bang-javascript-offlinejs-Qpmlee0olrd",
+  "source": "Viblo"
+}

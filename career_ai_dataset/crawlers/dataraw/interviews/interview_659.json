@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "15. Sự khác nhau giữa mảng và danh sách trong Python là gì?",
+  "answer": "Mảng Python tương tự như danh sách ở chỗ cả hai đều được sử dụng để lưu trữ nhiều giá trị. Tuy nhiên, không giống như danh sách, mảng được giới hạn ở một kiểu dữ liệu duy nhất và có kích thước cố định. Ngoài ra, mảng sử dụng bộ nhớ hiệu quả hơn nhiều so với danh sách vì chúng chỉ lưu trữ các giá trị của một loại duy nhất.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

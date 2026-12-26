@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "6. Bytecode mà hệ thống Android sử dụng là gì?",
+  "answer": "Đây là một câu hỏi dễ mắc bẫy trong bộ các câu hỏi phỏng vấn Android, Vì bạn sẽ dễ dàng bị lẫn lộn giữa các khái niệm.\nRất nhiều tài liệu khi bạn tìm hiểu sẽ nói rằng Android không sử dụng Bytecode, nhưng thật ra chính xác Android không sử dụng bytecode tiêu chuẩn mà nó có mã riêng – một loại bytecode đặc trưng và dành riêng cho android. Mã đó được gọi là Dalvik Virtual Machine.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "ssh không cần mật khẩu bằng ssh-copy-id trong windows",
+  "content": "Tiền điều kiện\nĐã biết về ssh\nNgữ cảnh\ncái này áp dụng khi bạn chán việc phải gõ đi gõ lại cái password khi cần ssh vào server,\nvà vì cái câu trả lời trên chỗ serverfault (anh em với stackoverflow) nó có \"issue\" nên tự mình viết 1 bài\nGiới thiệu\nĐể ssh vào server không cần mật khẩu, có thể dùng\nssh-copy-id\ntrong bộ Git Bash on Windows hoặc copy file\ncách làm\ntạo 1 cái ssh id bằng\nssh-keygen\n, 1 cái ssh id sẽ được tạo ra bằng 2 files:\n~/.ssh/id_rsa\n&\n~/.ssh/id_rsa.pub\n(nếu bạn không đặt tên khác)\nmở Git Bash on Windows, run\nssh-copy-id user@host\n(*)\n(*) nếu server của bạn config để ssh chạy ở port khác thì thêm tham số port vào\nssh-copy-id -p port user@host\nnếu bạn Dùng Windows, và chỉ có putty / Winscp trên máy mà không có Git Bash on Windows (😱) thì có thể làm theo hướng dẫn ở\nlink này",
+  "url": "https://viblo.asia/p/ssh-khong-can-mat-khau-bang-ssh-copy-id-trong-windows-zOQJwQ2gVMP",
+  "source": "Viblo"
+}

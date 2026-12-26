@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "5. Sự khác nhau giữa managed code và unmanaged code trong .NET là gì?",
+  "answer": "Code của chương trình biên dịch có nhiều ý nghĩa khác nhau tùy thuộc vào việc nó được quản lý (managed) hay không được quản lý (unmanaged). Loại mã sử dụng có thể giới hạn các tính năng bạn có thể tạo trong ứng dụng với tư cách là lập trình viên. Ví dụ: managed code cấm bạn truy cập các địa chỉ cấp thấp của hệ điều hành. Nhà tuyển dụng có thể đặt câu hỏi phỏng vấn .NET này để xác định khả năng phân biệt giữa hai loại mã của bạn. Bạn có thể trả lời bằng cách xác định chúng và giải thích các tính năng một cách cụ thể.\nVí dụ: “Managed code chạy bên trong CLR và cần .NET Framework để thực thi. Unmanaged code độc lập với CLR và chạy trong hệ điều hành. Người lập trình có thể tạo unmanaged code từ một ngôn ngữ độc lập với .NET Framework. Khả năng này có thể cho phép managed code tách biệt khỏi môi trường thực thi và biên dịch.\nChúng ta có thể nhận được nhiều bảo mật hệ thống hơn từ việc sử dụng managed code khi mã này chạy trong một công cụ CLR an toàn. Trình biên dịch dịch unmanaged code sang mã máy. Mã máy chạy trực tiếp trên hệ điều hành, có nghĩa là nó có thể thực hiện các tác vụ nguy hiểm trên máy tính, chẳng hạn như rò rỉ bộ nhớ của hệ thống.”",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

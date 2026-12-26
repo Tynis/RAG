@@ -1,0 +1,6 @@
+{
+  "title": "Span<T> trong C#",
+  "content": "Span<T>\nlà một phần của System.Memory namespace trong C# và được giới thiệu từ C# 7.2 trở đi. Nó là một kiểu dữ liệu ánh xạ (memory-safe) cho phép bạn làm việc trực tiếp với dãy dữ liệu mà không cần sao chép dữ liệu đó.\nSpan<T>\ncho phép bạn thực hiện các thao tác trên mảng dữ liệu mà không cần tạo bản sao của nó, giúp tối ưu hóa hiệu suất và tiết kiệm bộ nhớ.\nCách sử dụng\nSpan<T>\nlà như sau:\nKhởi tạo một\nSpan<T>\ntừ một mảng hoặc chuỗi dữ liệu:\nint\n[\n]\narray\n=\n{\n1\n,\n2\n,\n3\n,\n4\n,\n5\n}\n;\nSpan\n<\nint\n>\nspan\n=\nnew\nSpan\n<\nint\n>\n(\narray\n)\n;\nThực hiện các thao tác trên\nSpan<T>\nnhư bạn thao tác trên mảng thông thường:\nspan\n[\n2\n]\n=\n42\n;\nint\nsum\n=\nspan\n.\nSlice\n(\n1\n,\n3\n)\n.\nSum\n(\n)\n;\n// Tính tổng các phần tử từ index 1 đến index 3\nSpan<T>\ncũng hỗ trợ nhiều phương thức mạnh mẽ như\nSlice\n,\nToArray\n,\nCopyTo\n, và nhiều phương thức khác để thao tác với dữ liệu.\nSpan<T>\nrất hữu ích khi bạn muốn làm việc với dữ liệu mà không muốn tạo bản sao của nó, giúp tối ưu hóa hiệu suất của ứng dụng của bạn, đặc biệt trong các tình huống yêu cầu xử lý dữ liệu nhanh chóng và hiệu quả.",
+  "url": "https://viblo.asia/p/spant-trong-c-Ny0VGRzELPA",
+  "source": "Viblo"
+}

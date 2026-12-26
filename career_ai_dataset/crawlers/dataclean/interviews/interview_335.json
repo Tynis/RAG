@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "16. Phân biệt giữa modifiers mới và override modifiers",
+  "answer": "Trong Python, modifiers và override modifiers có liên quan đến ghi đè phương thức trong kế thừa.\nModifiers: Modifiers được sử dụng để thay đổi hành vi của các phương thức được kế thừa từ lớp parent mà không sửa đổi phương thức ban đầu. Các Modifiers được triển khai bằng cách sử dụng các trình trang trí @property, @classmethod hoặc @staticmethod. Chúng cho phép bạn thêm chức năng bổ sung hoặc sửa đổi hành vi của phương thức kế thừa.\nOverride modifiers: Override modifiers được sử dụng để ghi đè và thay thế việc triển khai một phương thức được kế thừa từ lớp cha. Bằng cách định nghĩa một phương thức có cùng tên trong lớp con, bạn có thể cung cấp một cách triển khai khác dành riêng cho lớp con. Điều này cho phép bạn tùy chỉnh hành vi của phương thức trong ngữ cảnh của lớp con.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

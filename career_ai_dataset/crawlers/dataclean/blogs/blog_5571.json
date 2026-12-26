@@ -1,0 +1,6 @@
+{
+  "title": "Key Derivation Function (KDF)",
+  "content": "Key Derivation Function (KDF) là một thuật toán dùng để tạo ra khóa mật mã (cryptographic key) từ một dữ liệu ban đầu như:\nmật khẩu (password)\nsecret key ban đầu\nKDF sẽ biến dữ liệu đầu vào thành một khóa mạnh hơn, có độ dài phù hợp để dùng trong các thuật toán mã hóa như AES, HMAC, TLS…\n1. Ý tưởng đơn giản\nGiả sử bạn có password:\npassword = \"123456\"\nPassword này quá yếu để dùng trực tiếp làm key AES.\nKDF sẽ biến nó thành key mạnh hơn:\nKDF(\"123456\") → 0x8F3A92C7B1D4....\nKey này có thể:\ndài 128 bit / 256 bit\nphân bố ngẫu nhiên hơn\nchống brute-force tốt hơn\n2. KDF hoạt động như thế nào\nThông thường KDF sẽ dùng:\nDerivedKey = KDF(\n    password,\n    salt,\n    iterations\n)\nCác thành phần\nPassword / secret:  \"mypassword\"\nSalt:  một chuỗi các giá trị random được thêm vào password ban đầu. Mục tiêu chính của salt là:\nngăn rainbow table attack.\nđảm bảo hai password giống nhau không tạo ra cùng hash.\nlàm cho brute-force khó hơn.\nsalt = random(16 bytes)\nIterations: Lặp nhiều lần để làm chậm brute force",
+  "url": "https://viblo.asia/p/key-derivation-function-kdf-QyJKzDk14Me",
+  "source": "Viblo"
+}

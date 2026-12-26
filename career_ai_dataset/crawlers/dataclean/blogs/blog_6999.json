@@ -1,0 +1,6 @@
+{
+  "title": "[C#]Tối ưu code với kiểu truyền tham chiếu \"ref\" và \"out\" (Phần 2)",
+  "content": "Phần 1 đã chỉ ra cách “ref” và ”out” hoạt động và chỉ ra phần tối ưu, vậy cách hoạt động thế nào…\nIV. Cách sử dụng “ref” và “out”\nCác bạn có thể dễ dàng search cách sử dụng ở rất nhiều trang, mình sẽ lưu ý một vài điểm như sau:\n“ref”\n“out”\nTruyền vào hằng hay biến\nBiến\nBiến\nSố parameter sử dụng\nNhiều\nNhiều\nParameter và biến truyền vào\nPhải có từ “ref” phía trước*\nPhải có từ “out” phía trước*\nKhởi tạo giá trị\nCần\nKhông cần, nhưng phải khởi tạo trong function\nKhi nào dùng\nMuốn sử dụng lại dữ liệu đã có của biến\nKhông cần quan tâm giá trị truyền vào\n(*) Tham khảo lại\nphần 1\nđể xem ví dụ\nV. Ứng dụng Epicor\nC# được ứng dụng để tùy chỉnh các màn hình trên hệ thống Epicor nên việc sử dụng kỹ thuật truyền tham chiếu hoàn toàn có thể áp dụng. Xem ví dụ sau:\nVà kết quả:\nBài viết có tham khảo từ blog của anh Nguyễn Anh Tuấn:\nTại đây\nBạn có thể đọc lại phần 1:\nTại đây",
+  "url": "https://viblo.asia/p/ctoi-uu-code-voi-kieu-truyen-tham-chieu-ref-va-out-phan-2-EvbLbQMWJnk",
+  "source": "Viblo"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/homelab-24-loi-vga-tren-proxmox-2vJPddnoJeK",
+  "title": "[Homelab] #24 Lỗi VGA trên Proxmox - Viblo",
+  "content": "Ngày trước mình có thói quen là tháo sống VGA ra khỏi các máy Windows. Hầu hết mình chỉ toàn RDP vào nên cũng chẳng cần VGA lắm. Qua Proxmox cũng quen thói, thế nên là tháo sống => chết luôn Proxmox.\nTrông mình ngố vãi haha\nNguyên nhân\nTheo mình tìm hiểu thì có vụ VGA lắm vào => đổi index của PCIe => tháo ra => Index bị thay đổi => Card mạng không liên kết được\nCách làm được hướng dẫn chính chủ thì là ghim lại các NICs interfaces, bằng cách dùng lệnh này\nproxmox-network-interface-pinning generate\nhoặc\npve-network-interface-pinning generate\nreboot\nGiờ chỉ cần\nreboot\nlại là xong, câu lệnh trên cứ như thuốc tiên ấy nhỉ?",
+  "source": "Viblo"
+}

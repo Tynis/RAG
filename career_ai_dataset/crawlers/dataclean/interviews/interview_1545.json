@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Sự khác nhau giữa $message và $$message trong PHP là gì?",
+  "answer": "$ message lưu trữ dữ liệu biến trong khi $$ message được sử dụng để lưu trữ biến của các biến.\n$ message lưu trữ dữ liệu cố định trong khi dữ liệu được lưu trữ trong $$ message có thể được thay đổi tự động.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}

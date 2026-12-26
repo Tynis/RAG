@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Golang Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Phân biệt Slice, Array, và Map trong ngôn ngữ lập trình Golang?",
+  "answer": "Mảng (Array) là một tập hợp các phần tử có cùng kiểu dữ liệu nằm liên tiếp nhau. Nó có thứ tự, cho phép truy cập thông qua chỉ số (index) của các phần tử trong mảng.\nSlice là một tham chiếu đến một phần hoặc toàn bộ mảng hiện có, do đó kích thước của chúng có thể thay đổi được. Thông thường, slice được tạo bằng cách chỉ định vị trí bắt đầu và kết thúc trên mảng (Array).\nMap cũng là một kiểu dữ liệu tập hợp, nhưng các phần tử trong map không có thứ tự. Điều này có nghĩa là không thể truy cập vào phần tử trong map bằng chỉ số như mảng hay slice. Thay vào đó, map chứa các cặp key-value, lúc này, việc truy xuất được thực hiện thông qua các key.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-golang-thuong-gap/",
+  "source": "Glints Blog"
+}

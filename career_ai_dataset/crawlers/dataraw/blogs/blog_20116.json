@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/how-to-create-and-replance-userpass-in-oracle-database-07LKXyjJZV4",
+  "title": "How to create and replance user/pass in Oracle Database",
+  "content": "HOW TO CREATING A DATABASE USING DATABASE CONFIGURATION ASSISTANT – DBCA\n1.\tTo start DBCA\nB1. Chạy khởi động DBCA/ Database Operation/ Creating a Database.\nDBCA cho phép bạn để tạo mới một Database với những cấu hình mặc định hoặc để thiết lập Advanced Mode để tạo Database.\nNếu chọn Advanced Mode, bạn phải customize storage location, initialization parameters, management options, database options, and different password for tài khoản Administrator.\nTạo theo create a database with default configuration, chọn theo tùy chọn:\nGlobal Database Name: Là tên của database cần tạo.\nStorage Type: Chọn kiểu file lưu\nNhững tiến trình khi cài đặt theo config default:\nDatabase Operation\nCreation Mode\nSummary\nProgress Page\nFinish\n2.\tCreating a Database Using DBCA\n3.\tChanging the configuration of a Database Using DBCA\n4.\tDeleting a Database using DBCA\n5.\tUsing DBCA to manager PDBs\nHow to check list service name used in Oracle Database:\nCách 1: select name from v$services hoặc select name from $active_services",
+  "source": "Viblo"
+}

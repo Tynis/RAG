@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Sự khác biệt giữa AOT và JIT là gì?",
+  "answer": "Quá trình biên dịch Trước thời hạn (AOT) chuyển đổi mã của bạn trong thời gian xây dựng trước khi trình duyệt tải xuống và chạy mã đó. Điều này đảm bảo hiển thị nhanh hơn cho trình duyệt. Để chỉ định quá trình biên dịch AOT, hãy bao gồm tùy chọn –aot với lệnh ng build hoặc ng serve.\nQuá trình biên dịch Just-in-Time (JIT) là một cách biên dịch mã máy tính thành mã máy trong thời gian thực thi hoặc thời gian chạy. Nó còn được gọi là biên dịch động. Biên dịch JIT là mặc định khi bạn chạy các lệnh ng build hoặc ng serve CLI.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

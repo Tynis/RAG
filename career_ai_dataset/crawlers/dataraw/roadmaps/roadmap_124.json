@@ -1,0 +1,6 @@
+{
+  "title": "Đừng Nhầm Lẫn Giữa Content Creator, Content Writer Và Copywriter",
+  "content": "{{ row.Answer_Title }} \n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{  row.Answer_Title }}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.tsp_result_percent}} %\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.Answer_Votes}}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{row.Answer_Votes}} ( {{row.tsp_result_percent}} % )\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{ tsp_result_no }}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.tsp_result_percent}} %\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.Answer_Votes}}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{row.Answer_Votes}} ( {{row.tsp_result_percent}} % )\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{ tsp_result_no }}",
+  "url": "https://glints.com/vn/blog/dung-nham-lan-giua-content-creator-content-writer-va-copywriter/",
+  "source": "Glints Industry Insights"
+}

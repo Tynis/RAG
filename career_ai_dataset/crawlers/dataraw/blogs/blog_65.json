@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/export-1-bang-trong-database-ra-file-csv-voi-doan-code-don-gian-dung-ruby-OeVKB8gYlkW",
+  "title": "Export 1 bảng trong database ra file CSV với đoạn code đơn giản dùng ruby",
+  "content": "Nếu bạn có một dự án Rails và muốn export một bảng dưới dạng CSV. Chắc hẳn có nhiều cách để làm việc này. Ở đây, có một cách dễ dàng và nhanh chóng để export một bảng cụ thể từ database của bạn ra file CSV.\nDưới đây là đoạn code bạn cần chạy. Bạn có thể viết nó như một rake task và chạy nó:\nrequire \"csv\"\n \nfile = \"#{Rails.root}/public/data.csv\"\n \ntable = User.all\n \nCSV.open( file, \"w\" ) do |writer|\n  writer << User.column_names\n  table.each do |r|\n    writer << r.attributes.values\n  end\nend\nNhư vậy các thuộc tính bảng cũng như dữ liệu của bảng User sẽ được lưu vào file data.csv\nHi vọng bài viết này có thể có ích với bạn trong một vài trường hợp naò đó\n)",
+  "source": "Viblo"
+}

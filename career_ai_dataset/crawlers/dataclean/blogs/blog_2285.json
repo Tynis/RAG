@@ -1,0 +1,6 @@
+{
+  "title": "Java SE 8 Oracle Certified Associate 1Z0-808 - #5",
+  "content": "1. Câu hỏi\n2. Phân tích\nĐây thực sự là 1 câu hỏi khó, cần cả kiến thức về\nkế thừa\n,\noverride\n,  hiểu về\nException\nvà các lớp con của nó, hiểu\nPhân tích Sub class\nSub class kế thừa Super class, trong method m1() ,\nthrow new FileNotFoundException()\nhoàn toàn hợp lệ vì FileNotFoundException là class con của IOException\n\nabstract class Super {\n     public abstract void m1() throws IOException;\n}\n\nclass Sub extends Super {\n     @Override\n     public void m1() throws IOException {\n         throw new FileNotFoundException();\n     }\n}\nPhân tích code trong hàm main\nBiến s có kiểu dữ liệu Super, hàm m1 trong đó khai báo throw\nIOException\n, nhưng trong catch chỉ bắt\nFileNotFoundException\n->\nCompilation error\nSuper s = new Sub();\n         try {\n             s.m1();\n         } catch (FileNotFoundException e) {\n             System.out.print(\"M\");\n         } finally {\n             System.out.print(\"N\");\n         }\nĐáp án:\n3. Kết luận\nBạn có thể gõ code vào IDE để chạy lại và kiểm tra\nSource\ncho câu hỏi",
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-5-WR5JRv6zJGv",
+  "source": "Viblo"
+}

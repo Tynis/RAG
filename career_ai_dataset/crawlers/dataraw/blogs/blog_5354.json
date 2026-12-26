@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/indexes-of-subarray-sum-bA468xD0LKv",
+  "title": "Indexes of Subarray Sum",
+  "content": "Đề bài:\nhttps://www.geeksforgeeks.org/problems/subarray-with-given-sum-1587115621/1?page=1&sortBy=submissions\nYêu cầu: Tìm mảng con đầu tiên có độ dài = target\nExample\nInput: arr[] = [1, 2, 3, 7, 5], target = 12\nOutput: [2, 4]\nKỹ thuật: Sliding Window\nÝ tưởng:\nCode\nclass\nSolution\n{\npublic\n:\nvector\n<\nint\n>\nsubarraySum\n(\nvector\n<\nint\n>\n&\narr\n,\nint\ntarget\n)\n{\nint\ncurrentSum\n=\n0\n;\nint\nleft\n=\n0\n;\n// Chỉ số bắt đầu của cửa sổ\n// Vòng lặp chính để mở rộng cửa sổ\nfor\n(\nint\nright\n=\n0\n;\nright\n<\narr\n.\nsize\n(\n)\n;\nright\n++\n)\n{\ncurrentSum\n+=\narr\n[\nright\n]\n;\n// Thêm phần tử vào tổng hiện tại\n// Vòng lặp while để thu hẹp cửa sổ khi tổng vượt quá target\nwhile\n(\ncurrentSum\n>\ntarget\n)\n{\ncurrentSum\n-=\narr\n[\nleft\n]\n;\n// Loại bỏ phần tử ở đầu cửa sổ\nleft\n++\n;\n// Thu hẹp cửa sổ từ bên trái\n}\n// Nếu tổng bằng target, chúng ta đã tìm thấy mảng con\nif\n(\ncurrentSum\n==\ntarget\n)\n{\n// Trả về chỉ số 1-based (bắt đầu từ 1)\nreturn\n{\nleft\n+\n1\n,\nright\n+\n1\n}\n;\n}\n}\n// Nếu không tìm thấy mảng con nào\nreturn\n{\n-\n1\n}\n;\n}\n}\n;",
+  "source": "Viblo"
+}

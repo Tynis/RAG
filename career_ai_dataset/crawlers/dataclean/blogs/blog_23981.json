@@ -1,0 +1,6 @@
+{
+  "title": "Hiding the navigation soft keys Android Xamarin Forms",
+  "content": "One might come across a case where it is needed to hide the on screen softkeys on android (The home, back and windows button) either for full screen display or space allocation to app. This is easily archeiveable by setting some ui options as demostrated below.\npublic void ImmersiveMode()\n{\nint uiOptions = (int)(Forms.Context as Activity).Window.DecorView.SystemUiVisibility;\nuiOptions |= (int)SystemUiFlags.Fullscreen;\nuiOptions |= (int)SystemUiFlags.HideNavigation;\nuiOptions |= (int)SystemUiFlags.ImmersiveSticky;\n(Forms.Context as Activity).Window.DecorView.SystemUiVisibility = (StatusBarVisibility)uiOptions;\n}\nThe ImmersiveMode method can be called in the Mainactivity after the LoadApplication is called in the OnCreate method.\nMainActivity.cs\nprotected override void OnCreate(Bundle savedInstanceState)\n        {\n            TabLayoutResource = Resource.Layout.Tabbar;\n            ToolbarResource = Resource.Layout.Toolbar;\n            base.OnCreate(savedInstanceState);\n            LoadApplication(new App());\n            .....\n            ImmersiveMode();\n}\nThats it. You are all set.\nBefore ImmersiveMode\nAfter ImmersiveMode",
+  "url": "https://viblo.asia/p/hiding-the-navigation-soft-keys-android-xamarin-forms-ByEZkO0YZQ0",
+  "source": "Viblo"
+}

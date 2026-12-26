@@ -1,0 +1,6 @@
+{
+  "title": "Jquery tới Javascript",
+  "content": "1. Giới thiệu\nNgày xưa khi mình học 1 lớp html css, thầy có dạy qua 1 chút về js để làm hiệu ứng, tuy nhiên thầy chỉ  giới thiệu qua và đến ngay jquery. Sau này dùng quen đến lúc phải dùng js thuần thì thấy rất bối rối, cái tội không học từ gốc\nMình nghĩ là vẫn còn nhiều người dùng thạo jquery nhưng bảo viết = js thuần thì lại khó khăn. Trong bài này mình sẽ giới thiệu 1 số ví dụ nếu không dùng jquery thì viết = js thuần ra sao.\n2. Ví dụ\nMình chỉ đưa ra ví dụ code thôi, trong đó mình đã comment giải thích nên mình không chém gì ở đây nữa\n2.1. slideToggle\nJquery:\nelm..slideToggle()\nJS:\n2.2. fadeIn\nJquery:\nelm.fadeIn()\nJS:\nFadeOut thì tương tự nhé\n3. Tóm tắt\nDù chỉ có 2 ví dụ nhưng các bạn có thể liên tưởng tới slideUp, slideDown, fadeOut dựa vào cách xử lý tương tự\nHãy thử xem sao nhé!",
+  "url": "https://viblo.asia/p/jquery-toi-javascript-Ljy5VQ1klra",
+  "source": "Viblo"
+}

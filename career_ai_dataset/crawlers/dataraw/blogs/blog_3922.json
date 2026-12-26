@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/sap-c02-amazon-athena-zOQJwKrxJMP",
+  "title": "[SAP C02] Amazon Athena",
+  "content": "Definition:\nAthena là một interactive query service, giúp việc phân tích dữ liệu trên S3 sử dụng câu lệnh query chuẩn trở nên dễ dàng hơn. Athena là một dịch vụ serverless và bạn chỉ cần trả tiền cho những queries mà ta thực hiện chạy. Với Amazon Athena Aws cho phép sử dụng nó rất dễ dàng, đầu tiên là chỉ định đến dữ liệu trên S3, sau đó định nghĩa các schema và thực hiện query. Athena có thể làm việc được với rất nhiều kiểu dữ liệu như csv, json, parquet, ORC, Avro.",
+  "source": "Viblo"
+}

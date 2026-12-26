@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn React Native Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Khi nào nên dùng 1 class component thay vì 1 functional component?",
+  "answer": "Nên dùng một class component khi component có state hoặc lifecycle method, trong trường hợp ngược lại bạn dùng một function component.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-react-native/",
+  "source": "Glints Blog"
+}

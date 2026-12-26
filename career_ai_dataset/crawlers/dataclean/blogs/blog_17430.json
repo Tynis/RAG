@@ -1,0 +1,6 @@
+{
+  "title": "[Machine Learning] Sử dụng sóng não EEG để nhận biết và kiểm soát giấc ngủ của con người!",
+  "content": "Lời mở đầu\nEEG classification - sử dụng sóng não EEG để nhận biết và kiểm soát giấc ngủ của con người.\nCác nội dung sẽ được đề cập trong bài blog lần này\nEEG (Electroencephalography) là gì?\n1 số lí thuyết cơ bản về EEG\nBài toán Sleep-state classification\nCác hướng tiếp cận và luồng xử lí cơ bản khác\nTiền xử lí dữ liệu (Data preprocessing)\nTrích rút đặc trưng (Feature Extraction)\nChọn lọc đặc trưng (Feature Selection)\nPhân lớp (Classification)\nKết quả\nCác khó khăn trong quá trình thực hiện\nCác hướng phát triển với dữ liệu EEG\nKết luận",
+  "url": "https://viblo.asia/p/machine-learning-su-dung-song-nao-eeg-de-nhan-biet-va-kiem-soat-giac-ngu-cua-con-nguoi-1VgZvXOr5Aw",
+  "source": "Viblo"
+}

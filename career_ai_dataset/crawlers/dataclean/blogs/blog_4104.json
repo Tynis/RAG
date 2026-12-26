@@ -1,0 +1,6 @@
+{
+  "title": "Iterators trong C#.",
+  "content": "Trong C#, \"iterators\" là một tính năng cho phép bạn duyệt qua các phần tử của một tập hợp hoặc một tập hợp các phần tử một cách tuần tự mà không cần phải tạo một danh sách hoặc mảng mới để lưu trữ tất cả các phần tử trước. Iterator cho phép bạn truy cập các phần tử của một tập hợp dựa trên yêu cầu, từng phần tử một, giúp tiết kiệm tài nguyên và làm cho mã trở nên hiệu quả hơn.\nTrong C#, bạn có thể sử dụng iterator bằng cách sử dụng từ khóa\nyield\n. Đây là một ví dụ đơn giản về cách sử dụng iterators trong C#:\nusing\nSystem\n;\nusing\nSystem\n.\nCollections\n.\nGeneric\n;\nclass\nProgram\n{\nstatic\nIEnumerable\n<\nint\n>\nGetNumbers\n(\n)\n{\nyield\nreturn\n1\n;\nyield\nreturn\n2\n;\nyield\nreturn\n3\n;\n}\nstatic\nvoid\nMain\n(\n)\n{\nforeach\n(\nvar\nnumber\nin\nGetNumbers\n(\n)\n)\n{\nConsole\n.\nWriteLine\n(\nnumber\n)\n;\n}\n}\n}\nTrong ví dụ này,\nGetNumbers\nlà một phương thức iterator, và bạn có thể sử dụng nó trong một vòng lặp\nforeach\nđể duyệt qua các số một cách tuần tự mà không cần phải tạo một danh sách hoặc mảng lưu trữ tất cả các số trước.\nIterator là một tính năng mạnh mẽ trong C# cho phép bạn làm việc với các tập hợp lớn hoặc tạo các trình lặp tùy chỉnh dễ dàng hơn.",
+  "url": "https://viblo.asia/p/iterators-trong-c-018J2M3M4YK",
+  "source": "Viblo"
+}

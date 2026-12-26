@@ -1,0 +1,6 @@
+{
+  "title": "Multi Box shadow",
+  "content": "Text-shadow\nHiệu ứng text-shadow thường được dùng khá nhiều, và ngoài ra nó còn hỗ trỡ multi shadow nữa, chính vì vậy mà có nhiều hiệu ứng text rất đẹp mắt đã được tạo ra dựa vào khả năng multi shadow của nó.\nNó được viết với cú pháp như sau:\nVà các hiệu ứng lạ mắt:\nVí dụ về multi shadow:\nBox-shadow\nVậy liệu box-shadow có làm được điều tương tự, chắc chắn là có.\nMột trong những hiệu ứng rất hay được tạo multi box-shadow được gọi là stacked paper, nó như thế này\nNhư thế này tức là mỗi lớp giấy ở dưới sẽ được tạo từ 1 box shadow và gộp chung lại thành 1 thuộc tính box shadow có multi shadow\n<div class=\"paper\"></div>\n.paper {\n  background: #fff;\n  box-shadow:\n    /* The top layer shadow */\n    0 -1px 1px rgba(0,0,0,0.15),\n    /* The second layer */\n    0 -10px 0 -5px #eee,\n    /* The second layer shadow */\n    0 -10px 1px -4px rgba(0,0,0,0.15),\n     /* The third layer */\n    0 -20px 0 -10px #eee,\n    /* The third layer shadow */\n    0 -20px 1px -9px rgba(0,0,0,0.15);\n    /* Padding for demo purposes */\n    padding: 30px;\n}\nKết quả:",
+  "url": "https://viblo.asia/p/multi-box-shadow-07LKXpO2KV4",
+  "source": "Viblo"
+}

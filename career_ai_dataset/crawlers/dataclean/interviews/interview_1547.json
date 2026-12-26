@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Mảng là gì? Có mấy loại mảng trong PHP?",
+  "answer": "Mảng (array) là một biến chứa được nhiều phần tử, ở đó ta có thể dễ dàng sắp xếp, lưu trữ, hay xóa bỏ một cách dễ dàng các phần tử trong mảng. Mảng bao gồm hai thành phần là KEYS và VALUES, keys dùng để truy cập vào phần tử của mảng, tại đây ta có thể gán giá trị hoặc lấy giá trị của các phần tử trong mảng. Mảng có ba loại chính là:\nMảng tuần tự: là mảng có key tự động tạo là chữ số tăng dần và bắt đầu từ 0.\nMảng không tuần tự: là mảng có key mà bạn phải tự định nghĩa bằng các ký tự chữ hoặc số, và key không được sắp xếp bất kỳ thứ tự nào.\nMảng đa chiều: mảng có chứa ít nhất là một mảng khác trong đó.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "16. Nêu các phương pháp lưu trữ dữ liệu chính",
+  "answer": "Nền tảng Android cung cấp nhiều tùy chọn lưu trữ dữ liệu có thể được sử dụng tùy thuộc vào nhu cầu của người dùng. Các tùy chọn lưu trữ là:\nSharedPreference: Lưu trữ dữ liệu trong các tệp XML\nSQLite: Lưu trữ dữ liệu có cấu trúc trong cơ sở dữ liệu riêng tư\nBộ nhớ trong: Lưu trữ dữ liệu trong hệ thống tệp của thiết bị, nơi các ứng dụng khác không thể đọc được dữ liệu đó\nBộ nhớ ngoài: Lưu trữ dữ liệu trong hệ thống tệp nhưng nó có thể được truy cập vào tất cả các ứng dụng trong thiết bị",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Có Nên Làm Việc Ở Công Ty Startup Hay Không?",
+  "content": "{{ row.Answer_Title }} \n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{  row.Answer_Title }}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.tsp_result_percent}} %\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.Answer_Votes}}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{row.Answer_Votes}} ( {{row.tsp_result_percent}} % )\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{ tsp_result_no }}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.tsp_result_percent}} %\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.Answer_Votes}}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{row.Answer_Votes}} ( {{row.tsp_result_percent}} % )\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{ tsp_result_no }}",
+  "url": "https://glints.com/vn/blog/su-khac-nhau-giua-startup-corp/",
+  "source": "Glints Industry Insights"
+}

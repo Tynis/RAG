@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "4. Hạn chế của Flutter là gì?",
+  "answer": "Đây cũng là một câu hỏi phỏng vấn Flutter phổ biến dành cho Fresher. Mặc dù Flutter mang lại nhiều ưu điểm nhưng nó cũng có một số hạn chế nhất định:\nKích thước ứng dụng lớn: Ứng dụng Flutter có kích thước tệp lớn hơn so với ứng dụng gốc do bao gồm nhiều công cụ và khung Flutter.\nThư viện của bên thứ ba hạn chế: Mặc dù Flutter có một hệ sinh thái các gói và thư viện đang phát triển, nhưng nó có thể có ít tùy chọn hơn so với các khung lâu đời hơn như React Native.\nCác tính năng dành riêng cho nền tảng bị hạn chế: Flutter có tính nhất quán trên nhiều nền tảng, có nghĩa là một số tính năng dành riêng cho nền tảng có thể yêu cầu công việc bổ sung hoặc plugin để triển khai.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn React Native Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Những lưu ý khi tham gia phỏng vấn vị trí react native",
+  "answer": "Khi tham gia phỏng vấn vị trí react native bạn cần lưu ý một số điểm sau để tăng khả năng trúng tuyển.\nHiểu bản chất của state và props, lifecycle, sự khác nhau giữa stateless và stateful\nThành thạo việc thao tác với Rest API\nThành thạo các thao tác với mảng và object phải biết map\nĐã sử dụng qua một số lib như RN Maps, react navigation, v.v\nMột lợi thế lớn nếu bạn biết làm animation, sử dụng redux, lập trình native, biết về await/async\nBên cạnh kiến thức và kỹ năng chuyên môn, để một buổi phỏng vấn hoàn hảo bạn cần: đến sớm trước buổi phỏng vấn tầm 15 phút, trang phục gọn gàng lịch sự, giữ thái độ chuyên nghiệp và niềm nở trong suốt buổi phỏng vấn, đặt câu hỏi làm rõ các vấn đề nhà tuyển dụng đưa ra nếu chưa rõ để có một câu trả lời hiệu quả nhất.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-react-native/",
+  "source": "Glints Blog"
+}

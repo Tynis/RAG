@@ -1,0 +1,6 @@
+{
+  "title": "Thuật toán Dijkstra trong Swift",
+  "content": "Xin chào các bạn hôm nay mình xin phép trình bày về thuật toán Dijkstra và minh hoạ nó thông qua ví dụ sử dụng ngôn ngữ Swift. Nếu ai đã từng nghe về thuật ngữ Lý thuyết đồ thị hay học qua môn Toán Rời Rạc thì chắc chắn rằng bạn đã từng làm quen với thuật toán Dijkstra. Còn nếu chưa thì bạn đừng quá lo lắng bởi vì trong bài viết này mình sẽ trình bày chi tiết bao gồm toàn bộ mọi thứ bạn cần biết.\nBài viết sẽ gồm các mục sau:\nGiới thiệu qua về lý thuyết đồ thị\nGiới thiệu về thuật toán Dijkstra\nImplement thuật toán trong Swift\nTổng kết",
+  "url": "https://viblo.asia/p/thuat-toan-dijkstra-trong-swift-jvElaPd6Zkw",
+  "source": "Viblo"
+}

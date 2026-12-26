@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "9. Scope Resolution trong Python là gì?",
+  "answer": "Scope Resolution đề cập đến quá trình truy cập các biến, hàm hoặc lớp trong Python. Khi một tên được tham chiếu trong một chương trình, Python sẽ tìm kiếm nó theo một thứ tự cụ thể được gọi là quy tắc “LEGB”:\nPhạm vi cục bộ: Các biến được xác định trong hàm hoặc phương thức hiện tại.\nPhạm vi kèm theo: Các biến được xác định trong các hàm hoặc phương thức kèm theo, từ bên trong ra bên ngoài.\nPhạm vi toàn cầu: Các biến được xác định ở cấp cao nhất của mô-đun hoặc được khai báo là toàn cục trong một hàm.\nPhạm vi tích hợp: Tên được xác định trước trong các mô-đun tích hợp sẵn của Python.\nHiểu được Scope Resolution là rất quan trọng để giải quyết xung đột đặt tên và truy cập các biến hoặc hàm chính xác.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

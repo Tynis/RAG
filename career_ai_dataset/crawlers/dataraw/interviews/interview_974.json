@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "5. Nêu sự khác biệt của “implicit” và “explicit”",
+  "answer": "Đối với câu hỏi phỏng vấn Android này bạn sẽ ngầm hiểu đối tượng được hỏi cụ thể là Intent (mục đích):\nExplicit (Intent) – (Mục đích ) rõ ràng :  mục đích rõ ràng là nơi bạn thông báo cho hệ thống về hoạt động hoặc thành phần hệ thống mà nó nên sử dụng để tạo phản hồi cho ý định này.\nImplicit (Intent) – (Mục đích) ngầm : mục đích ngầm cho phép bạn khai báo hành động bạn muốn thực hiện, sau đó hệ thống Android sẽ kiểm tra thành phần nào được đăng ký để xử lý hành động cụ thể đó.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

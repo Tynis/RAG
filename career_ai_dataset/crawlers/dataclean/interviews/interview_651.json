@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "6. Theo bạn, như thế nào là một constructor? Các loại constructors là gì?",
+  "answer": "Java sử dụng một constructor để khởi tạo các đối tượng. Nó được sử dụng khi một đối tượng trong một lớp được tạo. Một constructor có cùng tên với lớp của nó. Nó cũng tương tự về mặt cú pháp như một phương thức. Tuy nhiên, constructor không có kiểu trả về rõ ràng.\nCó ba loại constructor chính:\nDefault Constructor: Constructor không có đối số. Chúng khởi tạo các thành viên dữ liệu với các giá trị thực.\nParameterized Constructor: Constructor chứa các đối số. Ở đây chúng ta có thể vượt qua nhiều hơn một đối số.\nCopy constructor: Khởi tạo một constructor bằng cách sử dụng một constructor khác của cùng một lớp.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

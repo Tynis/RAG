@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Function Expression khác thế nào với Function Declaration?",
+  "answer": "Một Function declaration, hay còn biết đến là khai báo hàm, thường sử dụng từ khóa function, tên của hàm sẽ theo sau.\nNgược lại, một Function Expression, hay còn gọi là biểu thức hàm, bắt đầu bằng var, const hoặc let, theo sau là tên của hàm và toán tử gán =.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

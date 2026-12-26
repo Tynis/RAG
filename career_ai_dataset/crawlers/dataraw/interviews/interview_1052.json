@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Golang Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Concurrency được hiểu như thế nào trong Golang?",
+  "answer": "Trong Golang, Concurrency là tính năng cho phép xử lý nhiều tác vụ cùng một lúc, qua đó tận dụng tối đa năng lực xử lý của CPU. Trong Go, quản lý các luồng thực thi được thực hiện bởi Go runtime (được gọi là Goroutine). Việc khai báo và sử dụng Goroutine rất đơn giản, chỉ cần thêm từ khóa “go” trước mỗi hàm cần thực thi.\nCác Goroutine trong Golang có khả năng chạy đồng thời và có thể giao tiếp với nhau thông qua Channel (kênh). Sử dụng Channel cho phép đồng bộ hóa dữ liệu giữa các Goroutine; khi một Goroutine gửi dữ liệu vào Channel, nó sẽ dừng lại và chờ đợi Goroutine khác lấy dữ liệu từ Channel trước khi tiếp tục thực hiện. Điều này giúp đảm bảo tính đồng bộ và an toàn trong trao đổi dữ liệu giữa các Goroutine.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-golang-thuong-gap/",
+  "source": "Glints Blog"
+}

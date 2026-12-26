@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "11. Kể tên ba thế hệ của garbage collection trong .NET",
+  "answer": "Trong .NET framework, garbage collection là quá trình tự động lấy lại bộ nhớ bị chiếm giữ bởi các đối tượng không còn được sử dụng. Nó hoạt động trong ba thế hệ: Thế hệ 0, Thế hệ 1 và Thế hệ 2. Các đối tượng tồn tại qua nhiều lần garbage collection sẽ được nâng cấp lên các thế hệ cao hơn tượng trưng cho tuổi thọ của chúng.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

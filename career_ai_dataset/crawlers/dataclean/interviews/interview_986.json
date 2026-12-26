@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "17. Adapter là gì và sử dụng để làm gì?",
+  "answer": "Nguồn dữ liệu bên ngoài được kết nối với adapterview nhờ sự liên kết của adapter (bộ điều hợp).\nMột Adapter chịu trách nhiệm chuyển đổi từng dữ liệu nhào vào thành hiển thị, sau đó có thể được thêm vào Adapter (ListView / RecyclerView) để hiển thị.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

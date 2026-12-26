@@ -1,0 +1,6 @@
+{
+  "title": "Event Loop của NodeJS - Phần 1: Lý thuyết tổng quan ♻️",
+  "content": "Đặt vấn đề 📜\nChủ đề về Event Loop thì đã hiện hữu rất nhiều trên Internet, tuy nhiên khi đọc và tìm hiểu mình thấy đa phần vẫn chưa thật sự dễ hiểu và tiếp thu, ngay cả tài liệu trên trang chính thức của NodeJS cũng không ngoại lệ 😅.\nĐợt vừa rồi mình đọc được bài viết của tác giả\nVISHWAS GOPINATH\ntrên trang\nbuilder.io\nthấy rất hay và dễ hiểu nên mình đã tham khảo và tổng hợp lại với kiến thức cá nhân để giúp mọi người có thể tiếp cận dễ dàng hơn. Link các bài viết của tác giả mình có để ở phần",
+  "url": "https://viblo.asia/p/tim-hieu-ve-event-loop-cua-nodejs-phan-1-ly-thuyet-tong-quan-Yym40neBL91",
+  "source": "Viblo"
+}

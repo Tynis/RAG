@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/gioi-thieu-pgjLNm9AJ32",
+  "title": "Giới thiệu",
+  "content": "ĐÂY LÀ PHẦN CẦN CHUẨN BỊ TRƯỚC KHI VÀO HỌC NODE JS\nHttp protocol\nTrước tiên bạn cần hiểu về cách thức truyền request đi và được trả về từ đâu? và làm thế nào khi ta gõ 1 url trên browser thì lại trả về cho ta một trang web trả về\nDưới đây là các key word các bạn có thể tìm hiểu qua để biết thêm kiến thức cũng như cách thức hoạt động cơ bản của 1 request và các phương thức của http\nSSR và CSR\nServer side rendering: thường được sử dụng trong các webside có tối ưu seo như trang báo sách bán hàng, khi đó khi inspect lên sẽ có rất nhiều code html css\nClient side rendering: chỉ cần inspect lên và chỉ thấy rất ít code, thường chỉ có khung html trong body chỉ có 1 thẻ chứa id để gọi js render ra khi cần thiết\nInstall project\nb1: download node js\nb2: download npm\nb3: trong terminal gõ\nnpm init\nb4: install nodemon ( để debug và không phải tăt serve đi bật lại\nnó lắng nghe sự thay đổi của file )\nb5: install morgan (logger request http trong terminal để biết khi trang web có lỗi dễ debug)",
+  "source": "Viblo"
+}

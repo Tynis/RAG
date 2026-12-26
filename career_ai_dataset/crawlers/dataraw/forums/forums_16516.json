@@ -1,0 +1,7 @@
+{
+  "post_title": "Review phỏng vấn Design Verification tại các công ty vi mạch",
+  "post_content": "minhducc\nSenior Member\nJul 6, 2025\n#1\nEm chào các bác, các bác cho em hỏi về yêu cầu và quá trình phỏng vấn cho vị trí Design Verification fresher tại các công ty vi mạch với ạ, em cảm ơn các bác\n \nReactions:\nchúa tể hắc ám and ViEch",
+  "comment": "beberangme said:\nthực ra còn tùy cty tuyển đang làm về cái gì nhưng hầu hết sẽ hỏi như này đối với junior:\nkiến thức căn bản về thiết kế RTL, synthesis, CDC\ncác chuẩn interface thường là về AMBA, NoC...\nvới UVM: cách xây dựng lên 1 tesbench, driver, sequence, sequencer... chức năng từng khối\nhiểu về vài basic tests: random test, direct test, reset test...\n1 vài casestudy đơn giản để bạn debug dưới góc nhìn Verif\nex: kiểu như cho 1 sơ đồ IP đơn giản, xây dựng kịch bản test hoặc làm thế nào để test 1 tín hiệu cụ thể.\nchủ yếu là kiến thức chung về IP bạn phải vững, còn UVM mà chủ yếu làm kiến thức chung về IP bạn phải vững, còn UVM mà còn mới thì người ta có thể châm trước.\nChi tiết quá, e cảm ơn bác nhiều :3",
+  "url": "https://voz.vn/t/review-phong-van-design-verification-tai-cac-cong-ty-vi-mach.1120292/",
+  "source": "VOZ Tuyển dụng"
+}

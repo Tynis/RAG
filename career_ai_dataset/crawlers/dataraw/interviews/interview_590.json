@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "18. Khoảng trắng (white space) trong HTML là gì?",
+  "answer": "Trong HTML, khoảng trắng đề cập đến khoảng trắng, tab, ngắt dòng và các ký tự khác được sử dụng để thụt lề và định dạng trong mã HTML. Tuy nhiên, khi hiển thị nội dung HTML, trình duyệt sẽ thu gọn nhiều khoảng trắng thành một khoảng trắng và bỏ qua các khoảng trắng thừa hoặc ngắt dòng trừ khi được chỉ định bằng CSS.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

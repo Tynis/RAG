@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/tim-hieu-redis-kY4gD9v0JAe",
+  "title": "tim hieu redis",
+  "content": "Redis là 1 hệ thống giúp lưu dữ liệu ở ram và có thể lấy dữ liệu ra 1 cách nhanh chóng giúp tăng hiệu năng cho ứng dụng , luông sử dụng redis phổ biến : client gọi  api -> check xem redis có lưu dữ liệu cần không, nếu có trả ra dữ liệu luôn, nếu không thì sẽ truy vấn xuống db , sau đó truy vấn xong lại lưu dữ liệu vào redis xong mới trả ra client .",
+  "source": "Viblo"
+}

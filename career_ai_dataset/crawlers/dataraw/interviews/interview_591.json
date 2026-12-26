@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "19. Phân biệt HTML và XHTML",
+  "answer": "HTML (Ngôn ngữ đánh dấu siêu văn bản) và XHTML (Ngôn ngữ đánh dấu siêu văn bản eXtensible) đều là ngôn ngữ đánh dấu được sử dụng để tạo các trang web. Sự khác biệt chính nằm ở cú pháp và quy tắc của chúng:\nHTML: Có nhiều quy tắc cú pháp dễ thay đổi hơn, cho phép linh hoạt hơn. Nó không yêu cầu đóng thẻ cho tất cả các phần tử.\nXHTML: Tuân thủ các quy tắc cú pháp dựa trên XML chặt chẽ hơn. Tất cả các phần tử phải được lồng và đóng đúng cách, đồng thời các giá trị thuộc tính phải được đặt trong dấu ngoặc kép. XHTML yêu cầu cú pháp XML được định dạng tốt.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

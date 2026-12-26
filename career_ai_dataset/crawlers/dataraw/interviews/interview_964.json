@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn React Native Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Vai trò của StyleSheet.create là gì?",
+  "answer": "StyleSheet.create giúp đảm bảo các giá trị không thể nhìn thấy và giữ cố định. Nó cũng chỉ được tạo ra duy nhất 1 lần.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-react-native/",
+  "source": "Glints Blog"
+}

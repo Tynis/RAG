@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/css-cheatsheet-3-cach-style-css-rat-hay-ban-can-biet-maGK7D8eZj2",
+  "title": "CSS Cheatsheet - 3 cách style css rất hay bạn cần biết",
+  "content": "Giới thiệu\nChào mọi người hôm nay mình sẽ chia sẻ 3 mẹo nhỏ trong việc viết css,nó rất đơn giản nếu chúng ta nhớ và vận dụng vào thì việc viết css style sẽ chở nên dễ ràng hơn rất nhiều.\nMột số Snippets\n1. Chọn hàng ở giữa trong list\nCSS\nli:nth-of-type(3n-1)\n{\ncolor\n:\n#999\n;\n}\n2. Chọn 1 tên chung trong attribute để style\nCSS\np[class*=\"ttl\"]\n{\ncolor\n:\n#999\n;\n}\n3. Chọn 1 tên chung cuối cùng trong attribute để style\nCái này khác cái thứ 2 ở chỗ là nó sẽ chỉ chọn cho những class nào có attribute giống nhau và nằm cuối.\nNằm đầu cũng dùng tương tự\nCSS\np[class$=\"one\"]\n{\ncolor\n:\n#999\n;\n}\nLời kết\nBài viết khá ngắn gọn nhưng mình nghĩ là khá hay cho bất kỳ ai làm markup nhất là các bạn mới bước chân vào làm Front End.\nCảm ơn các bạn đã đọc bài nhé và gi vọng nó có ích cho bạn !\nご参考になれば！！\nご覧をいただきありがとうございました。",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "15. !important có ý nghĩa gì trong CSS?",
+  "answer": "!important là một khai báo CSS ưu tiên cho một quy tắc kiểu cụ thể, ghi đè các kiểu xung đột khác. Khi !important được thêm vào một thuộc tính, nó đảm bảo rằng quy tắc này được ưu tiên hơn các quy tắc khác, ngay cả khi chúng có tính đặc hiệu cao hơn. Nói chung, bạn nên sử dụng !important một cách tiết kiệm và chỉ khi cần thiết, vì nó có thể khiến mã CSS khó quản lý và bảo trì hơn.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

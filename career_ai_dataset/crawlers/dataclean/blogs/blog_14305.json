@@ -1,0 +1,6 @@
+{
+  "title": "GIẢI THÍCH PAPER - SEGMENT ANYTHING FROM META AI RESEARCH - Viblo",
+  "content": "Trong video này mình sẽ chia sẻ với các bạn video giải thích chi tiết về cách thức hoạt động của mô hình\nSegment Anything\nhay còn có tên gọi khác là SAM. Đây là một foundation model rất tiềm năng trong lĩnh vực Computer Vision. Mình tin rằng việc nắm bắt được cách thức hoạt động của mô hình này sẽ giúp các bạn rất nhiều trong việc phát triển các ứng dụng liên quan cũng như tuỳ biến nó cho các trường hợp cụ thể.\nCác phần chính trong video này như sau\n00:00 Giới thiệu chủ đề\n00:40 Image Segmentation là gì\n02:57 Ý tưởng của Segment Anything\n03:50 Demo Segment Anything trên web\n06:20 Segment Anything Task\n07:40 Kiến trúc tổng quan\n09:27 Inage Encoder\n18:19 Prompt Encoder\n19:46 Mask Convolution\n21:06: Positional Encoding\n23:16: Mask Decoder\nHi vọng rằng thông qua video này sẽ giúp các bạn có thêm một góc nhìn tổng quan nhất về SAM. Rất mong nhận được nhiều sự đóng góp ý kiến của các bạn.",
+  "url": "https://viblo.asia/p/giai-thich-paper-segment-anything-from-meta-ai-research-7ymJX7RE4kq",
+  "source": "Viblo"
+}

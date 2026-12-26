@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "15. Hình ảnh .png thường và hình ảnh nine-patch khác nhau ra sao?",
+  "answer": "Nine-patch là một trong những tài nguyên bitmap có thể thay đổi được kích thước, chúng được sử dụng làm hình nền hoặc các hình ảnh khác trên thiết bị.\nLớp Nine-patch cho phép mở rộng hình ảnh theo từng màn hình khác nhau với 9 cách mở rộng: 4 góc, 4 cách và 1 phần mở trung tâm theo tất cả các chiều.\nĐơn giản, nine patch là phần mở rộng của png, với đuôi file là 9.png.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

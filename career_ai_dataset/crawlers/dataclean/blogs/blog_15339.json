@@ -1,0 +1,6 @@
+{
+  "title": "Deploy NodeJS API App Using ExpressJS, MongoDB with Render",
+  "content": "1. Giới thiệu\nRender là một nền tảng đám mây mạnh mẽ cho phép triển khai các ứng dụng web và dịch vụ API một cách dễ dàng. Trong bài viết này, chúng ta sẽ tìm hiểu cách triển khai một ứng dụng Node.js sử dụng Render.\nBước 1: Chuẩn bị mã nguồn ứng dụng Node.js\nTổ chức code với server lưu ở file index.js\nBước 2. Tạo tài khoản Render\nTruy cập vào link:\n\nSau khi Login thành công tài khoản thì tiến hàng tạo Web Service bằng cách chọn New ->Web Service\nBước 3.  Kết nối với Github và Repository của dự án muốn deploy\nBước 4: Config Web Service\nTiến hành điền các thông tin tương ứng, ở đây hoàn toàn có thể sử dụng branch khác với master. Như mình thì dùng develop để render tự động deploy app khi pull request được merge vào branch develop\nĐối với start command thì trong project:  npm start không nên dùng nodemon vì nó làm tăng thời gian deploy (nodemon chỉ nên run ở dev: npm run dev)\ntham khảo sctipts trong file pakage.json\nAdd các environment variables vào mục advanced\nChọn Create Web Service, đợi một vài phút để Build, sau đó ứng dụng của bạn đã được deploy👍️",
+  "url": "https://viblo.asia/p/deploy-nodejs-api-app-using-expressjs-mongodb-with-render-obA463ZxJKv",
+  "source": "Viblo"
+}

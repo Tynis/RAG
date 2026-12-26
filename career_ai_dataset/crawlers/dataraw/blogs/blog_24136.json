@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/how-to-use-console-to-test-rails-models-associations-and-validations-gAm5yD3Lldb",
+  "title": "How to use console to test rails models, associations and validations.",
+  "content": "Chúng ta sẽ tìm hiểu cách sử dụng rails console để test về validate, associations.\nTìm tất cả các method của một object\nobj = Object.new\nobj.methods\nTìm tất cả các method public của một object\nobj = Object.new\nobj.public_methods\nTìm tất cả các method private của một object\nobj = Object.new\nobj.private_methods\nTìm nơi định nghĩa methods\nObject.new.method(:name_method).source_location\nValidations to models\nSau đó tạo object\nSẽ không tạo được object, sử dụng a.errors.messages để lấy phần validate lỗi.\nAdd association to model\nSau đó chúng ta tạo object user. Sau đó ta chỉ cần user.books để lấy ra tất cả các quyển sách của user đó.\nuse with databases\nĐây có lẽ là công dụng quan trọng nhất của console. Chúng ta có thể thêm, sửa, xóa, tìm dữ liệu của ứng dụng trong console. Nếu không muốn thay đổi database trong cosole thì chúng có thể sử dụng raiils c --sandbox nó sẽ rollback lại database chúng ta vừa sửa.\nHy vọng qua bài chia sẻ này mọi người có thể hiểu rõ hơn về rails console. Chúng ta có thể làm mọi thứ với ứng dụng của chúng ta khi sử dụng console, Đặc biệt khi điều tra về database. Happy coding!",
+  "source": "Viblo"
+}

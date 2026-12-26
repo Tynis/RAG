@@ -1,0 +1,6 @@
+{
+  "title": "Chú ý khi sử dụng return ở hàm trả về kiểu void",
+  "content": "Vấn đề\nTheo bạn hàm dưới đây sẽ in kết quả như nào, hiện \"foo\" hay \"bar\" hay hiển thị cả 2\nfunc foo() {\n  print(\"foo\")\n  return // ← chúng ta sử dụng return khi ko muốn câu lệnh sau nó thực hiện\n\n  bar()\n}\n\nfunc bar() {\n  print(\"bar\")\n}\nKết quả: cả \"foo\" và \"bar\" đều được hiển thị\nfoo\nbar\nLý do\nTheo cú pháp, kí tự xuống dòng sau return sẽ được bỏ qua, do đó hàm ở trên sẽ trở thành\nreturn bar()\ndo đó function bar() được thực hiện\nĐoạn code ở trên sẽ tương đương đoạn code sau:\nfunc foo() {\n  print(\"foo\")\n  return bar()\n}\n\nfunc bar() {\n  print(\"bar\")\n}\nHàm trả về kiểu Int như bên dưới cũng sẽ được thực hiện tương tự:\nfunc baz() -> Int {\n  return\n\n  1\n}\nPhương pháp giải quyết\nThêm\n;\nsau return\nfunc foo() {\n  print(\"foo\")\n  return;\n\n  bar()\n}\n\nfunc bar() {\n  print(\"bar\")\n}\nKết quả: chỉ \"foo\" được hiển thị\nfoo\nKết luận\nVới những hàm dạng void nên chú ý việc return\nNgoài ra ở Xcode cũng có warning hiển thị, nên khi code ngoài error bắt buộc sửa chúng ta cũng cần chú ý tới các warning\nSource:",
+  "url": "https://viblo.asia/p/chu-y-khi-su-dung-return-o-ham-tra-ve-kieu-void-63vKjkvdZ2R",
+  "source": "Viblo"
+}

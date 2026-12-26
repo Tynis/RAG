@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "9. Sự khác nhau giữa inline, inline-block và block là gì?",
+  "answer": "Inline hay các phần tử nội tuyến không bắt đầu trên một dòng mới và chỉ chiếm nhiều chiều rộng khi cần thiết. Ví dụ bao gồm <span> và <a>.\nInline-block hay các phần tử khối nội tuyến tương tự như các phần tử nội tuyến nhưng cho phép đặt chiều rộng, chiều cao, lề và phần đệm. Ví dụ bao gồm <img> và <button>.\nBlock hay các phần tử khối bắt đầu trên một dòng mới và chiếm toàn bộ chiều rộng có sẵn. Ví dụ bao gồm <div> và <p>.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "[Git] Memo thao tác Git",
+  "content": "Dưới đây sẽ memo lại các thao tác khi sử dụng Git\nThác tác thông thường\nDi chuyển đến folder dự án\ncd [project path]\nTạo branch mới\ngit checkout -b [branch name]\nTạo branch test và di chuyển đến branch test\nKiểm tra có file thay đổi không\ngit status\nKiểm tra những phần thay đổi\ngit status\nCommit phần thay đổi\ngit add [ファイル名]\n・git commit\ngit commit -m \"[comment]\"\nPhản ánh những nội ndung mới nhất từ master\nDi chuyển sang branch master\ngit checkout master\nPull code mới nhất\ngit pull origin master\nDi chuyển về branch làm việc\ngit checkout [branch name]\nPhản ánh code mới nhất vào branch làm việc\ngit merge master\nPhản ánh nội dung thay đổi\ngit push origin [branch name]\nMerge phần thay đổi vào master\nMở gitlab và approve request merge sẽ kết thúc",
+  "url": "https://viblo.asia/p/git-memo-thao-tac-git-L4x5xdA15BM",
+  "source": "Viblo"
+}

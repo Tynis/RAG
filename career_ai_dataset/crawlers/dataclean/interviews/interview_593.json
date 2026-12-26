@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "21. Sự khác biệt giữa link tag <link> và anchor tag <a> là gì?",
+  "answer": "Thẻ <link>: Được sử dụng trong phần <head> của tài liệu HTML để liên kết các tài nguyên bên ngoài, chẳng hạn như biểu định kiểu CSS và biểu tượng yêu thích. Nó không tạo ra một liên kết có thể nhấp được.\nThẻ <a>: Dùng để tạo siêu liên kết trong tài liệu HTML. Nó xác định một liên kết có thể nhấp có thể điều hướng đến một trang khác hoặc một phần cụ thể trong cùng một trang khi được nhấp.\n\nKết luận",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

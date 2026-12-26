@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "8. Phương thức onTrimMemory() nghĩa là gì?",
+  "answer": "OnTrimMemory() có thể hiểu đơn giản là một phương thức được sử dụng khi hệ điều hành xác định rằng đây là thời điểm để cắt bớt một quy trình không cần thiết đang chiếm dụng bộ nhớ trong quá trình hoạt động của hệ điều hành.\nĐiều này thường sẽ xảy ra  khi hệ thống chạy ở chế độ nền và không có đủ bộ nhớ để giữ cho nhiều quá trình nền chạy cùng một lúc như mong muốn.\nVí dụ điều này sẽ xảy ra khi tiến trình chạy ở chế độ nền và không đủ bộ nhớ để duy trì được nhiều tiến trình nền như mong muốn, khi đó hệ thống sẽ dựa trên độ ưu tiên của tiến trình để cắt bỏ bớt từng tiến trình một cho tới khi bộ nhớ được giải phóng đủ cho hệ thống chạy ổn định.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

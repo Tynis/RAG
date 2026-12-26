@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "13. Sự khác nhau giữa statistic website và dynamic website là gì?",
+  "answer": "Các trang web tĩnh (statistic website) có nội dung cố định, nghĩa là nó sẽ không được cập nhật thường xuyên. Nội dung được mã hóa trực tiếp vào HTML và yêu cầu cập nhật thủ công khi cần thay đổi. Trang web động (dynamic website) là những trang web có nội dung được cập nhật thường xuyên và tự động.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

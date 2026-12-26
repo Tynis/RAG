@@ -1,0 +1,7 @@
+{
+  "category": "Kinh Nghiệm Trả Lời Câu Hỏi Phỏng Vấn Java Spring Ghi Điểm",
+  "question": "Spring có bao nhiêu mô đun khác nhau?",
+  "answer": "Khoảng 20 module và được phân thành các vùng chứa (container) khác nhau. Các container bao gồm:\nCore container\nWeb container\nData container\nAccess container\nAspect và instrumentation container\nTest container\nVà một số container kích thước nhỏ hơn",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java-spring/",
+  "source": "Glints Blog"
+}

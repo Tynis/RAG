@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/tutorial-hoc-golang-bang-nhung-vi-du-example-1-hello-world-ByEZkOQyZQ0",
+  "title": "[Tutorial] Học Golang bằng những ví dụ - Example 1: Hello World",
+  "content": "Go by Example\nỞ chương trình đầu tiên, chúng ta sẽ in ra thông điệp cổ điển: “Hello world”. Đây là mã nguồn đầy đủ:\npackage main\n\nimport \"fmt\"\n\nfunc main() {\n    fmt.Println(\"hello world\")\n}\nĐể chạy chương trình, hãy viết code trong file hello-world.go và sử dụng go run.\n$ go run hello-world.go\nhello world\nĐôi khi chúng ta muốn xây dựng chương trình của mình thành file nhị phân(binary). Có thể thực hiện bằng cách dùng go build.\n$ go build hello-world.go\n$ ls\nhello-world    hello-world.go\nSau đó chúng ta run trực tiếp file:\n$ ./hello-world\nhello world\nHiện tại chúng ta đã có thể build và run một ứng dụng Go cơ bản. Hãy học hỏi thêm bằng các ví dụ tiếp theo.\nVí dụ tiếp theo:\nValues\nSource:\nhttps://github.com/nhannguyen09cntt/gobyexample/tree/master/examples/hello-world\nRefer:\nhttps://4rum.vn/t/tutorial-go-by-example-hello-world/500\nhttps://github.com/mmcgrana/gobyexample",
+  "source": "Viblo"
+}

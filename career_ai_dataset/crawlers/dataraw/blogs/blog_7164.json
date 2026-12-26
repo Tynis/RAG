@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/su-dung-global-variable-trong-laravel-maGK7BNL5j2",
+  "title": "Sử dụng Global Variable trong Laravel",
+  "content": "Trong bài viết này mình sẽ chia sẻ cách sử dụng biến toàn cục (global variable) trong Laravel.\nBạn có thể định nghĩa biến toàn cục với  giá trị string, integer, array và có thể truy cập biến đó ở tất cả các controller, views, blade, middleware trong laravel.\nKhi làm dự án chúng ta thường phải định nghĩa một số biến toàn cục như number_records_per_page, user_type, site_url...sau đó mọi người có thể sử dụng nó ở mọi nơi trong dự án.\nMình sẽ demo bằng ví dụ bên dưới để mọi người hiểu hơn nhé\nCreate Global Config File\nconfig/global.php\n<?php\nreturn\n[\n'pagination_records'\n=>\n10\n,\n'user_type'\n=>\n[\n'User'\n,\n'Admin'\n]\n,\n]\n;\nUse Global Variable\nSử dụng trong controller:\n$number_records_per_page\n=\nconfig\n(\n'global.pagination_records'\n)\n;\ndd\n(\n$number_records_per_page\n)\n;\nOutput:\n10\n$user_type\n=\nconfig\n(\n'global.user_type'\n)\n;\ndd\n(\n$user_type\n)\n;\nOutput:\narray:2 [▼\n  0 => \"User\"\n  1 => \"Admin\"\n]\nSử dụng trong file blade\n<\nh1\n>\n{\n{\nconfig\n(\n'global.pagination_records'\n)\n}\n}\n<\n/\nh1\n>\nOutput:\n10\nHy vọng các bạn thích bài viết này!",
+  "source": "Viblo"
+}

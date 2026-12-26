@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-3-AZoJjKdOLY7",
+  "title": "Java SE 8 Oracle Certified Associate - 1Z0-808 - #3",
+  "content": "1. Câu hỏi\n2. Phân tích\nĐọc từng dòng code để phân tích, mình tập trung vào 2 line 13\nlist.remove(list.indexOf(0));\nKiểm tra logic của method indexOf see\njava docs\nTrong trường hợp này,\nlist.indexOf(0) = 2;\nBiểu thức trở thành\nlist.remove(2);\nPhần này sẽ phức tạp hơn. List cung cấp 2 methods để remove:\nremove(int)\nand\nremove(Object)\nremove(int) để xóa phần tử theo index\nremove(Object) để xóa phần tử\nVì hàm\nlist.indexOf(0)\ntrả về giá trị kiểu int, vậy method\nremove(int)\nđược thực hiện, xóa phần tử ở index =  2 (giá trị 0)\nVậy list còn 2 phần tử (2,1)\nĐáp án:\n3. Kết luận\nCần xem lại kiến thức về về hàm indexOf(int), remove(int) và remove(Object) của List\nSource\ncho câu hỏi",
+  "source": "Viblo"
+}

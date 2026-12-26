@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "11. Sự khác nhau của add và replace fragment trong backstack?",
+  "answer": "Trước hết cần định nghĩa fragment là gì? fragment có thể hiểu là tác vụ quản lý một không gian màn hình, không gian fragment sẽ thuộc về một activity nào đó.\nMột Activity có thể có nhiều Fragment, và các fragment này có thể cùng nhau hiển thị lên một màn hình hoặc luân phiên hiển thị. Và một ý nữa, một Fragment nào đó cũng có thể được khai báo và sử dụng bởi nhiều Activity khác nhau.\nReplace chính là thay thế fragment hiện có bằng một fragment mới. Điều này có nghĩa là fragment cũ của bạn đã bị xóa khỏi backstack và không thể lấy lại được. Chỉ có thể tạo mới\nAdd là thêm một fragment mới đè lên các fragment hiện có, có nghĩa là fragment hiện có sẽ hoạt động và những fragment ở dưới sẽ rơi vào trạng thái pause. Có thể lấy lại được fragment cũ khi bấm nút back",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

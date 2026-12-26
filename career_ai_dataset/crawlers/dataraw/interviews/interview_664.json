@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "20. Type hinting trong PHP là gì",
+  "answer": "Type hinting được sử dụng để xác định kiểu dữ liệu dự kiến cho một đối số trong khai báo hàm. Khi bạn gọi nó, PHP sẽ xác định xem các đối số có thuộc loại được chỉ định hay không. Nếu không, thời gian chạy sẽ hiển thị lỗi và quá trình thực thi sẽ dừng lại.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

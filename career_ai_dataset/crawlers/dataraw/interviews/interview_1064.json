@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "9. Kể tên các loại hình khác nhau của Streams",
+  "answer": "Có nhiều loại Streams khác nhau trong Flutter, bao gồm:\nStreams đăng ký một lần: Các Streams này chỉ phát ra các sự kiện và dữ liệu một lần. Khi một giá trị được phát ra, luồng sẽ tự động đóng lại.\nStreams phát sóng: Streams phát sóng cho phép nhiều người nghe đăng ký và nhận các sự kiện giống nhau đồng thời. Chúng có thể phát ra nhiều giá trị theo thời gian.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

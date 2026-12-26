@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/macro-queue-trong-javascript-Rk74aXoDVeO",
+  "title": "Macro queue trong Javascript",
+  "content": "Phân tích đoạn code sau\nsetTimeout(function a() { console.log(\"a\") }, 1000);\nsetTimeout(function b() { console.log(\"b\") }, 500);\nsetTimeout(function c() { console.log(\"c\") }, 2000);\n\nfunction d() { console.log(\"d\") };\nd();\nPhân tích từng dòng\nsetTimeout(a, 1000)\tĐăng ký hàm a, sẽ đưa vào macrotask queue sau ít nhất 1000ms\nsetTimeout(b, 500)\t Đăng ký hàm b, sẽ đưa vào macrotask queue sau ít nhất 500ms\nsetTimeout(c, 2000)\tĐăng ký hàm c, sẽ đưa vào macrotask queue sau ít nhất 2000ms\nd()\t                               Gọi trực tiếp, console.log(\"d\") thực thi ngay lập tức\nThứ tự đẩy vào queue\nThời điểm\tĐang xảy ra\tMacrotask Queue\tGhi chú\n0ms\tHàm d() được gọi\t(trống)\tIn ra: d\n~500ms\tTimer b hết hạn → đẩy vào queue\t[b]\n~1000ms\tTimer a hết hạn → đẩy vào queue\t[b, a]\tb sẽ thực thi, rồi đến a\n~2000ms\tTimer c hết hạn → đẩy vào queue\t[b, a, c]\tc sẽ chờ sau a",
+  "source": "Viblo"
+}

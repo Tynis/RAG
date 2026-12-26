@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/co-che-clustered-index-cua-sqlite-R5JRQNen4Gv",
+  "title": "Cơ chế Clustered Index của SQLite",
+  "content": "Bảng chất kỹ thuật\nThông thường khi lưu trữ file lớn, người ta chia nhỉ thành các slices\nSử dụng một table làm \"Block Map\", nơi mỗi row đại diện cho một phân đoạn vật lý.\nBằng cách sử dụng\nComposite Primary Key (node_id, slice_number)\n, bạn đang tận dụng cơ chế\nClustered Index của SQLite\n.\nTại sao nó lại mạnh?\nTrong SQLite, dữ liệu của một bảng được lưu trữ dưới dạng một cây\nB-Tree\n. Khi bạn đặt node_id làm thành phần đầu tiên của khóa chính:\nSắp xếp vật lý: SQLite sẽ lưu trữ tất cả các dòng có cùng node_id nằm liên tiếp nhau trên ổ đĩa.\nGiảm thiểu Disk Seek: Khi bạn đọc File A, đầu đọc của ổ cứng không phải nhảy qua lại để tìm các mảnh dữ liệu. Nó chỉ cần tìm đến vị trí đầu tiên của node_id và đọc một mạch các slice_number từ 0 đến N.\nLoại bỏ RowID ẩn: Trong SQLite, nếu không có khóa chính cụ thể, nó sẽ tạo một cột rowid ẩn. Việc tự định nghĩa PK giúp tiết kiệm dung lượng và tăng tốc độ truy xuất.",
+  "source": "Viblo"
+}

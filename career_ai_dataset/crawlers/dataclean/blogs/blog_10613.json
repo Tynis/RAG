@@ -1,0 +1,6 @@
+{
+  "title": "Tạo nhanh một dòng chữ bằng SVG",
+  "content": "Đầu tiên, mình sẽ tạo một khung bao bằng thẻ svg như sau:\n<\nsvg\nwidth\n=\n'\n200\n'\nheight\n=\n'\n200\n'\nstyle\n=\n'\nbackground\n:\n#B71C1C\n'\n>\n</\nsvg\n>\nSau đó, mình sẽ gõ nội dung hiện thị bên trong thẻ text, với tọa độ x = 50, y = 24 và kích cỡ chữ 24pt như bên dưới:\n<\nsvg\nwidth\n=\n'\n200\n'\nheight\n=\n'\n200\n'\nstyle\n=\n'\nbackground\n:\n#B71C1C\n'\n>\n<\ntext\nx\n=\n'\n50\n'\ny\n=\n'\n24\n'\nfont-size\n=\n'\n24pt\n'\n>\nI LOVE SVG\n</\ntext\n>\n</\nsvg\n>\nMình sẽ xoay dòng chữ ở góc 45 độ và tùy chỉnh tọa độ để canh chữ vào chính giữa, thay đổi màu chữ như bên dưới:\n<\nsvg\nwidth\n=\n'\n200\n'\nheight\n=\n'\n200\n'\nstyle\n=\n'\nbackground\n:\n#B71C1C\n'\n>\n<\ntext\nx\n=\n'\n50\n'\ny\n=\n'\n18\n'\nfont-size\n=\n'\n24pt\n'\ntransform\n=\n'\nrotate(45)\n'\nfill\n=\n'\n#FFD600\n'\n>\nI LOVE SVG\n</\ntext\n>\n</\nsvg\n>\nBây giờ, bạn có thể tạo một dòng chữ bằng SVG thật dễ dàng!\nNguồn:\nwww.naututs.com",
+  "url": "https://viblo.asia/p/tao-nhanh-mot-dong-chu-bang-svg-gGJ597OxZX2",
+  "source": "Viblo"
+}

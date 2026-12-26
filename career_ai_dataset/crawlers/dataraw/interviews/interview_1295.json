@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn Thuật Toán Và Gợi Ý Cách Trả Lời",
+  "question": "8. Danh sách bỏ qua được sử dụng nhằm mục đích gì?",
+  "answer": "Danh sách bỏ qua là một cấu trúc dữ liệu sử dụng danh sách được liên kết và xác suất để xây dựng các lớp liên kết mới trên danh sách gốc. Một cách để hình dung nó có thể là tưởng tượng về một hệ thống tuyến xe buýt. Mỗi điểm dừng tương ứng với một nút trong danh sách, nhưng có xe buýt chỉ dừng ở một số điểm dừng, tạo ra một tuyến đường tốc hành. Ngược lại, xe buýt thông thường dừng ở mọi điểm.\nQuá trình tạo lớp mới trong danh sách bỏ qua có thể được coi như việc thiết lập các tuyến đường tốc hành. Việc truy cập các nút thường xuyên nhất trở nên hiệu quả, làm cho các tác vụ như chèn hoặc xóa nút trở nên dễ dàng và nhanh chóng hơn so với một số thuật toán khác.\nCấu trúc dữ liệu này mang lại hiệu suất cao cho các thao tác đặc biệt trên các nút thường xuyên được truy cập, giống như việc di chuyển qua các điểm dừng trên một tuyến đường tốc hành.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-thuat-toan/",
+  "source": "Glints Blog"
+}

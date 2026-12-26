@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Golang Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Cách xử lý lỗi trong Golang?",
+  "answer": "Xử lý lỗi (error handling) trong ngôn ngữ lập trình Golang khác với cách xử lý try/catch trong các ngôn ngữ khác. Trong Golang, lỗi được trả về như một giá trị của hàm khi có tình huống không mong muốn xảy ra.\nTrong Golang, kiểu error có một phương thức Error() để trả về thông báo lỗi dưới dạng chuỗi (string). Go cung cấp package error tích hợp sẵn và công khai với hàm New (hàm này yêu cầu thông báo lỗi và trả về error).\nĐối với các ngoại lệ (exceptions), Go cung cấp cơ chế Panic. Khi một hàm gặp Panic, nó sẽ ngay lập tức dừng xử lý, chấm dứt chương trình và giải phóng stack gọi. Việc thông báo lỗi sẽ được trả về khi chương trình kết thúc.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-golang-thuong-gap/",
+  "source": "Glints Blog"
+}

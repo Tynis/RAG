@@ -1,0 +1,6 @@
+{
+  "title": "Viết jsdoc cho một thư viện cũ",
+  "content": "Viết jsdoc cho một thư viện cũ\nĐặt vấn đề\nBạn đang có một thư viện cũ, sau khi chèn script <script src=\"cdn//\"></script> thì bạn có thể sử dụng ngay tiện ích.\nBạn sẽ tìm vào tài liệu của thư viện đó để học cách sử dụng chúng. Nhưng khi lập trình thì không có code suggestion CTRL SPACE được.\nBạn có thể xem hình dưới mình sử dụng momentjs.\nLập trình web ngày nay thì các thư viện đều đã hỗ trợ jsdoc\n@type\nhay typescript sẵn rồi, nhưng chắc vẫn sẽ gặp dự án cũ, code javascript cũ. Bản thân mình đôi khi lại code javascript thuần, không dùng typescript, react, ..., vì khi sử dụng chúng thì ta cần phải build, build có thể lâu, rắc rối cho người mới.\nỞ bài này thì mình sẽ giới thiệu về jsdoc để giải quyết chuyện trên, làm sao để thuận tiện trong khi code.\nDemo project\nCác bạn xem hình bên dưới, ta có thư viện MyLib() nhưng hiện tại không suggestion gì cả\nThêm jsdoc inline\nThêm jsdoc in .d.ts\nImport jsdoc tự động trong vscode\nMỗi khi import .d.ts file lại phải chỉ định đường dẫn tương đối khá mất công ta có thể làm việc này bằng cách thêm thuộc tính types trong package.json\nCode example",
+  "url": "https://viblo.asia/p/viet-jsdoc-cho-mot-thu-vien-cu-GyZJZNlkJjm",
+  "source": "Viblo"
+}

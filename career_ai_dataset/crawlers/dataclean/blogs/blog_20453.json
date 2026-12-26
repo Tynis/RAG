@@ -1,0 +1,6 @@
+{
+  "title": "Gatling JMS Convert message to hex string",
+  "content": "Scala Gatling JMS - Ép kiểu Message về BytesMessage\nĐể ép kiểu dữ liệu Message về BytesMessage, mình dùng hàm sau\ndef convertJmsMessageToBytesMessage(reply: Message) = {\n    reply.asInstanceOf[BytesMessage]\n}\nScala Gatling JMS - convert kiểu Message về hex string\nĐể convert message về hex string, cần làm thêm bước trung gian\nMessage -> BytesMessage -> Array[Byte] -> Hex String\ndef convertJmsMessageToHexString(reply: Message) = {\n    val bytesMessage = reply.asInstanceOf[BytesMessage]\n    val inputBytes = new Array[Byte](bytesMessage.getBodyLength.toInt)\n    bytesMessage.readBytes(inputBytes)\n    bytesMessage.reset()\n    val hexString = inputBytes.map(\"%02X\" format _).mkString\n    hexString\n}",
+  "url": "https://viblo.asia/p/gatling-jms-convert-message-to-hex-string-zXRJ8mNqLGq",
+  "source": "Viblo"
+}

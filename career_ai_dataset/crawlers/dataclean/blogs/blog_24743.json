@@ -1,0 +1,6 @@
+{
+  "title": "Cài Flutter vào Android Studio",
+  "content": "Các bước thể thiết lập Flutter cho Android Studio\nFlutter là gì ?\nFlutter là một Framework để tạo cross - platform native applications sử dụng ngôn ngữ Dart\nIDE nào phù hợp để phát triển Flutter ?\nChúng ta có thể build app với VSCode, IntellịJ Idea và Android studio. Chúng ta cần cài Flutter và Dart vào trong phiên bản này. Tôi thì lại rất quen thuộc với Android Studio. Vì thế tôi cài Flutter vào trong Android Studio.\nThiết lập trên Android Studio.\nMở Android Studio và lựa chọn File -> Setting -> Plugin\nBạn tìm với từ khóa Flutter  sau đó bạn cài Flutter vào trong android studio.\nClick Yes và chờ cho plugin để download\nClick Restart Android Studio và click Restart để kích hoạt plugin vào trong Android Studio.\nCuối cùng\nBạn vào trang web của\nFlutter\nđể tải SDK của Flutter về nhé :\nSau khi khởi động  lại Android Studio, Chúng ta sẽ cùng bắt đầu với \"Start a new Flutter project\"\nỞ bước này bạn giải nén Sdk của bạn vừa tải về , sau đó trỏ đường dẫn tới file đó :\nVà kết quả sau khi mình chạy :",
+  "url": "https://viblo.asia/p/cai-flutter-vao-android-studio-gDVK22kmKLj",
+  "source": "Viblo"
+}

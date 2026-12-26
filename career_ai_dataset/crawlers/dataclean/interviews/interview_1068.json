@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "13. Làm thế nào để tạo HTTP Requests trong Flutter?",
+  "answer": "Đây được đánh giá là một câu hỏi phỏng vấn Flutter nâng cao. Để thực hiện các yêu cầu HTTP trong Flutter, bạn có thể sử dụng gói http, gói này cung cấp các phương thức thuận tiện để thực hiện các hoạt động HTTP. Các bước để thực hiện một yêu cầu HTTP như sau:\nNhập gói http vào dự án Flutter của bạn.\nTạo một chức năng không đồng bộ để xử lý yêu cầu HTTP.\nSử dụng các phương thức của gói http, chẳng hạn như get(), post(), put() hoặc delete(), để gửi yêu cầu HTTP mong muốn.\nXử lý phản hồi không đồng bộ và xử lý dữ liệu trả về khi cần.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

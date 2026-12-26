@@ -1,0 +1,6 @@
+{
+  "title": "Một vài kỹ thuật tạo ra responsive images",
+  "content": "Đã bao giờ bạn gặp phải trường hợp ảnh không fit vừa layout hoặc width, height không như ý muốn? Dưới đây mình sẽ đưa ra một số tips để responsive images ^-^!\n1. Sử dụng thuộc tính \"\nbackground\"\nBackground thực sự hiệu quả với 2 thuộc tính: \"\nbackground-image\n\" và \"\nbackground-size\n\":\nNote: Một chú ý ở đây là bạn chỉ nên dùng trong trường hợp ảnh không chứa nội dung hoặc nội dung là cố định.\n2. Sử dụng thuộc tính\n\"object-fit\"\nTrong trường hợp chúng ta muốn sử dụng phần tử <img> để hiển thị ảnh thì sao. Hèm hèm, \"object-fit\" sẽ là một trong những lựa chọn khá là hay mà bạn nên thử đó.\nNhưng có một chút rắc rối với thuộc tính này đó là nó không làm việc trên IE và một số phiên bản Safari cũ.\n3. Sử dụng một thẻ div bao ngoài\nMột cách khá là đơn giản mà mình cũng khá ưa thích đó là sử dụng một thẻ\nbao ngoài <img> của bạn.\nKết luận:\nTrên đây chỉ là một vài tip nhỏ để responsive image mà bạn có thể tham khảo.",
+  "url": "https://viblo.asia/p/mot-vai-ky-thuat-tao-ra-responsive-images-ByEZkGn2ZQ0",
+  "source": "Viblo"
+}

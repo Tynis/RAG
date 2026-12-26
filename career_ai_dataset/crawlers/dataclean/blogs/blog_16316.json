@@ -1,0 +1,6 @@
+{
+  "title": "TIP: Cách khắc phục lỗi không gõ được Tiếng Việt trong ứng dụng Slack trên Ubuntu",
+  "content": "Như tiêu đề, nếu bạn nào đang gặp tình trạng không gõ được Tiếng Việt trong ứng dụng Slack / Telegram trong môi trường Ubuntu thì có thể tham khảo cách này để khắc phục nhé!\nIssue\nTrường hợp lỗi của mình như này:\nMình cài đặt Slack thông qua Ubuntu Software (Snap) - Ubuntu 18.04\nHoàn tất quá trình đăng nhập\nMở một channel lên và gõ:\n\"Em ddang lafm gif thees?\"\nKết quả hiển thị trong khung chat:\n\"Em ddagn lafm gif thees?\"\nthay vì\n\"Em đang làm gì thế?\"\nSolution\nCách mình đã thực hiện để khắc phục là gỡ đi cài lại bằng file DEB như sau:\nMở Ubuntu Software\nTìm app Slack và nhấn \"Remove\" để gỡ cài đặt\nTruy cập trang Download của Slack:\n\nNhấn nút\n\"Download .DEB app\"\nđể tải file cài dạng\n*.deb\nMở file\n.deb\nvừa tải lên và nhấn nút\nInstall\nKết quả\nMình đã gõ được Tiếng Việt trở lại rồi này!",
+  "url": "https://viblo.asia/p/tip-cach-khac-phuc-loi-khong-go-duoc-tieng-viet-trong-ung-dung-slack-tren-ubuntu-3P0lP864lox",
+  "source": "Viblo"
+}

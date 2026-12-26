@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/huong-dan-chuyen-mau-radial-trong-svg-Ljy5VPybZra",
+  "title": "Hướng dẫn chuyển màu radial trong SVG",
+  "content": "Đầu tiên, mình sẽ tạo một khung bao bằng thẻ <svg> như sau:\n<\nsvg\nwidth\n=\n\"\n300\n\"\nheight\n=\n\"\n200\n\"\nstyle\n=\n\"\nbackground\n:\ncyan\n\"\n>\n</\nsvg\n>\nSau đó, mình sẽ tạo hình oval bằng thẻ <ellipse/> và di chuyển hình đến vị trí trung tâm:\n<\nsvg\nwidth\n=\n\"\n300\n\"\nheight\n=\n\"\n200\n\"\nstyle\n=\n\"\nbackground\n:\ncyan\n\"\n>\n<\nellipse\ncx\n=\n'\n150\n'\ncy\n=\n'\n100\n'\nrx\n=\n'\n100\n'\nry\n=\n'\n50\n'\n/>\n</\nsvg\n>\nTiếp theo, mình sẽ tạo hiệu ứng Radial Gradient bằng thẻ linearGradient. Từ thẻ ellipse mình sẽ thêm thuộc tính [ fill=’url(#id)’ ] liên kết với thẻ linearGradient:\n<\nsvg\nwidth\n=\n\"\n300\n\"\nheight\n=\n\"\n200\n\"\nstyle\n=\n\"\nbackground\n:\ncyan\n\"\n>\n<\nradialGradient\nid\n=\n'\ngrad1\n'\n>\n<\nstop\noffSet\n=\n'\n0%\n'\nstop-color\n=\n'\nlime\n'\n/>\n<\nstop\noffSet\n=\n'\n100%\n'\nstop-color\n=\n'\ngreen\n'\n/>\n</\nradialGradient\n>\n<\nellipse\ncx\n=\n'\n150\n'\ncy\n=\n'\n100\n'\nrx\n=\n'\n100\n'\nry\n=\n'\n50\n'\nfill\n=\n'\nurl(#grad1)\n'\n/>\n</\nsvg\n>\nBây giờ, bạn có thể tạo ra hiệu ứng chuyển màu radial trong SVG thật dễ dàng!\nNguồn:\nwww.naututs.com",
+  "source": "Viblo"
+}

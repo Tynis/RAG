@@ -1,0 +1,6 @@
+{
+  "title": "Big 4 Là Gì? Sức Hút Của Big 4 Đối Với Giới Trẻ Hiện Nay",
+  "content": "{{ row.Answer_Title }} \n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{  row.Answer_Title }}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.tsp_result_percent}} %\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.Answer_Votes}}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{row.Answer_Votes}} ( {{row.tsp_result_percent}} % )\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{ tsp_result_no }}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.tsp_result_percent}} %\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{row.Answer_Votes}}\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t{{row.Answer_Votes}} ( {{row.tsp_result_percent}} % )\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t{{ tsp_result_no }}",
+  "url": "https://glints.com/vn/blog/big-4-la-gi/",
+  "source": "Glints Industry Insights"
+}

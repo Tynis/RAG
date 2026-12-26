@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "6. Ý nghĩa của quản lý trạng thái (state management) trong .NET là gì?",
+  "answer": "Quản lý trạng thái đề cập đến khả năng ứng dụng duy trì trạng thái hoặc dữ liệu liên quan đến tương tác của người dùng. Trong ngữ cảnh của .NET, quản lý trạng thái là rất quan trọng đối với các ứng dụng web cần lưu giữ dữ liệu cụ thể của người dùng qua nhiều yêu cầu. Các kỹ thuật như trạng thái phiên, trạng thái xem và cookie thường được sử dụng để quản lý trạng thái hiệu quả.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

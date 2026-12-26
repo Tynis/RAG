@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn Python Phổ Biến Nhất",
+  "question": "5. Bạn hiểu gì về Packages và Modules trong Python?",
+  "answer": "Packages Python và Modules Python là hai cơ chế cho phép lập trình mô-đun trong Python. Mô-đun hóa có một số lợi thế –\nTính đơn giản: Làm việc trên một mô-đun duy nhất giúp bạn tập trung vào một phần tương đối nhỏ của vấn đề hiện tại. Điều này làm cho việc phát triển dễ dàng hơn và ít bị lỗi hơn.\nKhả năng bảo trì: Các mô-đun được thiết kế để thực thi các ranh giới logic giữa các miền vấn đề khác nhau. Chúng được viết theo cách làm giảm sự phụ thuộc lẫn nhau nên có khả năng các sửa đổi trong một mô-đun và ảnh hưởng đến các phần khác của chương trình.\nKhả năng sử dụng lại: Các chức năng được xác định trong một mô-đun có thể dễ dàng được sử dụng lại bởi các phần khác của ứng dụng.\nPhạm vi: Các mô-đun thường xác định một không gian tên riêng biệt, giúp tránh nhầm lẫn giữa các mã định danh từ các phần khác của chương trình.\nNói chung, các mô-đun chỉ đơn giản là các tệp Python có phần mở rộng .py và có thể có một tập hợp các hàm, lớp hoặc biến được xác định và triển khai. Chúng có thể được nhập và khởi tạo một lần bằng cách sử dụng câu lệnh nhập. Nếu cần một phần chức năng, hãy nhập các lớp hoặc hàm cần thiết bằng cách sử dụng from foo import bar.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-python/",
+  "source": "Glints Blog"
+}

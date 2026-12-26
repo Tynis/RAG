@@ -1,0 +1,6 @@
+{
+  "title": "Một số hàm siêu hay của CSS bạn nên biết",
+  "content": "Trong bài viết này mình sẽ giới thiệu về đến các bạn một số hàm siêu hay của CSS.\n1. Attr()\nattr()\nlà một hàm rất tốt để giúp chúng ta có để tận dụng việc custom data attributes.\nchúng ta hãy cùng thực hiện ví dụ theo mẫu code sau :\n<\ndiv\nclass\n=\n\"\nthumbnail\n\"\nhref\n=\n\"\n#\n\"\ndata-title\n=\n\"\n...\n\"\ndata-description\n=\n\"\n...\n\"\n>\n<\nimg\nsrc\n=\n\"\nimg.jpg\n\"\nalt\n=\n\"\nAttr\n\"\n/>\n</\ndiv\n>\n.thumbnail::after\n{\ncontent\n:\nattr\n(\ndata-title\n)\n;\n...\n}\nkết quả sẽ như sau:\n2. CSS counters\nĐây không phải là một tính năng phổ biến của CSS nhưng nó lại làm được những thứ khá hay ho mà hầu hết các trình duyệt hiện nay đều hỗ trợ.\nHãy xem ví dụ sau:\n3. calc()\nTrong bài này mình sẽ áp dụng calc() với Aligning\nposition: fixed\n.\nhãy xem demo sau:\nKết luận\nNhư vậy trong bài này mình đã giới thiệu đến các bạn một vài hàm khá hữu ích trong CSS. cảm ơn các bạn đã đọc.\ntham khảo:",
+  "url": "https://viblo.asia/p/mot-so-ham-sieu-hay-cua-css-ban-nen-biet-OeVKBOn0ZkW",
+  "source": "Viblo"
+}

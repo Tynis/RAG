@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "14. Uỷ quyền (delegation) được sử dụng trong .NET như thế nào?",
+  "answer": "Ủy quyền trong .NET đề cập đến quá trình gán trách nhiệm xử lý một tác vụ hoặc sự kiện cụ thể cho một đối tượng hoặc phương thức khác. Nó cho phép khớp nối lỏng lẻo và mô đun hóa trong thiết kế phần mềm. Có thể đạt được sự ủy nhiệm thông qua các trình xử lý sự kiện, phương thức gọi lại hoặc việc sử dụng các đại biểu, là các con trỏ hàm an toàn kiểu.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

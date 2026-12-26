@@ -1,0 +1,6 @@
+{
+  "title": "[Homelab] #23 Vercel cho Blog để tạo một Failover - Viblo",
+  "content": "Lại là một bài nữa ở tầng PaaS. Bài sau chắc là sẽ có Hybrid Cloud.\nKhoảng một năm trước, mình đã từng Deploy Blog lên trên Vercel một lần. Nhưng lần đó nhìn nhiều thứ ngộp quá nên cũng chỉ dừng lại ở đây.\nThế thì hôm nay sẽ tiếp tục chiếc cày năm ấy tôi để lại.\nBắt đầu Setup lại Vercel\nTính ra ngày trước nhìn chẳng hiểu cái mô tê gì, toàn làm lung tung. Giờ chỉ cần nhìn vào, chưa tới 5 phút là biết vấn đề nằm ở cách chọn Root Directory.\nLúc trước là để ở thư mục\n/BrokenWorld\n, cái repo của mình bị đệ quy hẳn 1 lần ạ.\nThêm cỡ 10 phút nữa là setup xong luôn website Vercel\nTrỏ CNAME về Vercel\nĐang trong lúc hớn hở chuẩn bị thêm một cái CNAME dẫn từ domain của mình về Vercel thì\nAn A, AAAA, or CNAME record with that host already exists. For more details, refer to <\nQuéo quèo, thì do mình đã trỏ A record về hosting của Cloudfly trước đó rồi, làm cái này nữa thì không được phép. Coi như ước mơ Failover đi tong\nMission Failed\nNgoài ra thì trong lúc làm thì gặp một số lỗi liên quan đến NodeJs trong gói build của bên hosting vì update lên Hexo 8.0.0 nên không tương thích với NodeJs 18 => Sửa file build lên NodeJs 20 là đẹp.",
+  "url": "https://viblo.asia/p/homelab-23-vercel-cho-blog-de-tao-mot-failover-3RL1BBGpVao",
+  "source": "Viblo"
+}

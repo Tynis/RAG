@@ -1,0 +1,7 @@
+{
+  "post_title": "[Thắc mắc] Việc làm liên quan đến robotics",
+  "post_content": "S1mple_\nSenior Member\nApr 14, 2025\n#1\nHi các bác. Em muốn hỏi là tìm việc làm liên quan đến điều khiển, lập trình robot tại Việt Nam hiện tại thì cần những kĩ năng nào ạ?\n\nVà ứng dụng của robot trong thực tế ra sao? Em chỉ thấy tay máy thì dùng nhiều trong công nghiệp còn mobile robot thì chủ yếu là RnD\n\nCơ hội việc làm có nhiều không ạ?",
+  "comment": "lastheaven\nSenior Member\nApr 18, 2025\n#7\nMảng robotic thì triển vọng rất lớn (ở nước ngoài), VN thiếu đầu tư nên chả ra đâu vào đâu, h cả thế giới đang chạy đua robot hình người còn VN thì lẹt đẹt cái động cơ AC servo còn làm chưa được thì làm robot kiểu gì, e học để xài robot của nước ngoài thì còn dùng được. Mấy công ty robotic ở VN đa phần đi theo hướng mobile robot do nó dễ tiếp cận hơn robot CN nhưng thực sự thì ứng dụng ko nhiều (đa phần toàn là kiểu công ty giải pháp, mua đồ của nc ngoài rồi build lại ứng dụng).\n\nKiến thức thì e tập trung vào embedded là chính, tìm hiểu về ROS 2 để build giải pháp, ứng dụng khá ổn\n \nReactions:\nS1mple_",
+  "url": "https://voz.vn/t/thac-mac-viec-lam-lien-quan-den-robotics.1090203/",
+  "source": "VOZ Tuyển dụng"
+}

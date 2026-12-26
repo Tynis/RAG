@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "Các giai đoạn khác nhau của React component là gì?",
+  "answer": "Có bốn giai đoạn khác nhau trong vòng đời của thành phần React. Chúng bao gồm:\nKhởi tạo: Trong giai đoạn này, thành phần React sẽ chuẩn bị bằng cách thiết lập các đạo cụ mặc định và trạng thái ban đầu cho cuộc hành trình khó khăn sắp tới.\nGắn kết: Gắn kết đề cập đến việc đưa các phần tử vào DOM của trình duyệt. Vì React sử dụng VirtualDOM, nên toàn bộ DOM của trình duyệt hiện đã được hiển thị sẽ không được làm mới. Giai đoạn này bao gồm các phương thức vòng đời componentWillMount và componentDidMount.\nĐang cập nhật: Trong giai đoạn này, một thành phần sẽ được cập nhật khi có sự thay đổi về trạng thái hoặc props của một thành phần. Giai đoạn này sẽ có các phương thức vòng đời như componentWillUpdate, shouldComponentUpdate, render và componentDidUpdate.\nNgắt kết nối: Trong giai đoạn cuối cùng này của vòng đời thành phần, thành phần sẽ bị xóa khỏi DOM hoặc sẽ được ngắt kết nối khỏi DOM của trình duyệt. Giai đoạn này sẽ có phương thức vòng đời được đặt tên là componentWillUnmount.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

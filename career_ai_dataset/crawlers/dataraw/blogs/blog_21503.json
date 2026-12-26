@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/custom-selectbox-jquery-07LKXee8ZV4",
+  "title": "Custom selectbox jquery",
+  "content": "Giới thiệu\nCác bạn làm frontend chắc chắn đã gặp những design selectbox dạng dropdown khác với UI mặc định của trình duyệt.\nĐể đáp ứng thì css là không đủ trong nhiều trường hợp, mình sẽ giới thiệu cách custom = jquery\nLý thuyết\nNguyên lý rất đơn giản, mình sẽ ẩn cái select mặc định đi = css,\nsau đó vẽ 1 cái UI dạng form input (mask) để hiển thị value selected, và vẽ 1 cái ul li là dropdown các option của select.\nKhi click vào form input mask, dùng jquery để show dropdown options, khi select options thì đóng dropdown đồng thời set value cho select thật + hiển thị value lên input mask.\nCode",
+  "source": "Viblo"
+}

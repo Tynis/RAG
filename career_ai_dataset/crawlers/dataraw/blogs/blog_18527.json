@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/techtalk-06-rest-api-design-Ny0VGRwpLPA",
+  "title": "TechTalk 06: REST API Design",
+  "content": "REST API là khái niệm chắc hẳn quá đỗi quen thuộc đối với tất cả mọi người rồi. Buổi TechTalk của group System Design VN sẽ trao đổi thêm về:\nTư tưởng khi design\nNhững conventions thường bị vi phạm\nCase Study: Yêu cầu thiết kế API export dữ liệu ở dưới DB và ghi ra file ~500MB. Và một số case study khác.\nCách viết tài liệu cho REST API đúng và đủ\nCác bạn xem chi tiết tại đây nhé\nVideo\nSource:\nhttps://youtu.be/y0KvnoVnqjA\nSlides\nSource:\nhttps://bit.ly/rest-api-design-slides\nREST API Document\nDocument Link\nNếu mọi người thấy hay thì cho mình xin 1 upvote 🔼 và share nhé.\nCám ơn mọi người rất nhiều 🙏\n📚️ Ronin Engineer:\nhttps://ronin-engineer.github.io/register-post\n🏢 System Design VN:\nhttps://fb.com/groups/systemdesign.vn",
+  "source": "Viblo"
+}

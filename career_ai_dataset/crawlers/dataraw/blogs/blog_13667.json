@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/tung-buoc-hoc-vue2-tap-7-OeVKBMeA5kW",
+  "title": "Từng bước học Vue2 Tập 7",
+  "content": "Giới thiệu cơ bản về Vue 2\nChào mừng các bạn đã quay trở lại với series Từng bước học Vue2 tập 7.\nHôm nay chúng ta sẽ tiêp tục bài học về Component ở tập trước.\nHiện tại chúng ta đang dùng nhiều cặp thẻ <task> để hiển thị nhưng như thế thì trông lại không đẹp 1 chút nào, để trông code đẹp hơn cũng là nhanh tiện chúng ta sẽ thay đổi 1 chút. Đầu tiên ở file index.html chúng ta sẽ thay các thẻ task bằng 1 cặp thẻ task-list\nCòn ở file main.js chúng ta sẽ thêm vào 1 component task-list và data như sau.\nVề phần template ở task-list cũng cần thay đổi 1 chút\nGiờ cũng chuyển qua trình duyệt\nKhông có gì hiển thị cả, cùng bật sang Inspect để xem lỗi\nLỗi trên có thể hiểu là với mỗi template ở trong component thì cần 1 single root element. Vậy đơn giản chúng ta thay đổi 1 chút như sau\nVà kết quả sẽ có\nOkie, bài học hôm nay cũng dừng lại ở đây, vào tập tiếp theo mình sẽ giới thiệu đến các bạn 1 loại Component khác, cùng đón chờ nhé\nHẹn gặp lại các bạn vào bài tiếp theo trong Series nhé !!!!",
+  "source": "Viblo"
+}

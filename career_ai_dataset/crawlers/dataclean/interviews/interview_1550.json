@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Cookie là gì? Làm thế nào để tạo cookie trong PHP?",
+  "answer": "Cookie là một bản ghi nhỏ mà máy chủ cài đặt trên máy tính của khách hàng. Chúng lưu trữ dữ liệu về người dùng trên trình duyệt. Nó được sử dụng để xác định người dùng và được nhúng vào máy tính của người dùng khi họ yêu cầu một trang cụ thể.\nSau khi xác minh danh tính của người dùng ở dạng mã hóa, cookie sẽ duy trì phiên đăng nhập được tạo ở phía sau. Nó phải nằm trong trình duyệt của máy. Bạn chỉ có thể lưu trữ các chuỗi  values not object vì bạn không thể truy cập bất kỳ đối tượng nào trên trang web hoặc ứng dụng web.\nTheo mặc định, cookie là URL cụ thể. Ví dụ, các cookie của Gmail không được Yahoo hỗ trợ và ngược lại. Cookie là tạm thời và tạm thời theo mặc định. Mỗi trang chứa 20 cookie có thể được tạo trong một trang web hoặc ứng dụng web. 50 byte là kích thước ban đầu của cookie và 4096 byte là kích thước tối đa của cookie.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}

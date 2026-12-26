@@ -1,0 +1,6 @@
+{
+  "title": "#1 Khởi tạo Project - Tạo một API đơn giản bằng ASP.NET CORE 5",
+  "content": "Tổng quan\nHiện mình đang làm một dự án trên công ty và API được viết bằng\nASP.NET\nCore. Thấy tạo API trong\nASP.NET\nkhá hay nên làm series này chia sẻ cho ae.\nMình sẽ cố gắng chia sẻ cho ae cách tạo API, phân chia layer, sử dụng validate, entity framework,... trong\nASP.NET\nCore\nNội dung\nĐầu tiên hãy vào Visual Studio (của mình đang dùng VS 2019), khởi tạo một project mới. Tìm đến\nASP.NET Core Web API\nnhư trong hình và chọn\nNext\nTiếp theo hãy đặt tên cho project và chọn\nNext\nTiếp theo chọn\n.NET 5 (.NET Core 5)\nvà tích chọn\nEnable OpenAPI Support\n(Khi tích chọn, Swagger sẽ được thêm vào để tự động gen docs API)\nCuối cùng click\nCreate\nTiếp theo hãy chạy thử: Nhấn\nCtrl + Shift + B\nđể build project sau đó nhấn\nCtrl + F5\nđể chạy project (chạy không Debug). Hoặc có thể nhấn\nCtrl + F5\nluôn cũng được (project sẽ tự động build khi và chạy)\nVậy là khởi tạo xong một project API sử dụng .NET Core 5\nTổng kết\nBài tiếp theo mình sẽ hướng dẫn các bạn cách tạo ra một controller trong .NET Core\nCode phần 1:",
+  "url": "https://viblo.asia/p/1-khoi-tao-project-tao-mot-api-don-gian-bang-aspnet-core-5-Do7543bQlM6",
+  "source": "Viblo"
+}

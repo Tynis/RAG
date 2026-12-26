@@ -1,0 +1,6 @@
+{
+  "title": "Iris Data Analysis và Machine Learning (Python)",
+  "content": "Bài viết này sẽ hướng dẫn các bạn sử dụng Machine Learning để áp dụng các thuật toán classications lên tập dữ liệu mẫu Iris\nCác bạn có thể download dataset Iris này từ trang web của UCI\n\nHoặc trong thư viện sklearn cũng có luôn bộ dữ liệu này rồi.\nTrong bài viết này mình sẽ dùng cách download chay các bạn nhé.\nLấy dữ liệu\nSummary của dataset\nÁp dụng các Classication model khác nhau\nImport thư viện cần thiết\nTách dữ liệu thành các biến độc lập và không độc lập\nSau đó tách bộ dữ liệu thành 2 phần Training set và Test set\nSử dụng Logistic Regression\nDùng thuật toán Naive Bayes, ta được độ chính xác 96,67%\nDùng thuật toán SVC ta được độ chính xác 100%\nDùng thuật toán K láng giềng gần nhất được độ chính xác 100%\nDùng cây quyết định ta được độ chính xác 100%\nTrên đây ta đã dùng bộ dữ liệu Iris để thử nghiệm một số thuật toán phân loại dữ liệu, kiến thức chỉ ở mức cơ bản thôi, từ đây, các bạn áp dụng lên một số bộ dữ liệu phức tạp hơn thử xem nhé.\nNguồn tham khảo:",
+  "url": "https://viblo.asia/p/iris-data-analysis-va-machine-learning-python-QpmleEymlrd",
+  "source": "Viblo"
+}

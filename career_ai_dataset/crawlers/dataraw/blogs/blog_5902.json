@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/live-edit-style-tag-with-contenteditable-3P0lPQAm5ox",
+  "title": "Live edit style tag with contentEditable",
+  "content": "Chúng ta có thể set script tags và styles tags thành các kiểu display khác nhau, đặc biệt là\ndisplay: block\n,  bằng cách này chúng ta có thể chỉnh sửa css inline với thuộc tính contentEditable. Điều đó có nghĩa là chúng ta có thể nhìn thấy những thay đổi trực tiếp trên trình duyệt khi chúng ta thực hiện việc chỉnh sửa.\nVí dụ:\nNhìn rất lạ, nhưng nó thực sự hoạt động được, chỉ cần set block cho tag style và add thêm thuộc tính contenteditable:\n<p>content goes here</p>\n\n<style contenteditable>\n  p {\n    color: black;\n  }\n</style>\nstyle {\n  display: block;\n}\nVậy tại sao chúng ta lại làm điều này, nó có thật sự hữu dụng và thực tế, mục đích của nó là gì...\nTừ cá nhân tôi nhận thấy việc này sẽ có ích trong nhưng demo nhỏ về hướng dẫn và giải thích các thuộc tính css mà ko cần phải switch qua lại, ngoài ra thì tôi cũng không nghĩ ra ideal nào khác.\nTuy nhiên,  liên quan tới live edit style như thế này, có một pen rất thú vị về nó mà tác giả là jakealbaugh  (\nhttp://jakealbaugh.com/\n):\nTham khảo:\nhttps://css-tricks.com/did-you-know-that-style-and-script-tags-can-be-set-to-display-block/",
+  "source": "Viblo"
+}

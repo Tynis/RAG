@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/homelab-19-cai-dat-apache-guacamole-pPLkNN3ZJRZ",
+  "title": "[Homelab] #19 Cài đặt Apache Guacamole - Viblo",
+  "content": "Tôi thử tìm một số chỗ trên Google, bắt đầu với chỉ mỗi\nGuacamole\nthì nó ra toàn món ăn. Nhưng mà search\ncách cài guacamole\nthì lại ra\nWebsite của anh Thuận Bùi\n. Có vẻ như con đường anh đi để lại lối đi quá lớn cho em. Rất luôn tôn trọng anh vì đã luôn truyền cảm hứng cho em.\nBài này cũng sẽ viết về nó, nhưng mà là cách mà mình đã cài thông qua\nLXC PVE Script Helper\nCài đặt Apache Guacamole\nbash -c \"$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/ct/apache-guacamole.sh)\"\nCopy cái này cho vào Shell của PVE là xong.\nLưu ý và cấu hình\nTài khoảng Admin và Password mặc định sẽ như thế này\nCó một lưu ý nhỏ là đừng thắc mắc vì sao vào lại thấy Tomcat nhé\nVì phải thêm\n/guacamole\nnữa mới vào dashboard của guacamole\nDo đó khi thiết lập Cloudflared thì cũng phải thiết lập đoạn Path có\n/guacamole\nCòn đoạn đổi pass các thứ thì nhờ bạn qua bên\nanh Thuận Bùi\nđọc mục III, chứ mình cũng lười chép lại lắm.\nXong rồi đó",
+  "source": "Viblo"
+}

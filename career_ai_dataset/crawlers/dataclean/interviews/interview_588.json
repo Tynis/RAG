@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "16. HTML tags và elements có giống nhau không?",
+  "answer": "Trong HTML, các tags và elements có liên quan chặt chẽ với nhau nhưng không hoàn toàn giống nhau:\nHTML tags: Thể hiện cấu trúc đánh dấu và được biểu thị bằng dấu ngoặc nhọn (< và >). Chúng xác định phần đầu và phần cuối của các phần tử HTML.\nHTML elements: Bao gồm thẻ mở, nội dung và thẻ đóng. Chúng bao gồm các thẻ và nội dung chúng bao quanh, tạo thành các khối xây dựng của tài liệu HTML.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

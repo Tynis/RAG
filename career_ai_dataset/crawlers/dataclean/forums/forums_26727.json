@@ -1,0 +1,7 @@
+{
+  "title": "Vừa đi phỏng vấn Fresher Fullstack Developer",
+  "context": "Nay em vừa đi phỏng vấn vị trí Fresher Fullstack Developer ở một công ty startup. Em khá bất ngờ khi được hỏi những câu như là:\n\nSo sánh Redis với Memcached\nSo sánh Kafka với RabbitMQ\nCách tối ưu câu lệnh FullText\nNgoài tối ưu query bằng đánh index ra còn cách nào khác không\nNgoài các câu đó ra đối với em là khó, thì em không nhận được các câu hỏi khác bên Frontend. Có vì như trình độ của em hiện tại kém hơn nhiều so với mặt bằng chung Fresher Fullstack Developer hiện tại.",
+  "comment": "Meoram\nJunior Member\nMar 1, 2025\n#18\nCho mình xin đáp án câu 3, 4. câu 2 chắc rabbit là queue base còn kafka là theo kiểu log (disk) base đúng không? Một thằng push một thằng pull, đủ chưa nhỉ?",
+  "url": "https://voz.vn/t/vua-di-phong-van-fresher-fullstack-developer.1073169/",
+  "source": "VOZ Tuyển dụng"
+}

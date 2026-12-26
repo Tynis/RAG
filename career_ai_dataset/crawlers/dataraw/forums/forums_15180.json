@@ -1,0 +1,7 @@
+{
+  "post_title": "Có nên chọn theo Data Engineer không",
+  "post_content": "ngarecuocdoi_09\nSenior Member\nFeb 10, 2024\n#1\nEm chào mọi người,\n\nCác tiền bối cho em lời khuyên xem nên theo cái mình đang mạnh là Android hay chuyển hướng dần sang Data Engineer (hiện tại em đang có kiến thức SQL cơ bản, RDBMS, Java, Linux cơ bản) ạ?\n\nEm cảm ơn mọi người đã đọc!!\n \nLast edited: Apr 19, 2024\nReactions:\ntrinhtrang22",
+  "comment": "hieu_hieu\nSenior Member\nApr 19, 2024\n#19\naml.a1 said:\nHi bạn, mình đang làm DE ở Viettel, mảng mình đang làm chủ yếu toàn viết luồng SQL, đảm bảo luồng chạy hằng ngày ok, xong viết thêm luồng etc. Xử lý dữ liệu lớn thì với SQL thì cũng chỉ có vài mấy cái kỹ thuật như chia partition với cả tránh join bảng to linh tinh (sợ query dốt chết production hỏi team trước, mà chết production thì xin quyền restart lại cụm). DevOps thì mình chỉ cầm cụm test nên khó thì cứ restart lại ứng dụng. Cơ bản chuyên môn DE thì sẽ là mỗi cái 1 tí, nhưng mà chủ yếu là DATA nhé bạn, các loại xung quanh DATA chứ còn các cái khác (dev, devops, AI/ML, ...) thì ít quan trọng hơn là data.\nĐể join vào Viettel thì có khó không ạ, em tháng 7 này mới ra trường ạ",
+  "url": "https://voz.vn/t/co-nen-chon-theo-data-engineer-khong.919197/",
+  "source": "VOZ Tuyển dụng"
+}

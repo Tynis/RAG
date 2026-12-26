@@ -1,0 +1,6 @@
+{
+  "title": "YOLO3 Object Detection",
+  "content": "Nội dung\nTrong bài này mình không đi vào lý thuyết mà hướng dẫn sử dụng luôn pre-trained model YOLO v3 có sẵn để thực hiện phát hiện vật thể trong ảnh và video.\nĐối với bài này chúng ta cần tải 3 file sau:\ncoco.names: chứa tên các class mà YOLO được huấn luyện\nlink\nyolov3.cfg: configuration file chứa các cài đặt cho YOLO\nlink\nyolov3.weights: các pre-trained weights\nlink\nCác bước chính khi triển khai pre-trained YOLO v3:\nLoad model (cần file weights và configuration)\nLoad ảnh, tiền xử lý trước khi đưa vào model\nLấy tên các output layers, dựa vào đây chúng ta sẽ xác định được các bounding boxes, loại bỏ bớt các bouding box có confidence nhỏ\nThực hiện Non-max suppression để loại bỏ các bounding boxes chồng chập\nVẽ các bounding boxes và confidence lên ảnh.\nCác bạn có thể xem code chi tiết ở github của mình\nYOLO3 Object Detection\nNhược điểm của YOLO v3:\nKhó phát hiện được các vật thể nhỏ (Faster RCNN làm rất tốt nhưng lại chậm)\nKhó xử lý các vật thể sát nhau",
+  "url": "https://viblo.asia/p/yolo3-object-detection-YWOZrVgEZQ0",
+  "source": "Viblo"
+}

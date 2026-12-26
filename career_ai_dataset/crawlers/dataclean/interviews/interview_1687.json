@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Eager và Lazy loading là gì?",
+  "answer": "Eager loading là chiến lược tải mô-đun mặc định. Các mô-đun tính năng trong phần tải Eager được tải trước khi ứng dụng bắt đầu. Điều này thường được sử dụng cho các ứng dụng kích thước nhỏ.\nLazy loading tự động tải các mô-đun tính năng khi có yêu cầu. Điều này làm cho ứng dụng nhanh hơn. Nó được sử dụng cho các ứng dụng lớn hơn, nơi không yêu cầu tất cả các mô-đun khi bắt đầu ứng dụng.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

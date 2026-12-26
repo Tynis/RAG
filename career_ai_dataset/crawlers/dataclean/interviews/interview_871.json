@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn API Testing Phổ Biến Nhất",
+  "question": "14. Các bug phổ biến trong API Testing là gì?",
+  "answer": "Một số bug phổ biến trong API Testing bao gồm:\nChức năng API trùng lặp hoặc thiếu\nKhông xử lý các trường hợp kiểm tra tiêu cực\nKhông xử lý được tải trọng hoặc căng thẳng tăng đột ngột\nĐộ tin cậy của hành vi ứng dụng\nKhông thể xử lý các yêu cầu một cách an toàn\nLỗi chưa thực hiện\nHiệu suất kém\nCác vấn đề trong đa luồng\nPhản hồi lỗi không chính xác\nMã trạng thái không phù hợp",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-api-testing/",
+  "source": "Glints Blog"
+}

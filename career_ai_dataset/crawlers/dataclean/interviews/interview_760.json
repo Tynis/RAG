@@ -1,0 +1,7 @@
+{
+  "category": "Chia Sẻ Kinh Nghiệm Phỏng Vấn Fresher FPT & Các Cơ Hội Việc Làm Cực “Hot”",
+  "question": "Bạn có thể giải thích các nguyên tắc chính của lập trình hướng đối tượng không?",
+  "answer": "Trả lời:\n“Lập trình hướng đối tượng dựa trên bốn nguyên tắc chính: encapsulation, inheritance, polymorphism, và abstraction.\nEncapsulation cho phép dữ liệu và phương thức được nhóm lại với nhau trong các đối tượng, đảm bảo an toàn dữ liệu và tổ chức mã.\nInheritance cho phép tạo các lớp mới dựa trên các lớp hiện có, kế thừa các thuộc tính và hành vi của chúng.\nPolymorphism cho phép các đối tượng thuộc các loại khác nhau được coi là đối tượng của một siêu lớp chung.\nAbstraction tập trung vào việc ẩn các chi tiết không cần thiết và chỉ hiển thị thông tin cần thiết để đơn giản hóa các hệ thống phức tạp.”",
+  "url": "https://glints.com/vn/blog/kinh-nghiem-phong-van-fresher-fpt/",
+  "source": "Glints Blog"
+}

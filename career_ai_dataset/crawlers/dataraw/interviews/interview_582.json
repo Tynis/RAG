@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "10. CSS Preprocessor là gì?  Sass, Less, Stylus là gì và tại sao lại sử dụng chúng?",
+  "answer": "CSS Preprocessor hay bộ tiền xử lý CSS là ngôn ngữ kịch bản mở rộng khả năng của CSS. Chúng cho phép sử dụng các biến, mixin, quy tắc lồng nhau và các tính năng nâng cao khác, giúp mã CSS dễ bảo trì và hiệu quả hơn. Sass, Less và Stylus là các bộ tiền xử lý CSS phổ biến biên dịch thành cú pháp CSS tiêu chuẩn.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Tối giản mã 2: Dư thừa Boolean",
+  "content": "Kiểm tra các nguyên tắc của mã tối giản trong phần\ngiới thiệu thử thách đầu tiên\n.\nThử thách\nViết hàm trả về chuỗi\n\"even\"\nnếu số nguyên đã cho là chẵn và chuỗi\n\"odd\"\nnếu là số lẻ.\nGợi ý:\nChuyển đổi boolean hoặc thứ gì đó bản chất là boolean trở thành boolean là không cần thiết.\nVí dụ:\nlet bool = Boolean(x < 4)\nreturn bool === true\nTương đương với:\nreturn x < 4\nCác so sánh\n<, <=, ===, !==, >=, >\nsẽ luôn dẫn đến giá trị boolean, do đó việc sử dụng hàm\nBoolean()\nlà hoàn toàn không cần thiết.\nbool === true\nlà dư thừa, vì nó sẽ luôn trả về\nbool\n.\nĐể lấy nghịch đảo\nbool\n, chúng ta có thể sử dụng\nbool === false\n.  Tuy nhiên, một cách đơn giản hơn nhiều để làm điều này là\n!bool\n.\nĐể duy trì khả năng dễ đọc, hãy tránh khai báo các biến không cần thiết.\nChú ý:\nKhả năng dễ đọc thực sự là một khái niệm chủ quan.  Chúng ta cùng thảo luận nhé!  Hãy để lại ý kiến của bạn trong bình luận.",
+  "url": "https://viblo.asia/p/toi-gian-ma-2-du-thua-boolean-vyDZORYdKwj",
+  "source": "Viblo"
+}

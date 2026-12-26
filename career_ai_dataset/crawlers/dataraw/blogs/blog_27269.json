@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/create-app-covid-19-use-reactjs-eW65G47RKDO",
+  "title": "Create app covid-19 use Reactjs",
+  "content": "Chào các bạn hôm nay mình sẽ chia sẻ với các bạn một app covid-19, để mọi người cùng tham khảo, tính năng của App này chỉ đơn giản là show số liệu về dịch Covid của các nước trên thế giới như: Số người tử vong, phục hồi, số người mắc bệnh và có biểu đồ biểu thị.\nBạn sẽ học được?\nCách triễn khai một cấu trúc thư mục đơn giản\nCall Api\nLàm việc với Reactjs basic\nLàm việc với Chartjs basic\nApi thì mình lấy trên mạng và tiến hành call Api đổ dữ liệu ra, giao diện thì mình cũng tự code lại trên Youtube, bạn nào mới học về Reactjs cũng có thể sử dụng để nghiên cứu.\nSource code\n:\nhttps://github.com/nxv109/covid-app\nLink demo\n:\nhttps://covid19-vn.netlify.app/",
+  "source": "Viblo"
+}

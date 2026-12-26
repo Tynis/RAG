@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "AJAX là gì? Những ưu điểm và nhược điểm của nó là gì?",
+  "answer": "AJAX – Asynchronous JavaScript And XML. AJAX hoạt động như sau: một yêu cầu XHR được tạo bởi Javascript sẽ được gửi đến máy chủ mỗi khi một sự kiện xảy ra trên trang web. Máy chủ sẽ xử xử lý yêu cầu và trả về phản hồi cho trang web và các hành động cần thiếu được thực hiện.\nƯu điểm của AJAX\nCập nhật một trang web mà không thực sự cần phải tải lại nó\nYêu cầu sau đó nhận dữ liệu từ máy chủ sau khi trang đã tải xong\nGửi dữ liệu cho máy chủ ở background",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

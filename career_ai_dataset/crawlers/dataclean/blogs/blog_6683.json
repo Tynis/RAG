@@ -1,0 +1,6 @@
+{
+  "title": "Cách kết nối Airflow Docker với MySQL",
+  "content": "1. Chuẩn bị\nMáy chủ đã cài đặt\nDocker\nMáy chủ đã cài đặt\nMySQL\nMáy chủ đã cài đặt\nAirflow\n2. Tải các Docker Image\nSử dụng câu lệnh sau để tải các Docker image của MySQL và Airflow:\ndocker pull mysql\ndocker pull apache\n/\nairflow\n:\n1.10\n.10\n3. Tạo các Container\nSử dụng câu lệnh sau để tạo các container của MySQL và Airflow:\ndocker run\n-\n-\nname mysql\n-\ne MYSQL_ROOT_PASSWORD\n=\n<\npassword\n>\n-\nd mysql\ndocker run\n-\n-\nname airflow\n-\n-\nlink mysql\n:\nmysql\n-\nd\n-\np\n8080\n:\n8080\napache\n/\nairflow\n:\n1.10\n.10\n4. Kết nối Airflow với MySQL\nTruy cập vào container của Airflow bằng câu lệnh:\ndocker exec\n-\nit airflow bash\nTruy cập vào thư mục Airflow:\ncd airflow\nChỉnh sửa file airflow.cfg, gán sql_alchemy_conn thành:\nsql_alchemy_conn\n=\nmysql\n:\n//<username>:<password>@mysql:3306/airflow\n5. Khởi động lại Airflow\nSử dụng câu lệnh sau để khởi động lại Airflow:\ndocker restart airflow",
+  "url": "https://viblo.asia/p/cach-ket-noi-airflow-docker-voi-mysql-qPoL7z6aJvk",
+  "source": "Viblo"
+}

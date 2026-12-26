@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "7. “ContentProvider” có chức năng nhiệm vụ gì?",
+  "answer": "ContentProvider là một lệnh trong android, lệnh này được sử dụng khi có nhu cầu truy cập dữ liệu, nhưng điều kiện là các dữ liệu này phải có tổ chức và cấu trúc cụ thể.\nKhông chỉ thế, ContentProvider còn có thể được xem như một loại phương tiện dùng kết nối các chuỗi mã trong Android.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

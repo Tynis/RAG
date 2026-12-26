@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/lenh-linux-co-ban-luan-ptit-AWVpXwAkV05",
+  "title": "lệnh linux cơ bản Luận-PTIT",
+  "content": "các lệnh linux hay dùng :\npwd : print working directory : dùng để in ra đường dẫn thư mục làm việc hiện tại\nls : liệt kê các thư tệp của thư mục hiện tại\nmkdir:  make directory  : tạo thư mục mới trong thư mục hiện tại\nrm tenfile : remove  : xóa file , xóa forder sẽ lỗi\nrm -r  ten forder : xóa forder  có thể có hỏi xác  nhận\nrm -rf : xóa forder bất chấp\nnano ten file : vào file và chỉnh sửa\ncat  ten file : xem nội dùng file\ngrep \"noidung\" tenfile : tim dong co \"noidung\" trong file",
+  "source": "Viblo"
+}

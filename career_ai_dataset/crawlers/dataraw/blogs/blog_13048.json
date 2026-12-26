@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/run-pgadmin4-on-docker-in-arch-linux-oK9VyQlAVQR",
+  "title": "Run pgAdmin4 on Docker in Arch Linux",
+  "content": "Running\npgAdmin4\nin Arch linux seem like some erros exits. I guess it about Python version conflict.\nSo\nDocker\nis best choices for now.\nSet up\nInstall\nDocker\n, of course!\nPull image\npgAdmin4\n:\ndocker pull dpage/pgadmin4\nRun script below:\n#!/bin/bash\ndocker run --name pgadmin --network\n=\n\"host\"\n\\\n-e\n\"PGADMIN_DEFAULT_EMAIL=admin@admin.admin\"\n\\\n-e\n\"PGADMIN_DEFAULT_PASSWORD=admin\"\n-d dpage/pgadmin4\n||\ntrue\n(\nnohup\nxdg-open\nhttp://localhost\n>\n/dev/null\n2\n>\n&1\n)\n&\nIf localhost refuse to connect, just wait about few second, then reload again.\nNotes\non close, the container is not close.\ndefault email :\nadmin@admin.admin\n, default password\nadmin\na volume named \"pgadmin\" is create to store config",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "React Hook có thể thay thế Redux không?",
+  "answer": "React Hook không thể được coi là sự thay thế cho Redux (Redux là một thư viện mã nguồn mở, JavaScript hữu ích trong việc quản lý trạng thái ứng dụng). Khi nói đến việc quản lý cây trạng thái ứng dụng toàn cầu trong các ứng dụng phức tạp lớn, mặc dù React sẽ cung cấp một hook useReducer giúp quản lý các chuyển đổi trạng thái tương tự như Redux.\nRedux vẫn rất hữu ích ở cấp độ thấp hơn của hệ thống phân cấp thành phần để xử lý các phần của trạng thái phụ thuộc vào nhau, thay vì khai báo nhiều hook useState. Trong các ứng dụng web thương mại lớn hơn, độ phức tạp sẽ cao, vì vậy chỉ sử dụng React Hook có thể không đủ.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

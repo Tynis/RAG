@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/su-dung-rest-parameters-trong-typescript-maGK7rnO5j2",
+  "title": "Sử dụng Rest Parameters trong TypeScript",
+  "content": "Một rest parameter(các tham số còn lại) cho phép một hàm chấp nhận không hoặc nhiều đối số của kiểu được chỉ định. Trong TypeScript các rest parameter tuân theo các quy tắc sau:\nMột hàm chỉ có một rest parameter\nRest parameter xuất hiện ở cuối danh sách các tham số\nLoại của rest parameter là một loại mảng\nĐể khai báo một rest parameter, bạn bắt đầu tên tham số bằng ba dấu chấm và sử dụng kiểu mảng làm chú thích kiểu:\nfunction\nfn\n(\n...\nrest\n:\ntype\n[\n]\n)\n{\n//...\n}\nVí dụ:\nfunction\ngetTotal\n(\n...\nnumbers\n:\nnumber\n[\n]\n)\n:\nnumber\n{\nlet\ntotal\n=\n0\n;\nnumbers\n.\nforEach\n(\n(\nnum\n)\n=>\ntotal\n+=\nnum\n)\n;\nreturn\ntotal\n;\n}\nTrong ví dụ này, hàm getTotal () tính tổng các số được truyền vào nó.\nVì số các tham số là một rest parameter, bạn có thể truyền một hoặc nhiều số để tính tổng:\nconsole\n.\nlog\n(\ngetTotal\n(\n)\n)\n;\n// 0\nconsole\n.\nlog\n(\ngetTotal\n(\n10\n,\n20\n)\n)\n;\n// 30\nconsole\n.\nlog\n(\ngetTotal\n(\n10\n,\n20\n,\n30\n)\n)\n;\n// 60",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn Thuật Toán Và Gợi Ý Cách Trả Lời",
+  "question": "10. Asymptotic Notations (Ký hiệu tiệm cận) là gì?",
+  "answer": "Asymptotic Notations, hay Ký hiệu tiệm cận, là các ký hiệu được sử dụng để mô tả hiệu suất của thuật toán khi đầu vào tiến đến vô cùng. Chúng giúp đơn giản hóa việc so sánh hiệu suất của các thuật toán mà không cần quan tâm đến các yếu tố cụ thể như hằng số hay điều kiện khởi đầu.\nCác ký hiệu tiệm cận phổ biến bao gồm:\nBig O (O): Biểu thị giới hạn trên của độ phức tạp thời gian hay không gian.\nBig Omega (Ω): Biểu thị giới hạn dưới của độ phức tạp thời gian hay không gian.\nBig Theta (Θ): Biểu thị cả giới hạn trên và giới hạn dưới, chỉ ra độ phức tạp thời gian hay không gian ở mức trung bình.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-thuat-toan/",
+  "source": "Glints Blog"
+}

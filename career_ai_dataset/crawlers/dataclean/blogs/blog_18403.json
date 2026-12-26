@@ -1,0 +1,6 @@
+{
+  "title": "Web cache deception - đánh lừa bộ nhớ đệm web (phần 1)",
+  "content": "I. Giới thiệu\nWeb cache deception là một dạng tấn công mới nhắm vào bộ nhớ đệm trong những năm gần đây. Nhắc tới lỗ hổng web cache deception, một số bạn có thể liên tưởng tới một dạng lỗ hổng chúng ta đã phân tích - web cache poisoning. Vậy thì chúng khác nhau như thế nào? Đầu tiên về tên gọi, poisoning là đầu độc, deception là sự đánh lừa. Hai dạng tấn công này khác nhau chủ yếu ở cách thực hiện, còn mục tiêu chung nhắm đến đều là bộ nhớ đệm web.\nVới web cache poisoning, kẻ tấn công đầu độc bộ nhớ đệm của web server bằng cách lưu trữ các nội dung độc hại vào cache. Cụ thể, chúng sẽ gửi một yêu cầu HTTP được thiết kế đặc biệt với các tham số hoặc header thay đổi để nội dung độc hại được lưu vào bộ nhớ đệm. Khi các người dùng khác sử dụng chức năng dẫn đến yêu cầu cùng gói tin đó, bộ nhớ đệm trả về nội dung đã bị nhiễm độc, dẫn đến nạn nhân không chủ ý truy cập vào nội dung không mong muốn và bị tấn công XSS, đánh cắp thông tin, hoặc chuyển hướng truy cập. (",
+  "url": "https://viblo.asia/p/web-cache-deception-danh-lua-bo-nho-dem-web-phan-1-Rk74aYD94eO",
+  "source": "Viblo"
+}

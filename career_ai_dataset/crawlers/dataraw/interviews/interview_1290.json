@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn Thuật Toán Và Gợi Ý Cách Trả Lời",
+  "question": "3. Phần tử Pivot có chức năng gì?",
+  "answer": "Bạn có thể trả lời câu hỏi này bằng cách giải thích rằng phần tử pivot là phần tử được lựa chọn từ mảng hoặc ma trận đang được xử lý, và nó đóng vai trò là phần tử đầu tiên mà thuật toán sẽ sử dụng để thực hiện các phép tính.\nCó nhiều cách để lựa chọn một phần tử pivot. Trong trường hợp mảng, có thể là phần tử cuối cùng hoặc đầu tiên, được chọn từ phần giữa, hoặc thậm chí là lựa chọn ngẫu nhiên. Phụ thuộc vào thuật toán cụ thể, cách chọn phần tử pivot có thể ảnh hưởng đến hiệu suất của thuật toán và đôi khi quyết định này có thể tạo ra kết quả tốt hơn.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-thuat-toan/",
+  "source": "Glints Blog"
+}

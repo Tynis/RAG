@@ -1,0 +1,6 @@
+{
+  "title": "Semantic Segmentation with PyTorch - Bài 2.8:  Đánh giá kết quả mô hình phân vùng nhiều lớp - Viblo",
+  "content": "Bài toán phân vùng ngữ nghĩa ảnh (semantic segmentation) là một trong những bài toán rất quan trọng trong lĩnh vực thị giác máy tính, có rất nhiều ứng dụng thực tiễn trong các bài toán về ảnh y tế, xe tự hành… Bên cạnh đó framework PyTorch đang là một trong những framework Deep learning được ưa chuộng nhất. Trong khóa học này sẽ hướng dẫn các bạn tìm hiểu và giải quyết bài toán phân vùng ngữ nghĩa ảnh với framework PyTorch.\nCode:",
+  "url": "https://viblo.asia/p/semantic-segmentation-with-pytorch-bai-28-danh-gia-ket-qua-mo-hinh-phan-vung-nhieu-lop-EoW4ox2kJml",
+  "source": "Viblo"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Cơ chế hoạt động của JWT - Refresh Token",
+  "content": "Lưu trữ lại cho mọi người cùng tham khảo.\nVì phần này theo mình search có khá nhiều bài viết hướng dẫn triển khai\nRefresh Token\ntrong JWT, nhưng cũng không hoàn toàn đúng hẳn.\nTình cờ thấy ảnh này mô tả rõ ràng về quy trình hoạt động của Refresh token nên mình chôm về chia sẽ cho anh em.\nThì khi triển khai, có thể dựa theo quy trình này để triển khai ở Client hoặc Server.\nẢnh khá dễ hiểu nên mình sẽ ko giải thích. Anh em tự ngâm cứu nhé.\nChỉ cần lưu ý 2 điểm:\nChỉ gọi API Refresh token ở phía client, khi server trả về mã lỗi Token hết hạn. thì mới cần gọi API refresh để lấy token mới. Phia server cũng cần chú ý xử lý trả mã lỗi Token hết hạn này.\nLà API Refresh Token cần trả về lại Refresh Token mới. Để thay thế Refresh Token củ trong trường hợp nó có thể hết hạn.",
+  "url": "https://viblo.asia/p/co-che-hoat-dong-cua-jwt-refresh-token-3RlL59wGLbB",
+  "source": "Viblo"
+}

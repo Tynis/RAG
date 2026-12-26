@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-7-E1XVOa6NJMz",
+  "title": "Java SE 8 Oracle Certified Associate 1Z0-808 - #7",
+  "content": "1. Câu hỏi\n2. Phân tích\nCâu hỏi này giúp ta ôn lại kiến thức về Function Interface\nPredicate\nvà lambda expression\nJack lương 5000 và Liya lương 8000. If check salary >= 10000 thì các phần tử khác sẽ bị remove khỏi list\nSyntask đúng của Predicate\nCấu trúc đầy đủ\n(Employee e) -> { return e.getSalary() >= 10000; }\nĐơn giản hơn Kiểu dữ liệu ở biểu thức bên trái có thể bỏ:\n(e) -> { return e.getSalary() >= 10000; }\nĐơn giản hơn nữa nếu chỉ có 1 tham số, ngoặc () bên trái có thể bỏ\ne -> { return e.getSalary() >= 10000; }\nĐơn giản nhất, nếu chỉ có 1 dòng lệnh phía bên phải thì\n{}\n,\nreturn\nvà\n;\ncó thể bỏ. Nhưng cả 3  [return, {}, ;] phải cùng được xóa\ne -> e.getSalary() >= 10000\nKhông có dấy cách ở giữa\n-\nvà\n>\ntrong toán tử\n->\nĐáp án đúng sẽ là:\n3. Kết luận\nBạn có thể gõ code vào IDE để chạy lại và kiểm tra\nSource\ncho câu hỏi",
+  "source": "Viblo"
+}

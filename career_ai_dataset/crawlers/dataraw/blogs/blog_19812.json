@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/homelab-20-cai-dat-alist-de-share-cac-file-ma-tien-boi-qvtek-de-lai-3RL1BBppVao",
+  "title": "[Homelab] #20 Cài đặt Alist để share các File mà tiền bối qvtek để lại - Viblo",
+  "content": "Bài này sẽ hướng dẫn cài đặt và cấu hình Alist. Bài này được tạo ra để giúp cho\nbài 8 có phần file để share\n. Trước kia có file browser mà mình cho nó ra chuồng gà rồi.\nCài đặt Alist\nĐây là câu lệnh cài đặt dành cho CPU kiến trúc x86_64, nếu bạn dùng ARM hoặc các loại kiến trúc khác, hãy vào\nđây\nđể tải nó.\nwget https://github.com/AlistGo/alist/releases/download/v3.53.0/alist-linux-amd64.tar.gz\ntar -xvzf alist-linux-amd64.tar.gz\nchmod +x alist\n./alist server\nSau đó mở 1 cửa sổ khác hoặc ssh phiên khác để set password mới\n./alist admin set NEW_PASSWORD\nCấu hình Alist\nSau đó đăng nhập vào\nTại đây chú ý phần\nRoot folder path\nđây là directory path tương ứng trong server bạn sẽ share.\nPhần mount path chính là phần bạn sẽ thấy trên Alist\nKhi đã có storage cơ bản rồi thì bắt đầu mở user guest cho mọi người truy cập vào\nVào User -> Guest -> Edit\nKhi đó chắc chắn rằng phần Disable màu đỏ kia được Untick. Còn về base path mình chỉ share đúng folder Homepage nên mình không sửa.\nThiết lập truy cập\nThiết lập cơ bản với Cloudflared nữa là xong",
+  "source": "Viblo"
+}

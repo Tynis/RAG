@@ -1,0 +1,6 @@
+{
+  "title": "[Playwright Interview question #1]: Playwright là gì và khác gì so với Selenium?",
+  "content": "Câu hỏi phỏng vấn #1:\nPlaywright là gì và nó khác gì so với Selenium?\nTrả lời mẫu:\nPlaywright là một framework automation testing hiện đại được phát triển bởi Microsoft, hỗ trợ testing cho các ứng dụng web trên nhiều trình duyệt.\nSự khác biệt chính với Selenium:\nArchitecture:\nPlaywright giao tiếp trực tiếp với browser thông qua DevTools Protocol, trong khi Selenium sử dụng WebDriver protocol\nTốc độ:\nPlaywright nhanh hơn do không cần qua các layer trung gian\nAuto-wait:\nPlaywright tự động chờ element sẵn sàng trước khi thực hiện action\nMultiple contexts:\nHỗ trợ nhiều browser contexts trong cùng một instance\nNetwork interception:\nBuilt-in support cho việc mock/intercept network requests\nSelectors:\nHỗ trợ nhiều loại selectors mạnh mẽ hơn (text, css, xpath, và cả custom selectors)\n💡 Tips:\nPlaywright phù hợp cho các dự án mới hoặc muốn modernize test automation\nSelenium vẫn là lựa chọn tốt nếu cần hỗ trợ các browser cũ hoặc đã có sẵn test suite lớn\nCả hai đều có ưu nhược điểm riêng, việc lựa chọn phụ thuộc vào yêu cầu dự án",
+  "url": "https://viblo.asia/p/playwright-interview-question-1-playwright-la-gi-va-khac-gi-so-voi-selenium-y0VGwkMzVPA",
+  "source": "Viblo"
+}

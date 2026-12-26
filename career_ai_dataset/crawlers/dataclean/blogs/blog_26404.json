@@ -1,0 +1,6 @@
+{
+  "title": "Micro queue trong Javascript",
+  "content": "Phân tích đoạn code sau:\nfetch('\n  .then(function a() {});\n\nPromise.resolve()\n  .then(function b() {});\n\nPromise.reject()\n  .catch(function c() {});\nGiải thích:\nfetch('\n  .then(function a() {});\nĐầu tiên chúng ta phân tích fetch() là gì?\nfetch() là một Web API (do trình duyệt cung cấp, không phải bản thân JS engine).\nKhi gọi fetch():\nNó không chạy trong call stack JS.\nNó lập tức gửi request ra mạng và trả về một Promise.\nPromise này sẽ được resolve khi có phản hồi từ server.\nVì vậy fetch() KHÔNG phải là microtask, cũng KHÔNG phải là macrotask. Nó là một lời hứa sẽ resolve trong tương lai, nhưng không nằm trong bất kỳ queue nào ban đầu.\nKết quả in ra:\nTime\nCall Stack\nMicrotask Queue\nMacrotask Queue\nOutput\n0ms\nfetch() setup\nthen(b), catch(c)\n~1ms\nb(), c()\nb, c\n~??ms\nthen(a)\na (sau khi fetch hoàn tất)",
+  "url": "https://viblo.asia/p/micro-queue-trong-javascript-PAoJeN5kL1j",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "4. Một web server là gì?",
+  "answer": "Máy web server là một máy tính lưu trữ và cung cấp các trang web. Khi bạn nhập một URL vào trình duyệt của mình, trình duyệt sẽ liên lạc với web server và yêu cầu trang. Sau đó, web server sẽ gửi trang trở lại trình duyệt, trình duyệt này sẽ hiển thị nó trên màn hình của bạn. Apache và NGINX là một số máy chủ web phổ biến nhất được sử dụng bởi các ứng dụng phụ trợ. Web server cũng có thể lưu trữ các tài nguyên khác, như hình ảnh hoặc video.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

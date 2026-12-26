@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/sua-loi-no-toolchains-Eb85oa4kZ2G",
+  "title": "Sửa lỗi No toolchains",
+  "content": "Có lẽ khi bạn update lên version mới của android studio bạn sẽ gặp lỗi sau\nNo toolchains found in the NDK toolchains folder for ABI with prefix: mips64el-linux-android\n.\nĐể fix được lỗi đó bạn vui lòng\nClick here\nđể download NDK này về ( Android NDK, Revision 17c ) .\nTùy os của từng máy mà các bạn down đúng Platform nhé (mình khuyên nên cài bản 17c)\nSau khi giải nén bạn sẽ thấy như sau\n.\nTiếp theo bạn vào thư mục toolchains\nBạn so sánh các folder trong này với các folder trong thư mục Home/Android/Sdk/ndk-bundle/toolchains\nNếu thấy thiếu folder nào bạn hãy copy và paste vào, recompile lại project.\nĐể recompile lại project các bạn vào Build -> Rebuild Project\nĐợi 1 lát cho nó rebuild lại, vậy là bạn đã fix được rồi đấy.\nKẾT LUẬN\nCảm ơn các bạn đã theo dõi bài viết của mình. Hy vọng với cách chia sẽ của mình các bạn có thể fix được lỗi này và chạy project ngon lành",
+  "source": "Viblo"
+}

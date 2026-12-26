@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-1-5OXLA5vYLGr",
+  "title": "Java SE 8 Oracle Certified Associate 1Z0-808 - #1",
+  "content": "1. Câu hỏi\n2. Phân tích\nĐọc từng dòng code để phân tích, mình tập trung vào 2 line 7,8.\n2.1. Line 7\nThấy method này hợp lệ, xem java\ndocs\nở đây\nLocalTime time = LocalTime.of(16, 40);\n2.1. Line 8\nPhần này kiểm tra kiến thức về toán tử\nternary\n(?\nxem chi tiết ở\nđây\nNếu biểu thức có nhiều toán tử này thì số lượng ký tự\n?\nvà\n:\nphải bằng nhau.\nString amPm = time.getHour() >= 12 ? (time.getHour() == 12) ? \"PM\" : \"AM\";\nTrong trường hợp này, biểu thức có 2\n?\nva 1\n:\n-> Complile lỗi\nĐáp án:\n3. Kết luận\nCần xem lại kiến thức về khởi tạo LocalTime và toán tử\nternary\nSource\ncho câu hỏi",
+  "source": "Viblo"
+}

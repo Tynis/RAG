@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/call-api-trong-laravel-8-phan-2-3RlL5YR8LbB",
+  "title": "Call API trong Laravel 8 - Phần 2",
+  "content": "Trong bài viết trước, mình đã giới thiệu về cách call API cần POST dữ liệu kèm theo.\nBài này mình sẽ tiếp tục giới thiệu tới các bạn về call API mà không cần truyền Input.\nNào mình cùng bắt đầu nhé:\nĐầu tiên mình cần $apiUrl. Trong một dự án công ty, $apiUrl đến từ DEV backend. Hoặc có thể đến từ các đối tác, các công ty lớn như google, facebook,...\nNó có dạng như sau:\nTiêp theo mình cần biến $client từ GuzzleHttp như sau:\n$apiUrl không cần Input kèm theo, mình vẫn cần truyền mảng rỗng cùng với nó như sau:\nGần xong rồi, giờ mình cần kiểm tra trạng thái của lần call api này qua $statusCode như sau:\nNếu $statusCode == 200 thì chúng ta nhận về dữ liệu thông qua hàm json_decode như trên.\nThế là xong rồi, tiếp theo bạn chỉ cần xử lý $content là xong rồi đó!\nChúc các bạn thành công!\nDưới đây là source code của mình:\n$apiUrl\n=\n\"https://abc/def/abc/course-score\"\n;\n$client\n=\nnew\n\\\nGuzzleHttp\n\\\nClient\n(\n)\n;\n$response\n=\n$client\n->\npost\n(\n$apiUrl\n,\n[\n]\n)\n;\n$statusCode\n=\n$response\n->\ngetStatusCode\n(\n)\n;\nif\n(\n$statusCode\n==\n200\n)\n{\n$content\n=\njson_decode\n(\n$response\n->\ngetBody\n(\n)\n,\ntrue\n)\n;\n}",
+  "source": "Viblo"
+}

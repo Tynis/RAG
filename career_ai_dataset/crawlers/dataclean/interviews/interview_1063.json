@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "8. Bạn hiểu thế nào về Streams?",
+  "answer": "Đối với các developer có nhiều kinh nghiệm, đây là câu hỏi phỏng vấn Flutter mà bạn thường sẽ gặp. Streams là một khái niệm cốt lõi trong Dart và Flutter, được sử dụng để xử lý dữ liệu không đồng bộ. Streams là một chuỗi các sự kiện không đồng bộ có thể được lắng nghe và phát ra các giá trị theo thời gian. Nó cho phép xử lý dữ liệu không đồng bộ theo cách phản ứng vô cùng hiệu quả.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

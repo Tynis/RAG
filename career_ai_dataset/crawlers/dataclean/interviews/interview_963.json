@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn React Native Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Virtual DOM hoạt động như thế nào trong React native?",
+  "answer": "React native tạo một bộ những đệm dữ liệu trong bộ nhớ và tính toán ra các kết quả khác nhau cho phép DOM hiển thị một cách hiệu quả. Khi đó, các lập trình viên code như toàn bộ trang được render trong mỗi lần thay đổi, trên thực tế chỉ có các components thay đổi được render.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-react-native/",
+  "source": "Glints Blog"
+}

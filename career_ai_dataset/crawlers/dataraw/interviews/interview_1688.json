@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Angular triển khai loại DOM nào?",
+  "answer": "DOM (Mô hình đối tượng tài liệu) xử lý tài liệu XML hoặc HTML dưới dạng cấu trúc cây trong đó mỗi nút là một đối tượng đại diện cho một phần của tài liệu.\nAngular sử dụng DOM thông thường. Thao tác này cập nhật toàn bộ cấu trúc cây của các thẻ HTML cho đến khi đạt đến dữ liệu cần cập nhật. Tuy nhiên, để đảm bảo rằng tốc độ và hiệu suất không bị ảnh hưởng, Angular triển khai Phát hiện thay đổi.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

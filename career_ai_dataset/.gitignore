@@ -1,0 +1,4 @@
+huggingface_cache/
+venv/
+crawlers/chunked_data/
+crawlers/rag_data/

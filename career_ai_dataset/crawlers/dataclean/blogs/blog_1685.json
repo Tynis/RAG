@@ -1,0 +1,6 @@
+{
+  "title": "[Liệu bạn có biết] Bài 3: Data analyst và Data processing trong 1 nốt nhạc",
+  "content": "Khi xử lí bài toán Machine Learning thì bước đầu tiên không thể thiếu là\ndata analyst và data processing\nthì ở bài viết này mình sẽ hướng dẫn các bạn cách xử lí 2 vấn đề này trong 1 nốt nhạc\nData analyst và Data processing trong 1 nốt nhạc\nCác bước tiêu chuẩn khi xử lí 1 file csv bất kì là:\nKiểm tra kiểu dữ liệu của các features\nKiểm tra Missing/ Outlier/ Duplicate values\nPhân tích sâu hơn về data như: stastistics, sự phân bổ của data,...\nChung quy lại là có rất nhiều bước và sẽ mất kha khá thời gian để chúng ta code cũng như phân tích thì\nYData\nđã tạo ra thư viện\nydata_profiling\ngiúp chúng ta xử lí các công việc này\nCách sử dụng\nBạn có thể cài đặt\nydata_profiling\nbằng câu lệnh:\npip install ydata-profiling\nDemo\nimport pandas as pd\nfrom ydata_profiling import ProfileReport\n\ndf = pd.read_csv('data.csv')\nprofile = ProfileReport(df, title=\"Profile csv\", explorative=True)\nprofile.to_file(\"output.html\")\nChỉ đơn giản 2 dòng các bạn đã có file html đầy đủ phân tích thống kê về data của các bạn\nHi vọng bài viết này sẽ giúp ích cho các bạn",
+  "url": "https://viblo.asia/p/lieu-ban-co-biet-bai-3-data-analyst-va-data-processing-trong-1-not-nhac-zXRJ8Dk9JGq",
+  "source": "Viblo"
+}

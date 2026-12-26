@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/java-se-8-oracle-certified-associate-1z0-808-13-0gdJznb3Jz5",
+  "title": "Java SE 8 Oracle Certified Associate 1Z0-808 - #13",
+  "content": "1. Câu hỏi\n2. Phân tích\nĐây là 1 câu hỏi không quá khó nếu chịu khó đọc kỹ câu hỏi.\nKhởi tạo đối tượng Message\nmsg = \"Happy New Year!\"\nPhân tích kỹ đoạn code nó truyền đối tượng\nMessage\nvào, bản chất của nó sẽ\ntạo 1 đối tượng mới\ntên\nm\n, cùng trỏ vào địa chỉ của đối tượng\nobj\nở hàm main.\nCode dòng 6\nm = new Message();\n. Sau lệnh này 2 biến\nobj\nvà\nm\nsẽ trỏ vào 2 đối tượng khác nhau, khi đó giá trị m thay đổi không ảnh hưởng giá trị\nobj\nở bên ngoài.\nVậy sau khi thoát khỏi hàm\nchange()\n, giá trị biến obj không thay đổi.\nLưu ý: nếu không có code dòng 6, thì giá trị biến\nobj\nsẽ bị thay đổi sau hàm\nchange()\npublic static void change(Message m) { //Line n5\n        m = new Message(); //Line n6\n        m.msg = \"Happy Holidays!\"; //Line n7\n    }\nĐáp án:\n3. Kết luận\nBạn có thể gõ code vào IDE để chạy lại và kiểm tra\nSource\ncho câu hỏi",
+  "source": "Viblo"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/serialization-deserialization-7Z4DEE7DJnX",
+  "title": "Serialization & Deserialization",
+  "content": "Concept\nSerialization là quá trình convert data của một object thành byte stream và Deserialization ngược lại là quá trình convert byte stream thành object.\nQ&A\nObject là gì?\nObject trong định nghĩa hiểu theo OOP. Ví dụ:\nUser { name: \"Alice\", age: 25 }\nByte stream là gì?\nLà chuỗi bytes, là raw data có thể được lưu trong file, database; dùng để gửi qua network;...\nTại sao cần serialization/deserialization?\nMột object thì sống trong RAM khi process chạy. Muốn lưu object đó thành dữ liệu vĩnh viễn (trong file/database), gửi qua network thì cần convert object đó thành dạng thích hợp (byte stream).\nPerfomance?\nQuá trình có thể expensive tuỳ thuộc vào độ lớn, phức tạp của object. Khi implement các hệ thống cần perfomance cao, lưu ý điều này.",
+  "source": "Viblo"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 20 Câu Hỏi Phỏng Vấn Backend Thường Gặp",
+  "question": "18. Python tạo ra số ngẫu nhiên bằng cách nào?",
+  "answer": "Trong Python, bạn có thể tạo ra các số ngẫu nhiên bằng cách sử dụng module random. Module random cung cấp một số hàm để tạo ra các số ngẫu nhiên với các loại khác nhau. Dưới đây là một số hàm phổ biến:\nrandom.random(): Hàm này trả về một số thực ngẫu nhiên trong khoảng từ 0 đến 1.\nrandom.randint(a, b): Hàm này trả về một số nguyên ngẫu nhiên trong khoảng từ a đến b (bao gồm cả a và b).\nrandom.uniform(a, b): Hàm này trả về một số thực ngẫu nhiên trong khoảng từ a đến b.\nrandom.choice(sequence): Hàm này trả về một phần tử ngẫu nhiên từ dãy được cung cấp, như một list hay một chuỗi.\nrandom.shuffle(sequence): Hàm này xáo trộn ngẫu nhiên các phần tử trong dãy được cung cấp.\nĐể sử dụng các hàm này, bạn cần import module random ở đầu của script Python hoặc phiên tương tác. Ví dụ:",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-backend/",
+  "source": "Glints Blog"
+}

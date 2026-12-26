@@ -1,0 +1,7 @@
+{
+  "post_title": "Xin Kinh Nghiệm Phỏng vấn ở Hybrid",
+  "post_content": "nhungkekieuhung\nSenior Member\nOct 27, 2024\n#1\nChào các, ở đây bác nào gần đây đã phỏng vấn ở công ty Hybrid Technologies HCM có thể cho e xin vài review về câu hỏi không được không ạ? Bản thân e phỏng vấn nhiều chỗ mà tạch nhiều quá nên tự ti quá , vẫn phải cố gắng cải thiện nhưng giờ gần như là cơ hội cuối cùng rồi ạ.",
+  "comment": "nhungkekieuhung said:\nTạch mất tiêu rồi bạn ơi :v, muốn share kinh nghiệm thì ib mình \nMình cũng tạch, spring core hỏi tới @Transactional sử dụng ở đâu và tại sao (này trả lời đk 2 ý, còn ý chính nữa ko biết ông SA kêu về tìm hiểu thêm), khi muốn raw query JPA gốc thì phải làm sao (do chủ yếu dùng spring data jpa nên cũng quên bà nó JPA cũ lun ), session thường đk lưu ở đâu, làm sao get dk thông tin user từ session (phần này cũng fail vì trước toàn xác thực dùng JWT lưu trong cookie chứ có đụng tới khái niệm session như trong MVC đâu, mình trả lời lưu trong localstorage nhưng câu tr lời lại là cookie , biết v trả lời cookie đại cho r)",
+  "url": "https://voz.vn/t/xin-kinh-nghiem-phong-van-o-hybrid.1027286/",
+  "source": "VOZ Tuyển dụng"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "4. MSIL trong .NET nghĩa là gì?",
+  "answer": "MSIL, còn được gọi là CIL (Common Intermediate Language), là ngôn ngữ trung gian được sử dụng bởi các ứng dụng .NET. Nó được tạo ra trong quá trình biên dịch các ngôn ngữ cấp cao như C# hoặc VB.NET. MSIL là nền tảng “bất khả tri” và có thể được thực thi bởi CLR, dịch nó thành mã máy dựa trên hệ thống đích.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

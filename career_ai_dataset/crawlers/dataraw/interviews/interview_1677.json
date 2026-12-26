@@ -1,0 +1,7 @@
+{
+  "category": "Top 25 Câu Hỏi Phỏng Vấn Angular Phổ Biến Nhất Và Gợi Ý Trả Lời",
+  "question": "Các dịch vụ trong Angular là gì?",
+  "answer": "Các đối tượng Singleton trong Angular chỉ được khởi tạo một lần trong suốt vòng đời của ứng dụng. Và chúng được gọi là dịch vụ. Một dịch vụ Angular chứa các phương thức duy trì dữ liệu trong suốt vòng đời của ứng dụng.\nMục đích chính của dịch vụ Angular là tổ chức cũng như chia sẻ logic nghiệp vụ, mô hình hoặc dữ liệu và chức năng với các thành phần khác nhau của ứng dụng Angular.\nCác chức năng được cung cấp bởi một dịch vụ Angular có thể được gọi từ bất kỳ thành phần Angular nào, chẳng hạn như bộ điều khiển hoặc chỉ thị.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-angular-va-cach-tra-loi/",
+  "source": "Glints Blog"
+}

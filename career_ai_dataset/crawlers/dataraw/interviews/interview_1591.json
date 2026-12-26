@@ -1,0 +1,7 @@
+{
+  "category": "Bộ Câu Hỏi Phỏng Vấn Javascript Hữu Ích",
+  "question": "Tại sao Math.max() nhỏ hơn Math.min()?",
+  "answer": "Math.min () trả về infinity và Math.max () trả về -infinity nếu không có đối số nào được đưa ra. Đây là một phần của đặc tả cho các phương thức min () và max (), và nó có logic đằng sau.\nVí dụ:\nMath.min(1)",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-javascript/",
+  "source": "Glints Blog"
+}

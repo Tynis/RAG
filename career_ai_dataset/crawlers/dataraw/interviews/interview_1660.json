@@ -1,0 +1,7 @@
+{
+  "category": "Những câu hỏi phỏng vấn ReactJS dành cho mọi vị trí ứng tuyển",
+  "question": "Lợi ích của việc sử dụng React là gì?",
+  "answer": "Sử dụng Virtual DOM để cải thiện hiệu quả: React sử dụng DOM ảo để hiển thị chế độ xem. DOM ảo là một đại diện ảo của DOM thực. Mỗi khi dữ liệu thay đổi trong ứng dụng, một DOM ảo mới sẽ được tạo ra. Tạo DOM ảo nhanh hơn nhiều so với việc hiển thị giao diện người dùng bên trong trình duyệt. Do đó, với việc sử dụng DOM ảo, hiệu quả của ứng dụng sẽ được cải thiện.\nThân thiện với SEO: React cho phép các nhà phát triển phát triển giao diện người dùng có thể dễ dàng điều hướng trong các công cụ tìm kiếm khác nhau. Nó cũng cho phép hiển thị phía máy chủ, giúp tăng cường SEO của một ứng dụng.\nCác thành phần có thể tái sử dụng: React sử dụng kiến ​​trúc dựa trên thành phần để phát triển các ứng dụng. Các thành phần là các bit mã độc lập và có thể tái sử dụng. Các thành phần này có thể được chia sẻ trên các ứng dụng khác nhau có chức năng tương tự. Việc tái sử dụng các thành phần làm tăng tốc độ phát triển.\nHệ sinh thái thư viện khổng lồ để bạn lựa chọn: React cung cấp cho bạn sự tự do lựa chọn các công cụ, thư viện và kiến ​​trúc để phát triển một ứng dụng dựa trên yêu cầu của bạn.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-reactjs/",
+  "source": "Glints Blog"
+}

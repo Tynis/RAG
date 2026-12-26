@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/call-stack-trong-javascript-PwlVmeggV5Z",
+  "title": "Call stack trong Javascript",
+  "content": "Xem xét ví dụ sau:\nfetch('https://www.google.com').then(() => console.log(\"1\"));\nPromise.resolve().then(() => console.log(\"2\"));\nPromise.reject().catch(() => console.log(\"3\"));\nGiải thích:\n1.  Fetch\n- Trả về 1 Promise asnyc task và là macro task\n- Sau đó đẩy vào micro task queue sau khi fetch hoàn thành\n2. Promise.resolve()\n- Là 1 Promise async task và là micro task\n- Được push vào micro task queue ngay lập tức\n3. Promise.reject()\n- Là 1 Promise async task và là micro task\n- Được push vào micro task queue ngay lập tức\nThứ tự console log là gì?\nb\nc\na",
+  "source": "Viblo"
+}

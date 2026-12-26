@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/consolelog-tren-chrome-ios-tai-sao-khong-RQqKLqa4Z7z",
+  "title": "CONSOLE.LOG trên chrome iOS, tại sao không ?",
+  "content": "Bạn đã biết mình có thể\nConsole.log\ntrên chính chiếc điện thoại của mình hay chưa ? Tôi thật sự kinh ngạc khi lần đầu sử dụng nó và chắc chắc rằng nó sẽ thật sự có ích đối với anh em developer chúng ta.\nTất nhiên, bạn có thể debug trên iOS bằng safari, nhưng do khi dùng safari sẽ dẫn đến một số khó khăn nhất định, do đó đội ngũ Chrome đã quyết định build 1 cái logger của riêng họ.\nCách hoạt động:\nCách dùng\nMở chrome lên và nhập vào thanh tìm kiếm:\nchrome://inspect\nChrome sau đó sẽ hiện 1 tab như thế này:\nCác bạn ấn start logging, sau đó mở tab khác, nên nhớ là mở tab khác mà không đóng tab hiện tại,\ntruy cập vào site bạn muốn debug.\nVí dụ, tôi mở codepen sau khi mở site debug, gõ\nconsole.log(\"Hello Chrome iOS debuggger\")\nvào khung viết code js, kết quả sẽ ra như này:\nChúc các bạn thành công!\nNguồn:\nhttps://dev.to/dailydevtips1/console-log-on-chrome-for-ios-i66",
+  "source": "Viblo"
+}

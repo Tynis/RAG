@@ -1,0 +1,7 @@
+{
+  "category": "Kinh Nghiệm Trả Lời Câu Hỏi Phỏng Vấn Java Spring Ghi Điểm",
+  "question": "Tại sao ‘annotation wiring’ không hoạt động?",
+  "answer": "Mặc định, hệ thống sẽ không kích hoạt chức năng “annotation wiring”. Để kích hoạt nó, bạn cần bật nó trong tập tin cấu hình của mình.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-java-spring/",
+  "source": "Glints Blog"
+}

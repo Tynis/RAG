@@ -1,0 +1,6 @@
+{
+  "title": "Blockchain là gì? Giải thích dễ hiểu cho người mới bắt đầu",
+  "content": "Blockchain là một công nghệ lưu trữ và truyền tải dữ liệu theo dạng chuỗi khối (block chain), trong đó các khối thông tin được liên kết với nhau bằng mật mã học và không thể bị thay đổi sau khi đã ghi nhận.\nKhác với cơ sở dữ liệu truyền thống được lưu trữ tập trung (centralized), blockchain hoạt động theo mô hình phi tập trung (decentralized). Điều này có nghĩa là dữ liệu không nằm ở một máy chủ duy nhất mà được phân phối trên nhiều node trong mạng lưới.\nMỗi “block” trong blockchain chứa:\nDữ liệu giao dịch\nHash của chính nó\nHash của block trước đó\nChính nhờ cấu trúc này, blockchain có tính:\nMinh bạch (Transparency)\nBảo mật cao (Security)\nKhông thể thay đổi (Immutability)\nVí dụ thực tế: Bitcoin là ứng dụng blockchain đầu tiên, cho phép chuyển tiền mà không cần ngân hàng trung gian.\n👉 Tóm lại: Blockchain là nền tảng cốt lõi cho tiền mã hóa và nhiều ứng dụng công nghệ tương lai như DeFi, NFT, Web3.",
+  "url": "https://viblo.asia/p/blockchain-la-gi-giai-thich-de-hieu-cho-nguoi-moi-bat-dau-XRJ8R0QOVGq",
+  "source": "Viblo"
+}

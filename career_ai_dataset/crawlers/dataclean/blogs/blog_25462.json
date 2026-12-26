@@ -1,0 +1,6 @@
+{
+  "title": "Bài 2 . JMeter – Test Plan",
+  "content": "Name: tên của test plan ⇒ cái này bạn có thể đặt lại để phù hợp với project\nComments: cho phép người dùng comment vào project\nUser Defined Variables: cho phép định nghĩa các biến được sử dụng trong suốt quá trình thử nghiệm\nRun Thread Group Consecutively (i.e. one at a time): xử dụng nếu test plan có nhiều Thread group , nếu chọn thì các thread group sẽ được chạy tuần tự từ trên xuống.\nRun tearDown Thread Groups after shutdown of main threads: nếu được chọn thì sẽ chạy Treand group TearDown\nFunctional Test Mode (i.e. save Response Data & Sampler Data): được sử dụng cho mục đích debug, nó save response xuống .\ncác thành phần con cho test plan:\nThread Group\nConfig Element\nNon-Test Elements\nPreProcessor\nPostProcessor\nAssertion\nTimer\nListener\nTest Fragment\nCác thành phần ko thể add trược tiếp vào test plan\nSampler\nLogic Controller\nAnother Test Plan",
+  "url": "https://viblo.asia/p/bai-2-jmeter-test-plan-aNj4vQYOV6r",
+  "source": "Viblo"
+}

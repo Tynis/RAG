@@ -1,0 +1,6 @@
+{
+  "title": "[Java IDE] Hướng dẫn anh em cách cài đặt intelliji community code java không mất tiền cho window",
+  "content": "Chào các bác 😆\nNay trời mưa to, em đang ngồi mày mò cách hack intelliji - phần mềm code java mà đa số anh em dev hiện nay vẫn đang dùng. Tình cờ em phát hiện intelliji có bản community tức là không mất tiền haha. Nên sau đây em xin chia sẻ hướng dẫn cho anh em.\nBước 1 vào link :\n\nChotto mate 😆\nBước 2 các bác cuộn xuống (kéo xuống dưới cùng):\nhaha ảo thật\nBước 3 Các bác tải về (bấm vào download), chạy file exe và làm các bước sau :\nBước 4 Thử tạo project hello world\nTrong đó các bác điền :\nname : tên dự án\nlocation: địa chỉ lưu project\nBuild System: Em hay làm maven nên chọn maven\nJDK : Phiên bản môi trường cho java (em hay dùng Java 11, cái này các bác mở popup ra và có thể download trực tiếp jdk về và hoàn toàn có thể thay đổi version jdk sau này nhé. Ngày xưa ae phải download jdk về khổ quá\nProject sau khi tạo thành công :\nAnh em đợi nó cài xong jdk nhé\nSau đó chuột phải vô file chọn run Main.main()\nBước cuối: ăn mừng\nCảm ơn các bác đã ghé qua đọc bài của em, bài này em viết chỉ có vậy thôi ạ. Chúc các bác ngủ ngon và mơ đẹp",
+  "url": "https://viblo.asia/p/java-ide-huong-dan-anh-em-cach-cai-dat-intelliji-community-code-java-khong-mat-tien-cho-window-3RlL5obm4bB",
+  "source": "Viblo"
+}

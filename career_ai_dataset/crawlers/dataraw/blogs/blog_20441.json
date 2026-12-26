@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/install-docker-on-linux-with-one-command-vlZL9obb4QK",
+  "title": "Install Docker on Linux with one command",
+  "content": "Vietnamese here:\nCài đặt Docker lên Linux với một câu lệnh\nDocker provides a convenient script to install Docker on different Linux distros quickly.\nRun the following command to Install Docker:\ncurl -fsSL https://get.docker.com/ | sh\nFor preview script steps before running:\ncurl -fsSL https://get.docker.com -o get-docker.sh\nsudo sh ./get-docker.sh --dry-run\nNote: The above script use for development environments non-interactively. The convenience script isn’t recommended for production environments, but it’s useful for creating a provisioning script tailored to your needs.\nRefer here:\nhttps://docs.docker.com/engine/install/ubuntu/",
+  "source": "Viblo"
+}

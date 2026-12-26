@@ -1,0 +1,7 @@
+{
+  "category": "20 Bí Kíp Trả Lời Các Câu Hỏi Phỏng Vấn Android Thường Gặp",
+  "question": "18. Bitmap Pooling trong Android là gì?",
+  "answer": "Bitmap pooling trong Android là một kỹ thuật mà developer áp dụng để có thể sử dụng lại bitmap thay vì phải tạo các đối tượng bitmap mới mỗi khi cần. Sau khi sử dụng trong bitmap này, bạn có thể đặt nó lại lên stack ban đầu.\nNếu cần, bạn hãy kiểm tra lại trong bitmap stack có sẵn bitmap nào không. Nếu không có, lúc này bạn mới cần tạo bitmap sẵn.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-android/",
+  "source": "Glints Blog"
+}

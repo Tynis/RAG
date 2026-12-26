@@ -1,0 +1,6 @@
+{
+  "title": "Cài đặt tự động Golang trên Linux",
+  "content": "Cài bằng câu lệnh\nThực hiện lần lượt câu lệnh\nGOVERSION=\"go1.12.9\" // thay đổi version muốn tải \n\nsudo apt update\nsudo apt -y upgrade\n\necho \ncurl -O \nsudo tar -xvf $GOVERSION.linux-amd64.tar.gz\nsudo rm -rf /usr/local/go\nsudo mv go /usr/local\nsudo rm $GOVERSION.linux-amd64.tar.gz\nSet $GOPATH\necho 'export PATH=$PATH:/usr/local/go/bin' >>~/.profile\necho 'export GOPATH=$HOME/go' >>~/.profile \necho 'export PATH=$PATH:$GOPATH/bin' >>~/.profile\n\nsource ~/.profile\nRestart computer\nCài đặt bằng file script tự động\ngit clone \ncd Configure/Golang\nsudo ./Install-Go.sh",
+  "url": "https://viblo.asia/p/cai-dat-tu-dong-golang-tren-linux-4P856LpaZY3",
+  "source": "Viblo"
+}

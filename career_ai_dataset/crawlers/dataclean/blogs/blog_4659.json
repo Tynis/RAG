@@ -1,0 +1,6 @@
+{
+  "title": "So sánh bundle vue2 và vue3",
+  "content": "Hi mọi người, nếu mọi người còn nhớ thì ở bài\n\nmình đã nói đến việc bundle ở vue3 đã được giảm rất nhiều bundle\nHôm nay chúng mình cùng tạo 1 playground và test thử có như lời Vue team không nhé ^^\nTạo project\ncó thể bạn chưa biết thì ở vue3 đã release bản beta, bọn mình có thể chạy project với vue3 rồi ^^\nmình sẽ sử dụng vue cli v3 để tạo project, cùng với lệnh\nvue create test-vue3\nBuild ở version cũ\nmình cd vào thư mục và\nyarn build\nđể lấy kết quả khi chạy bản cũ\nkết quả như sau:\nUpgrade lên v3\nSau khi cài đặt xong, mình theo dõi trên\n\nHọ hướng dẫn sử dụng\nvue add vue-next\nđể upgrade project lên vue3. Mình sẽ tiếp tục chạy lệnh để lên vue3\nLưu ý: vue-next cần vue-cli version > 4.2.3, bạn có thể upgrade bằng cách\nnpm i -g @vue/cli@4.2.3\ncó vẻ sau khi upgrade thì project đã giảm ~10kb, có vẻ không như quảng cáo của Vue team lắm nhưng\n10kb\nnhư Vue team giới thiệu có lẽ là 1 bản minimal hơn\nCảm ơn các bạn",
+  "url": "https://viblo.asia/p/so-sanh-bundle-vue2-va-vue3-bJzKmzjXZ9N",
+  "source": "Viblo"
+}

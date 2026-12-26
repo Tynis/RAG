@@ -1,0 +1,7 @@
+{
+  "category": "Top 10+ Câu Hỏi Phỏng Vấn C# Được Hỏi Nhiều Nhất",
+  "question": "Trong ngôn ngữ C# bao gồm các loại lớp nào?",
+  "answer": "Trong ngôn ngữ lập trình C# bao gồm 3 loại lớp:\nLớp tĩnh: là lớp cho phép sao lưu, kế thừa và biểu thị cho khóa static.\nLớp trừu tượng: Lớp này chứa ít nhất một đối tượng được kế thừa và không được khởi tạo.\nLớp kín: Đây là lớp không cho phép sao lưu. Các thành viên của lớp niêm phong truy cập và tạo đối tượng riêng của mỗi lớp tại đây.",
+  "url": "https://glints.com/vn/blog/bo-cau-hoi-phong-van-c/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Tóm tắt kiến thức VLAN cho kỳ thi CCNA (VLAN Cheat Sheet) - Viblo",
+  "content": "Tóm tắt khóa học VLAN là:\nHiểu rõ khái niệm về các VLAN — tại sao và cách dùng chúng để phân vùng mạng.\nCách cấu hình VLAN và Voice VLAN — biết tạo VLAN, gán port, sử dụng Voice VLAN cho thiết bị thoại.\nCách cấu hình trunk theo chuẩn 802.1Q — cách thiết lập link trunk giữa switch, tag VLAN, native VLAN.\nCách cấu hình các chế độ DTP (Dynamic Trunking Protocol) — hiểu các mode như auto, desirable, trunk, access.\nHiểu các chế độ của VTP (VLAN Trunking Protocol) — mode server, client, transparent và ảnh hưởng tới việc đồng bộ VLAN.\nKhóa học gói gọn toàn bộ kiến thức VLAN cần cho chứng chỉ CCNA 200‑301 trong một hình tóm tắt dễ đọc, giúp ôn nhanh trước khi thi.\nVLAN Cheatsheet",
+  "url": "https://viblo.asia/p/tom-tat-kien-thuc-vlan-cho-ky-thi-ccna-vlan-cheat-sheet-8X4EjjwDJN2",
+  "source": "Viblo"
+}

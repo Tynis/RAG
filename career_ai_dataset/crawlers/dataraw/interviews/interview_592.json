@@ -1,0 +1,7 @@
+{
+  "category": "Top 20+ Câu Hỏi Phỏng Vấn HTML CSS Hay Gặp Nhất",
+  "question": "20. Sự khác nhau giữa một URL tuyệt đối (absolute URL) và một URl tương đối (relative URL) trong HTML là gì?",
+  "answer": "URL tuyệt đối: Chỉ định địa chỉ đầy đủ của trang web hoặc tài nguyên, bao gồm giao thức (ví dụ: http:// hoặc https://), tên miền và đường dẫn tệp. Nó cung cấp một tham chiếu trực tiếp và đầy đủ đến tài nguyên, không phụ thuộc vào vị trí của trang hiện tại.\nURL tương đối: Chỉ định đường dẫn đến trang web hoặc tài nguyên liên quan đến vị trí của trang hiện tại. Nó không bao gồm giao thức hoặc tên miền, giả sử rằng tài nguyên nằm trong cùng một trang web hoặc máy chủ.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-html-css/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://viblo.asia/p/defer-trong-go-lZL9XXgDJQK",
+  "title": "Defer trong Go",
+  "content": "Defer trong go dùng để trì hoãn việc thực thi \"function được gọi với từ khoá defer\" cho đến trước khi function chứa câu lệnh defer kết thúc (return). Defer thường được dùng cho việc đóng file, mở khoá mutex, đóng channel, release vùng nhớ,...\nfunc main() {\n\tdefer fmt.Println(\"co defer\")\n\tfmt.Println(\"khong defer\")\n}\nKết quả\nkhong defer\nco defer\n\nProgram exited.\nFunction in dòng \"co defer\" được thực thi sau function in \"khong defer\".\nCác tham số của function được gọi với defer được tính toán tại lúc câu lệnh defer được gọi, còn việc thực thi thực sự function đó sẽ bị delay.\nNếu có nhiều function với từ khoá defer cùng được gọi trong cùng scope, thứ tự thực thi các function defer đó sẽ theo thứ tự LIFO.\nfor i := 0; i < 5; i++ {\n    defer fmt.Printf(\"%d \", i)\n}\nKết quả\n4 3 2 1 0",
+  "source": "Viblo"
+}

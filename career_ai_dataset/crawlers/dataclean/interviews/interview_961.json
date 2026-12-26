@@ -1,0 +1,7 @@
+{
+  "category": "Top Câu Hỏi Phỏng Vấn React Native Thường Gặp Và Cách Trả Lời “Ăn Điểm”",
+  "question": "Trong React native có bao nhiêu threads chạy?",
+  "answer": "Trong react native có hai thread chạy là Javascript thread và main UI thread.\nJavascript thread chạy trong một thread riêng mà không cùng với main UI thread. Khi ứng dụng chạy một logic phức tạp, UI vẫn chạy mượt mà ngay cả khi chúng animating hay scrolling. Nguyên nhân là do UI không bị block bởi javascript thread.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-react-native/",
+  "source": "Glints Blog"
+}

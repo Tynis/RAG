@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "6. Liệt kê một số tính năng quan trọng của Flutter",
+  "answer": "Câu hỏi phỏng vấn Flutter này thường sẽ xuất hiện ở phần đầu cuộc phỏng vấn. Một số tính năng quan trọng của Flutter bao gồm:\nHot reload: Tính năng Hot reload của Flutter cho phép các nhà phát triển thấy ngay những thay đổi được thực hiện đối với mã mà không cần khởi động lại ứng dụng, cho phép lặp lại quá trình phát triển nhanh hơn.\nGiao diện người dùng dựa trên tiện ích: Flutter sử dụng cách tiếp cận dựa trên tiện ích, trong đó toàn bộ giao diện người dùng bao gồm các tiện ích khác nhau. Điều này cho phép các thành phần giao diện người dùng được mô-đun hoá và có thể tái sử dụng.\nKhả năng tùy biến cao: Flutter cung cấp các tùy chọn tùy biến rộng rãi, cho phép các nhà phát triển tạo giao diện người dùng hấp dẫn, trực quan.\nHiệu suất gốc: Các ứng dụng Flutter được biên dịch thành mã gốc, mang lại trải nghiệm người dùng hiệu suất cao.\nHỗ trợ hoạt ảnh phong phú: Flutter cung cấp API hoạt ảnh mạnh mẽ với một loạt các hoạt ảnh dựng sẵn, giúp dễ dàng tạo các giao diện tương tác, hấp dẫn và vô cùng trực quan.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

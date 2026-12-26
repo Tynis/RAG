@@ -1,0 +1,6 @@
+{
+  "title": "Single Sign On (SSO) というテクノロジーの概要",
+  "content": "皆さん今日は、今日はSingle Sign On (SSO) というテクノロジーについて、紹介したいとおもいます。時々、ウェプサイを開けて、ロギングして、FacebookやGoogleなどでロギングすることの選択があるでしょう。それは「SSO」です。\nこれから、説明いたします。\n０．SSO（Single Sign On）とは何ですか？\n基本的に「SSO」はシングルIDだけで、他のサビスをアクセスすることできるスキーマです。「SSO」は「User Identity Management」という関係があります。\n１。どうして「SSO」要りますか？\n自分は色んなウェブサイトやアプリなどで登録して講座を作りました。なのでUserの情報を憶えたら結構苦しいですね。忘れやすいからです。そういうわけで、「SSO」作られて皆はGoogleやFackbookなどの講座しか覚える必要がないことになります。\n２．どうやって「SSO」行動しますか？\n例えば：FacebookやGoogleなどの講座をロギングして、TokenとGlobal Sessionを生まれてあと、他のウェブサイトをロギングする時FackbookやGoogleなどでロギングするボタンを押してTokenとSessionを確認して自分の保護資源をアクセス出来ることになります。\n３．安全ない危険と可能性もあります。\n「SSO」はユーザーに向ける便利さが高いですがHackerはユーザーのCridentialを盗む場合は酷い影響になります。ユーザーの他の講座が超危険になる。\nそれでユーザーの安全ため、「２FA」ー「Two Factor Authentication」を使用しました。安全さにほとんど上がっています。\nこれまで以上です。最後まで読んでくれてありがとうございました。",
+  "url": "https://viblo.asia/p/single-sign-on-sso-というテクノロジーの概要-aNj4vr3046r",
+  "source": "Viblo"
+}

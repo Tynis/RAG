@@ -1,0 +1,6 @@
+{
+  "title": "Sửa lỗi GRUB (bootloader) sau khi cài lại Windows trong trường hợp cài dual boot",
+  "content": "Như mình viết ở tiêu đề, bài viết này sẽ hướng dẫn các bạn cách khắc phục lỗi GRUB không chạy sau khi các bạn cài lại Windows.\nCách sửa:\nTrường hợp 1: Windows cài ở ổ đĩa 1, Linux cài ở ổ đĩa 2\nBước 1: Khi khởi động máy, vào boot options (tùy từng máy, Asus thì\nEsc\ncòn Dell thì\nF12\n)\nBước 2: Chọn boot vào ổ đĩa cài Windows\nBước 3: Tắt tính năng\nFast Startup\n(fastboot) trên windows. Cần thiết tắt cả\nhibernate\n.\nBước 4: Khởi động lại máy, chọn boot vào ổ đĩa cài Linux\nBước 5: Mở Nautilus (File Explorer) của linux rồi ấn vào phần Other Partitions, mở partition chứa windows để mount.\nBước 6: Chạy lệnh sau để hệ thống detect, kiểm tra phân vùng boot của windows\n$ sudo os-prober\nBước 7: Cập nhật GRUB\n$ sudo update-grub\nBước 8: Restart lại máy\nTrường hợp 2: Windows và Linux cài trên cùng ổ đĩa.\nCác bạn thử dùng một usb boot để chạy live linux. Rồi thực hiện từ bước 5.\nChúc các bạn thành công.",
+  "url": "https://viblo.asia/p/sua-loi-grub-bootloader-sau-khi-cai-lai-windows-trong-truong-hop-cai-dual-boot-3Q75wxN7KWb",
+  "source": "Viblo"
+}

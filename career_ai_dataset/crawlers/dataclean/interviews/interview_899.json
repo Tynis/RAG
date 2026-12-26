@@ -1,0 +1,7 @@
+{
+  "category": "Top 15+ Câu Hỏi Phỏng Vấn .NET Phổ Biến Nhất 2023",
+  "question": "15. Phân biệt giữa user control và custom control trong .NET",
+  "answer": "Trong .NET, user control là một thành phần giao diện người dùng có thể tái sử dụng, kết hợp các điều khiển và chức năng hiện có vào một đơn vị duy nhất. Nó thường được sử dụng để đóng gói một phần tử giao diện người dùng cụ thể. Mặt khác, custom control là điều khiển được xây dựng từ đầu, cung cấp khả năng hiển thị, hành vi và chức năng tùy chỉnh phù hợp với các yêu cầu cụ thể.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-net/",
+  "source": "Glints Blog"
+}

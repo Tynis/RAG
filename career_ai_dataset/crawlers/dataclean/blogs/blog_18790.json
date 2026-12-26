@@ -1,0 +1,6 @@
+{
+  "title": "SSH trong Windows",
+  "content": "Một trong những điều ức chế của khi làm mấy việc dạng sysadmin trong windows là\nssh\n, đặc biệt khi bạn dùng laptop chạy windows, và manage một đống server chạy linux.\nMay thay, từ Win 10, đội của anh Bill đã về-với-chính-đạo khi\nhỗ trợ OpenSSH\nTrong bài này, sẽ tóm tắt lại lịch sử vụ ssh-from-windows-with-luv này của mình.\nCài OpenSSH vào windows, chi tiết\ntham khảo link trên\n, tóm tắt như sau:\nDownload OpenSSH từ\ngithub Powershell/Win32-OpenSSH/releases\nchỗ này có điểm 2 củ chuối, 1 là code của openssh-for-windows thì nằm trong\n\n, nhưng release và issue của nó thì nằm đây,\n2 là trong trang\ndocs của Microsoft\ncó 1 đoạn hơi bị nguy hiểm, bảo là nếu không cài bằng powershell theo\nhướng dẫn chuẩn\nthì phải làm theo hướng dẫn trong cái github kia, chả hiểu các bạn Microsoft nghĩ gì\nChạy cái file powershell để install vào:\npowershell.exe -ExecutionPolicy Bypass -File install-sshd.ps1\nBật\ncmd\nlên,\nssh -i user@ip\nnhư một vị thần\n[1]",
+  "url": "https://viblo.asia/p/ssh-trong-windows-3Q75wBoMlWb",
+  "source": "Viblo"
+}

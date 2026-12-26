@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Các chức năng include() và require() là gì",
+  "answer": "Hàm Include() được sử dụng để đưa dữ liệu của một tệp PHP vào một tệp PHP khác. Nếu lỗi xảy ra, thì hàm Include() tạo ra một cảnh báo, nhưng sẽ không dừng việc thực thi tập lệnh và nó sẽ tiếp tục công việc thực thi tập lệnh đó.\nHàm Request() cũng được sử dụng để đưa dữ liệu của một tệp PHP sang tệp PHP khác. Nếu có bất kỳ lỗi nào, thì hàm Request() sẽ tạo ra một cảnh báo lỗi nghiêm trọng và dừng tập lệnh.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}

@@ -1,0 +1,7 @@
+{
+  "category": "15 Câu Hỏi Phỏng Vấn Flutter Thường Gặp 2023",
+  "question": "12. Giải thích BuildContext là gì",
+  "answer": "BuildContext là một khái niệm cơ bản trong Flutter và đại diện cho ngữ cảnh trong đó một widget được tạo. Nó cung cấp quyền truy cập vào các thông tin và dịch vụ khác nhau liên quan đến cây widget, chẳng hạn như dữ liệu chủ đề, truy vấn phương tiện và các widget kế thừa. BuildContext được truyền xuống cây widget và được các widget sử dụng để lấy tài nguyên và xây dựng giao diện người dùng của chúng dựa trên ngữ cảnh cụ thể.",
+  "url": "https://glints.com/vn/blog/cau-hoi-phong-van-flutter/",
+  "source": "Glints Blog"
+}

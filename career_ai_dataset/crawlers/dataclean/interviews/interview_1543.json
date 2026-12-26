@@ -1,0 +1,7 @@
+{
+  "category": "Các Câu Hỏi Phỏng Vấn PHP Có Thể Bạn Chưa Biết",
+  "question": "Thế nào là một session trong PHP?",
+  "answer": "PHP session được sử dụng để lưu trữ và chuyển thông tin từ trang này sang trang khác tạm thời (cho đến khi người dùng đóng trang web).\nKỹ thuật PHP session được sử dụng rộng rãi ở các trang web mua sắm, nơi chúng ta cần lưu trữ và chuyển thông tin giỏ hàng, ví dụ: tên người dùng, mã sản phẩm, tên sản phẩm, giá sản phẩm, v.v. từ trang này sang trang khác.\nPHP session tạo id duy nhất cho người dùng với mỗi trình duyệt để nhận diện người dùng và tránh xung đột giữa nhiều trình duyệt.",
+  "url": "https://glints.com/vn/blog/cac-cau-hoi-phong-van-php/",
+  "source": "Glints Blog"
+}
